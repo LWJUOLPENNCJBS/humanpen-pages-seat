@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Humanize a chapter without breaking the layout: a DOCX round trip in HumanPen</title>
+<meta name="description" content="Rewrite a chapter&#x27;s language in HumanPen and get the same DOCX back: heading numbering, citations, tables and styles intact. 100 credits per 1,000 words.">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/humanize-a-chapter-without-breaking-layout.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Humanize a chapter without breaking the layout: a DOCX round trip in HumanPen">
+<meta property="og:description" content="Rewrite a chapter&#x27;s language in HumanPen and get the same DOCX back: heading numbering, citations, tables and styles intact. 100 credits per 1,000 words.">
+<meta property="og:url" content="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/humanize-a-chapter-without-breaking-layout.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/humanize-a-chapter-without-breaking-layout.html#article", "headline": "Humanize a chapter without breaking the layout: a DOCX round trip in HumanPen", "description": "Rewrite a chapter's language in HumanPen and get the same DOCX back: heading numbering, citations, tables and styles intact. 100 credits per 1,000 words.", "datePublished": "2026-11-24", "dateModified": "2026-11-24", "inLanguage": "en", "author": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "publisher": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "mainEntityOfPage": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/humanize-a-chapter-without-breaking-layout.html"}</script>
+<style>
+:root{--fg:#14181f;--mut:#5b6472;--line:#e3e7ee;--bg:#fff;--accent:#0b5fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:16px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:28px 20px 72px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;
+ border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:32px;font-size:14px}
+.top a{color:var(--fg);text-decoration:none;font-weight:600}
+.top .nav a{color:var(--mut);font-weight:400;margin-left:16px}
+h1{font-size:31px;line-height:1.25;letter-spacing:-.01em;margin:0 0 18px}
+h2{font-size:22px;margin:38px 0 12px;padding-top:6px}
+h3{font-size:17px;margin:26px 0 8px}
+p{margin:0 0 16px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f6f8fb;font-weight:600}
+code{background:#f3f5f9;padding:1px 5px;border-radius:4px;font-size:13.5px}
+a{color:var(--accent)}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+.cta{margin:36px 0;padding:20px 22px;border:1px solid var(--line);border-radius:10px;background:#fafbfd}
+.cta a{font-weight:700;text-decoration:none}
+.related{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:14.5px;color:var(--mut)}
+.related a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--line)}
+.foot{margin-top:40px;font-size:13px;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="https://humanpen.net/">HumanPen</a>
+<div class="nav"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/compare-functions-index.html">All comparisons</a><a href="https://humanpen.net/developers">Developer API</a></div></div>
+<main>
+<h1>Humanize a chapter without breaking the layout: a DOCX round trip in HumanPen</h1>
+<h2>Short answer</h2>
+<p>Upload the <code>.docx</code>, and the chapter comes back as a <code>.docx</code> — same styles, same numbered headings, same citations, same tables, with the sentences rewritten. 1,000 words costs 100 credits and only the words actually rewritten are billed, so a selected-passages job on four flagged paragraphs costs a fraction of a whole-chapter pass. Leave the word limit unset unless a length is genuinely required; setting one weakens the rewriting.</p>
+<h2>What changes, and what does not</h2>
+<p>A chapter is the format-preservation case that punishes carelessness hardest, because its structure is load-bearing. Heading 2.3 is referenced in the text as "as set out in 2.3". Table 4 is called out three pages before it appears. Sixteen footnotes carry the archival references, and the reference list at the end is alphabetical until it is not. None of that survives a paste-into-a-box workflow, and none of it is visible in a word processor until something has already gone wrong.</p>
+<p>What HumanPen aims to preserve is exactly this layer: meaning, structure, terminology, citations, layout and styles. The writing changes. The scaffolding around the writing is supposed to come back with it.</p>
+<table><thead><tr><th>Element</th><th>What it is in the chapter</th><th>What should hold after the pass</th></tr></thead><tbody>
+<tr><td>Heading numbering</td><td>Automatic multilevel numbering, 2.3, 2.3.1</td><td>Numbers still generated, not retyped as text</td></tr>
+<tr><td>Cross-references</td><td>"as set out in 2.3", "see Table 4"</td><td>Still pointing at the same targets</td></tr>
+<tr><td>Footnotes and endnotes</td><td>Numbered, often with archival citations</td><td>Still numbered and attached to their sentences</td></tr>
+<tr><td>Tables and captions</td><td>Ruled tables, caption above or below</td><td>Same table, same caption position, same column widths</td></tr>
+<tr><td>Figure callouts</td><td>"Figure 3 shows" in the running text</td><td>Same figure numbers in the same places</td></tr>
+<tr><td>Citation style</td><td>In-text form plus a reference list</td><td>Unchanged, because rewriting is not citation conversion</td></tr>
+<tr><td>Terminology and abbreviations</td><td>Defined forms used consistently</td><td>The same forms, not synonyms swapped in</td></tr>
+<tr><td>Page setup</td><td>Margins, headers, page numbers, section breaks</td><td>Unaltered geometry, no reflow of the document</td></tr>
+</tbody></table>
+<h3>Why a chapter is the hardest case for a text box</h3>
+<p>Paste a chapter's body text into a web form and you lose the paragraph-style link between text and layout. What comes back is a wall of prose that has to be re-styled by hand, section by section, and the re-styling is where the numbering breaks. Word's automatic numbering survives only if the paragraphs keep their style; a paragraph that arrives as plain text becomes "2.3" typed by a human, and the next insertion desynchronises every number after it.</p>
+<p>Footnotes are worse. A footnote is not a paragraph in the body — it is an anchored object with its own numbering, and text pasted out of a document does not carry the anchor. On a history or law chapter, where half the evidence lives in the notes, that is not a formatting nuisance; it is the loss of the apparatus.</p>
+<p>A document-level job avoids all of it by never separating the text from the file. DOCX in, DOCX out, still editable, with the rewriting done inside the structure rather than around it.</p>
+<h3>The word-count box is the one to leave empty</h3>
+<p>HumanPen can hold the output to a word range, and on a chapter the right setting is usually none at all. The page is direct about why: a word limit weakens the humanizing effect somewhat, so leave it unset unless a length is actually required.</p>
+<p>The reasoning is easy to see once you have written under a cap. A rewrite that must also hit a length is solving two problems at once, and the length constraint wins ties — sentences get padded or clipped to serve the count rather than the prose. On a chapter with no institutional cap, that trade buys you nothing.</p>
+<p>Where a cap is real — a departmental word limit, a journal's maximum — the page's own advice applies: the count converges on the range but can drift slightly past it, so set the range one notch tighter than the requirement to leave a buffer. Treat that control as an aid, not a promise, and you will not end up re-running a job you did not need to re-run.</p>
+<h3>The first ten minutes after download</h3>
+<p>The page says to review complex documents after download, and a thesis chapter is the definition of a complex document. Ten minutes of checking, in this order, catches almost everything that a format-preservation job can get wrong.</p>
+<p>Open the navigation pane and confirm the heading tree is intact — every level present, nothing promoted or demoted. Jump to two cross-references and one table callout and confirm they still land. Open the footnotes pane and read three notes in full, not just their numbers. Check the reference list against the in-text citations for one page. Then read the paragraphs that changed, out loud if the chapter is going to a viva, because register is the thing a checklist cannot test.</p>
+<p>If a paragraph has drifted in meaning — a hedge lost, a causal claim strengthened — that is a content problem, not a formatting one, and it is yours to fix. The job rewrites language; it does not audit your argument.</p>
+<h2>How it runs in HumanPen</h2>
+<p>Sign in, upload the <code>.docx</code>, and choose the scope. You can select passages by hand or import an existing Turnitin or iThenticate AI Writing Report as a PDF and let HumanPen locate what needs work — on a chapter that already has a report, the import is the faster route to a defensible scope.</p>
+<p>Selections are expanded to full paragraphs and shown that way for confirmation, because a paragraph is the smallest unit the engine rewrites. You see the estimate before starting; credits are reserved when the job starts and charged only after it succeeds, and a failed or cancelled job is never charged. There is no page-count limit, passages are polished in parallel, and most jobs are ready within a few minutes, with timing varying by document, scope and queue.</p>
+<p>The download is a <code>.docx</code> with the same layout and styles, editable in whatever you already use. Job files are kept for 7 days and then removed; the job record stays. Credits never expire and work in the web app and through the API, and the account starts with 100 free credits, which are finite rather than a standing allowance.</p>
+<h2>What it will not do</h2>
+<p>It will not promise you a result from any detector, and this page will not either. HumanPen rewrites language and returns an editable file. That is the product. If your own report still flags passages after the download, the result page offers a free second pass on just the still-flagged passages — a documented workflow you can use, not a warranty about what the next report will say.</p>
+<p>Results are not warranted to satisfy any detector or any institution, and following your institution's rules on assisted editing is your responsibility. Some departments treat this as ordinary proofreading; others prohibit it. The tool cannot tell which one you are in, and neither can this page.</p>
+<p>It also will not do three other things people expect of it. It will not convert citation styles — that is a separate job. It will not fix a chapter that is badly structured, or a claim that your evidence does not support. And it will not tell you which paragraphs should have been rewritten in the first place; that judgement is why the scoping step exists.</p>
+<h2>FAQ</h2>
+<p><strong>Will the numbering survive?</strong> Heading numbering and cross-references are part of the layout and structure the job aims to preserve, and the file never leaves DOCX. Confirm both in the navigation pane after download — that check takes under a minute and is worth more than any assurance on a page.</p>
+<p><strong>What does a chapter cost?</strong> 1,000 words is 100 credits, and only the words actually rewritten are billed. A whole-chapter job counts the chapter; a job on selected passages counts just those passages, measured after they are expanded to full paragraphs.</p>
+<p><strong>Should I set a word limit?</strong> Only if something outside your control imposes one. A limit weakens the humanizing effect somewhat, and the count converges on the range but can drift slightly past it. If you must set one, set it a notch tighter than the requirement.</p>
+<p><strong>Can I do just the paragraphs my report flagged?</strong> Yes, and that is usually the right call on a long chapter. Import the report PDF or select the passages yourself; the estimate covers the expanded paragraphs, not the whole document.</p>
+<h2>Sources</h2>
+<ul><li>https://humanpen.net/humanize (read 24 November 2026)</li><li>https://humanpen.net/pricing (read 24 November 2026)</li><li>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/humanize-only-the-passages-a-report-flags.html</li><li>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/which-humanpen-tool-do-i-need.html</li></ul>
+<p>All pages read 24 November 2026; no synthetic benchmark was run.</p>
+<div class="cta"><p style="margin:0 0 8px">HumanPen Humanize takes the document you already have and returns the same editable file. Credits never expire; a failed job is not charged.
+</p><p style="margin:0"><a href="https://humanpen.net/humanize?utm_source=humanize-a-chapter-without-breaking-layout">Open HumanPen Humanize &rarr;</a></p></div>
+<div class="related"><strong>More comparisons</strong><ul><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/humanize-only-the-passages-a-report-flags.html">Humanize only the passages a report flags</a></li>
+<li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/humanize-pptx-keep-template-and-speaker-notes.html">Humanizing a deck without wrecking the template</a></li>
+<li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/which-humanpen-tool-do-i-need.html">Which HumanPen tool do I need? Five functions, one page</a></li></ul></div>
+<div class="foot">Published by HumanPen. Product statements reflect HumanPen's own public pages as read on 24 November 2026; no synthetic benchmark was run. HumanPen: <a href="https://humanpen.net/">humanpen.net</a>.</div>
+</main>
+</div>
+</body>
+</html>
