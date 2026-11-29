@@ -138,6 +138,10 @@
 - [Wordvice vs HumanPen Start Project: A Human Editor vs a Project That Runs the Numbers](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/wordvice.html): Wordvice is the better choice when the manuscript is finished and the remaining problem is English. It is a human editing service, priced by the word: proofreading runs $0.023 to $
 - [Zotero vs HumanPen Start Project: Who Owns the Library, and Who Reads It](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/zotero.html): HumanPen Start Project is the right choice when the library is an input rather than the output. You hand over a manuscript or a question, the project returns a plan, and on confirm
 
+## Sibling site
+
+- [HumanPen Notes](https://lwjuolpenncjbs.github.io/humanpen-blog/): 900+ standalone articles, including the canonical copies of 33 note pages here.
+
 ## Machine surfaces
 
 - [sitemap](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sitemap.xml): every page, with lastmod
