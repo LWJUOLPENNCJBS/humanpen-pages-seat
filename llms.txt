@@ -66,6 +66,7 @@
 - [Zotero vs HumanPen Citation Fix: Write-Time Citation vs Post-Hoc Conversion](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/zotero-vs-humanpen-citation-fix.html): Zotero inserts citations as you write. HumanPen Citation Fix converts a finished .docx to 12 styles at 5 credits per 1,000 words. Different jobs.
 
 ## Other notes
+- [Still flagged after a pass? Free rounds on those spans](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/still-flagged-free-rounds.html): the free-round loop re-targets passages that are still highlighted after a re-import, billed on words actually rewritten — described as hygiene, with no "undetectable" claim and no promised score.
 
 - [A reviewer response in three days: triage, re-analysis and the letter, with HumanPen Start Project](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/a-reviewer-response-letter-in-three-days.html): Reviewer comments arrive as prose and are answered as prose, which is why so many response letters are long, defensive and unconvincing. The work is not writing. The work is decidi
 - [Sentence-level language tools versus a document-level rewrite: four options compared](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/academic-language-tools-four-routes.html): Most academic writing tools work on one sentence at a time. You put the cursor somewhere, you get a suggestion, you accept or ignore it. Grammarly, Writefull and Trinka all live in

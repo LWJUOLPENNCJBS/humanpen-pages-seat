@@ -5,8 +5,15 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-11-29T05:06:33Z</updated>
+  <updated>2026-11-29T07:26:10Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>Still flagged after a pass? Free rounds on those spans</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/still-flagged-free-rounds.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/still-flagged-free-rounds.html</id>
+    <updated>2026-11-29T07:26:10Z</updated>
+    <summary>The free-round loop re-targets passages that remain highlighted after a re-import. Billed on words actually rewritten; no "undetectable" claim.</summary>
+  </entry>
   <entry>
     <title>DeepL 之外：整篇文档（含图表、公式、超链接）怎么翻</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-zh-hans.html"/>
