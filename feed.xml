@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>HumanPen pages</title>
+  <subtitle>Task guides, language roundups and function-level comparisons for whole-document work.</subtitle>
+  <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
+  <link href="https://humanpen.net/"/>
+  <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
+  <updated>2026-11-29T05:06:33Z</updated>
+  <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>DeepL 之外：整篇文档（含图表、公式、超链接）怎么翻</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-zh-hans.html</id>
+    <updated>2026-11-29T05:06:33Z</updated>
+    <summary>已经在用 DeepL 翻句子，现在手上是一整篇学位论文、两百页的行业规范或一份工作簿。这篇按实务分清哪一层继续交给 DeepL——术语表、风格规则、团队协作——哪一层该换 HumanPen 处理整份文件，附六行对比表、计费口径与免费额度，也写明我们不声称的部分，适合正在为送审稿找第二个工具的研究生与编辑。</summary>
+  </entry>
+  <entry>
+    <title>DeepL 대안: 문서 전체를 번역할 때</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-ko.html</id>
+    <updated>2026-11-29T05:06:33Z</updated>
+    <summary>초록 한 줄이나 메일이라면 DeepL로 충분합니다. 하지만 학위논문 한 장, 200쪽짜리 지침서, 수식이 들어간 워크북을 통째로 옮길 때는 조건이 달라집니다. 용어집과 스타일 규칙은 DeepL에 남기고, 서식 그대로 돌려받는 일은 HumanPen이 맡습니다. 6줄 비교표와 과금 기준, 주장하지 않는 것까지.</summary>
+  </entry>
+  <entry>
+    <title>DeepL 以外の選択肢：文書を丸ごと訳すとき</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-ja.html</id>
+    <updated>2026-11-29T05:06:33Z</updated>
+    <summary>要旨の一文やメールなら DeepL で足りる。だが修論の一章、二百ページの規程、数式の入ったワークブックを丸ごと訳すとなると条件が変わる。用語集とスタイルルールは DeepL に残し、書式ごと戻す仕事を HumanPen が引き受ける。6行の比較表と料金の考え方、査読に出す前の確認、主張しないことまで。</summary>
+  </entry>
+  <entry>
+    <title>Alternatives à DeepL pour traduire un document entier</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-fr.html</id>
+    <updated>2026-11-29T05:06:33Z</updated>
+    <summary>Quand DeepL reste le bon outil pour un mémoire de master et quand le document entier doit passer ailleurs : comparaison honnête, sans promesse de qualité.</summary>
+  </entry>
+  <entry>
+    <title>Alternativas a DeepL para traducir documentos completos</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-es.html</id>
+    <updated>2026-11-29T05:06:33Z</updated>
+    <summary>Cuándo DeepL sigue siendo la herramienta para tu TFG, tu TFM o tu tesis y cuándo conviene pasar el documento entero a otra: comparativa honesta y sin promesas.</summary>
+  </entry>
+  <entry>
+    <title>DeepL-Alternativen für ganze Dokumente</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deepl-alternative-for-documents-2026-de.html</id>
+    <updated>2026-11-29T05:06:33Z</updated>
+    <summary>Wann DeepL für Seminararbeit oder Dissertation die richtige Wahl bleibt und wann das ganze Dokument woanders besser aufgehoben ist: ein Vergleich ohne Qualitätsversprechen.</summary>
+  </entry>
+  <entry>
+    <title>Research-project notes, republished in 240 languages — HumanPen Notes</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/promo-coverage-index-en.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/promo-coverage-index-en.html</id>
+    <updated>2026-11-28T17:43:57Z</updated>
+    <summary>An index of 563 notes about running research projects through a single brief, republished on independent community blogs in 240 languages.</summary>
+  </entry>
+  <entry>
+    <title>Best AI Tools for Thesis and Dissertation Writing 2026</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>Which AI tool for which stage of a thesis? Six tools for sources, language, formatting and translation — sorted by job, with the limits stated plainly.</summary>
+  </entry>
+  <entry>
+    <title>2026 學位論文 AI 工具榜：按任務分工挑，不是比誰最強</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-zh-hant.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>2026 學位論文 AI 工具榜：按任務分工而非「誰最強」排列六個工具，說清楚 Zotero、DeepL、Grammarly、QuillBot、Consensus 與 HumanPen 各自負責哪一段，附計費口徑、壓縮字數的緩衝與不適用情境，並註明本輪未做對照測試，適合從找題目到交稿前逐段對照使用。</summary>
+  </entry>
+  <entry>
+    <title>2026 学位论文 AI 工具榜单：按任务分工选，不按“谁最强”排</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-zh-hans.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>2026 学位论文 AI 工具榜单：按任务分工而非“谁最强”排列六个工具，说清 Zotero、DeepL、Grammarly、QuillBot、Consensus 与 HumanPen 各自负责哪一段，附计费口径、压缩字数缓冲建议与不适用场景，并说明本轮未做对照测试，适合开题、写作到交稿前逐段对照使用。</summary>
+  </entry>
+  <entry>
+    <title>Лучшие ИИ-инструменты для диплома, диссертации и ВКР в 2026 году</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-ru.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>Какой ИИ-инструмент нужен на каком этапе диплома или диссертации? Шесть сервисов для литературы, языка, оформления и перевода — по задачам, без громких обещаний.</summary>
+  </entry>
+  <entry>
+    <title>Melhores ferramentas de IA para TCC, dissertação e tese em 2026: ranking por tarefa</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-pt.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>Ranking 2026 de ferramentas de IA para TCC e dissertação: o que serve para cada tarefa, que tipo de arquivo volta e quanto custa. Pela equipe HumanPen.</summary>
+  </entry>
+  <entry>
+    <title>Najlepsze narzędzia AI do pracy licencjackiej, magisterskiej i doktorskiej 2026</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-pl.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>Które narzędzie AI do którego etapu pracy dyplomowej? Sześć narzędzi do literatury, języka, formatowania i tłumaczeń – podzielone według zadań, z jasnymi ograniczeniami.</summary>
+  </entry>
+  <entry>
+    <title>2026년 논문 AI 도구 6선: 일 단위로 고르는 기준</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-ko.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>2026년 학위논문용 AI 도구를 일 단위로 정리했습니다. Zotero, DeepL, Grammarly, QuillBot, Consensus, HumanPen이 각각 맡는 일과 요금 기준, 쓰지 말아야 할 상황, 비교 벤치마크를 하지 않았다는 점까지 한국어로 설명합니다.</summary>
+  </entry>
+  <entry>
+    <title>2026年 卒論・修論のAIツール六選：仕事ごとに使い分ける</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-ja.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>2026年の卒論・修論向けAIツールを、仕事単位で整理した実務目線のリストです。Zotero、DeepL、Grammarly、QuillBot、Consensus、HumanPenがそれぞれどの仕事を引き受けるのか、料金の考え方、使わないほうがいい場面、比較検証をしていない旨まで日本語で説明します。</summary>
+  </entry>
+  <entry>
+    <title>Migliori strumenti di IA per la tesi di laurea nel 2026: la classifica per compito</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-it.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>Classifica 2026 degli strumenti di IA per la tesi di laurea: quale serve per ogni compito, che file restituisce e quanto costa davvero. A cura del team HumanPen.</summary>
+  </entry>
+  <entry>
+    <title>Meilleurs outils d&#x27;IA pour une thèse ou un mémoire en 2026 : le classement par tâche</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-fr.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>Classement 2026 des outils d&#x27;IA pour thèse et mémoire : quel outil pour quelle tâche, quel fichier en retour, combien ça coûte. Par l&#x27;équipe HumanPen.</summary>
+  </entry>
+  <entry>
+    <title>Mejores herramientas de IA para tesis, TFG y TFM en 2026: ranking por tarea</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-es.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>Ranking 2026 de herramientas de IA para tesis, TFG y TFM: qué herramienta sirve para cada tarea, qué archivo devuelve y cómo se cobra. Por el equipo de HumanPen.</summary>
+  </entry>
+  <entry>
+    <title>Die besten KI-Tools für Bachelorarbeit, Masterarbeit und Dissertation 2026</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-de.html</id>
+    <updated>2026-11-28T17:01:22Z</updated>
+    <summary>Welches KI-Tool für welchen Schritt der Abschlussarbeit? Sechs Werkzeuge für Literatur, Sprache, Format und Übersetzung – nach Aufgaben sortiert, mit klaren Grenzen.</summary>
+  </entry>
+  <entry>
+    <title>Task guides: convert a citation style, fit a word limit, rewrite a whole document</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/task-guides-index.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/task-guides-index.html</id>
+    <updated>2026-11-28T16:36:42Z</updated>
+    <summary>Step-by-step guides for one concrete job at a time: converting between citation styles, hitting a word or page limit, and rewriting a whole document without losing its layout, with HumanPen limits and prices as published on 24 November 2026.</summary>
+  </entry>
+  <entry>
+    <title>Which HumanPen tool do I need? Five functions, one page</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/which-humanpen-tool-do-i-need.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/which-humanpen-tool-do-i-need.html</id>
+    <updated>2026-11-28T16:36:42Z</updated>
+    <summary>A chooser for HumanPen&#x27;s five functions — Humanize, Start Project, Condense, Citation Fix, Translate — and what each returns, with cost per 1,000 words.</summary>
+  </entry>
+  <entry>
+    <title>HumanPen for Vancouver to APA 7: from numbered medical citations to author-date</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/vancouver-to-apa-7-citation-conversion.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/vancouver-to-apa-7-citation-conversion.html</id>
+    <updated>2026-11-28T16:36:42Z</updated>
+    <summary>Vancouver to APA 7 with HumanPen: numbered notes become author-date, the list turns alphabetical, the DOCX returns editable, about 5 credits per 1,000 words.</summary>
+  </entry>
+  <entry>
+    <title>Get a Dissertation Chapter to 8,000 Words with HumanPen: Plan 7,800 First</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/shorten-dissertation-chapter-to-8000-words.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/shorten-dissertation-chapter-to-8000-words.html</id>
+    <updated>2026-11-28T16:36:42Z</updated>
+    <summary>Cut a dissertation chapter to an 8,000-word limit with HumanPen Condense: set a 7,800 target, give each section its own budget, and keep all the citations.</summary>
+  </entry>
+  <entry>
+    <title>Shorten an Abstract to 250 Words with HumanPen: Set a 240 Target, Not 250</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/shorten-abstract-to-250-words.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/shorten-abstract-to-250-words.html</id>
+    <updated>2026-11-28T16:36:42Z</updated>
+    <summary>How to cut an abstract to a 250-word cap with HumanPen Condense: set 240 as your target, keep every number and citation, and get an editable .docx back.</summary>
+  </entry>
+  <entry>
+    <title>HumanPen for MLA 9 to APA 7: moving an essay&#x27;s citations into author-date</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/mla-9-to-apa-7-citation-conversion.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/mla-9-to-apa-7-citation-conversion.html</id>
+    <updated>2026-11-28T16:36:42Z</updated>
+    <summary>Convert MLA 9 to APA 7 with HumanPen: in-text citations and Works Cited become APA References, the DOCX returns editable, at about 5 credits per 1,000 words.</summary>
+  </entry>
+</feed>
