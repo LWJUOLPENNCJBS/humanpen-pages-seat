@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why the First Reply Is a Plan, Not a Draft</title>
+<meta name="description" content="Send a brief to the API and the first thing you get back is not a document. It is a plan, and it comes with a specversion. Nothing runs until you send.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/plan-before-document.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>Why the First Reply Is a Plan, Not a Draft</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>Send a brief to the API and the first thing you get back is not a document. It is a plan, and it comes with a <code>spec_version</code>. Nothing runs until you send <code>confirm_plan</code> with that version.</p>
+<p>This reads like friction the first time you meet it. It is not. It is the difference between a system that guesses what you meant and one that tells you what it is about to do.</p>
+<h2>What the plan is protecting</h2>
+<p>A document brief is underspecified by nature. &quot;Tighten the methods section and fix the citations to the journal&#x27;s style&quot; leaves open which style, how much tightening, whether the reference list is rebuilt or only reformatted, and what happens to a citation with no matching reference. Any of those resolved silently is a rewrite you did not ask for.</p>
+<p>The plan makes those decisions visible while they are still cheap. If the plan says it will rebuild the reference list, you can say no before a single paragraph moves.</p>
+<p>The <code>spec_version</code> is the part that makes this safe. If the plan changes after you have read it, the version changes, and your confirmation of the old one will not be applied to the new one. You cannot accidentally approve a plan you never saw.</p>
+<h2>The questions</h2>
+<p>If the plan needs something it cannot infer, it asks, and each question has an id. You answer by that id, with either an option&#x27;s label or your own words. The id is what makes a free-text answer machine-readable: you are not guessing which question your sentence belongs to, and neither is the system.</p>
+<p>In code, this is a loop, not a one-shot:</p>
+<ol>
+<li>Create the project.</li>
+<li>Read the answer. If it is a plan, inspect it and send <code>confirm_plan</code> with <code>spec_version</code>.</li>
+<li>If it contains questions, answer each by id.</li>
+<li>Repeat until the run proceeds without asking.</li>
+</ol>
+<p>If you would rather not babysit that loop, you can bound it. <code>budget_credits</code> is what you set when confirming the plan; <code>autonomy.max_credits</code> is the ceiling for the whole project. The round also stops and asks you once it has used <code>billing.round_limit_credits</code>, and starting a round requires <code>budget.min_credits</code> to be available. Those are four separate numbers doing four separate jobs, and none of them is a charge.</p>
+<h2>What it costs you</h2>
+<p>One extra round trip per project, and the discipline of reading something before it runs. In exchange, the failure mode changes from &quot;the output is wrong and I cannot tell where&quot; to &quot;the plan was wrong and I can point at the line&quot;.</p>
+<p>For a single document, that is a small tax. For a batch of forty, it is the difference between a queue you can audit and one you have to trust.</p>
+<p>The request shapes are documented at <a href="https://research.humanpen.net/?utm_source=plan-before-document">research.humanpen.net</a>.</p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

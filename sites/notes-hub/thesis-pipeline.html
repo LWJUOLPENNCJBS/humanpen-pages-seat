@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The thesis pipeline: cite-check, condense, translate, then submit with HumanPen</title>
+<meta name="description" content="A thesis is not one task. It is a chain of passes over the same document, and the order matters. Check references too late and you reformat sources that.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/thesis-pipeline.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>The thesis pipeline: cite-check, condense, translate, then submit with HumanPen</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>A thesis is not one task. It is a chain of passes over the same document, and the order matters. Check references too late and you reformat sources that do not exist. Condense too early and you cut the evidence you needed for the results section. Translate before you fix the structure and you translate a draft you will throw away. This page describes a pipeline with a deliberate order, and shows where each HumanPen document tool fits.</p>
+<p>The pipeline uses tools that exist as separate surfaces on the same product: Citation Fix, Condense, Translate and Humanize, plus Start Project when the work involves data or original drafting. They share a document and a credit balance, which is the practical reason to keep the passes in one place. The rule throughout is that content is protected while form changes: numbers, units, formulas, citations, terminology and claim strength stay as they were.</p>
+<p><em>Editorial disclosure: this page is published by HumanPen. Product statements describe HumanPen as its public pages read on 25 November 2026. No synthetic benchmark was run. Credit use depends on the work you confirm, so no total price is quoted here.</em></p>
+<h2>The pipeline at a glance</h2>
+<table><thead><tr><th>Stage</th><th>Input</th><th>Tool surface</th><th>What must survive</th><th>Gate before next stage</th></tr></thead><tbody><tr><td>Reference check</td><td>Draft with markers and list</td><td>Read sources / project review</td><td>Each source real and matched</td><td>No missing or invented reference</td></tr><tr><td>Citation style</td><td>Checked draft</td><td>Citation Fix</td><td>Wording, numbers, claim strength</td><td>One known reference spot-checked</td></tr><tr><td>Condense</td><td>Over-length chapter</td><td>Condense</td><td>Citations and key figures</td><td>Word budget met, evidence intact</td></tr><tr><td>Language pass</td><td>Chapter in source language</td><td>Translate</td><td>Maths, terms, formatting</td><td>One equation and one table verified</td></tr><tr><td>Wording pass</td><td>Submitted-language draft</td><td>Humanize with report</td><td>Protected elements, layout</td><td>Flagged passages reviewed</td></tr><tr><td>Data or drafting</td><td>Task plus files</td><td>Start Project</td><td>Confirmed plan, code, versions</td><td>Plan confirmed before work starts</td></tr></tbody></table>
+<p>The sequence is not doctrine. A chapter that needs no shortening skips the condense stage. A thesis written in the submission language skips translation. What matters is that reference verification precedes formatting, and that any structural cutting precedes the final language and wording passes.</p>
+<h2>Stage one: verify before you format</h2>
+<p>Start with the sources. Confirm that every in-text marker has a matching entry, that every entry is reachable, and that each source supports the sentence citing it. HumanPen&#x27;s Start Project review example states that all eleven references were found, one by one; that is a presence check from a delivered project, not a library service. The document-level tools keep citations untouched, which means a broken citation stays broken until you fix it.</p>
+<p>The reason to put this first is cost in the broad sense. Reformatting a fabricated reference wastes a pass, and discovering the fabrication after translation means translating a sentence you will delete. One session with the source list is cheaper than repeating four downstream stages.</p>
+<p>If your sources live in a reference manager, keep it. HumanPen does not maintain a library; it preserves the citations in your document. The division of labour is clean: the library owns metadata, the document tool owns the pass over wording and form.</p>
+<h2>Stage two: convert the style, not the argument</h2>
+<p>Citation Fix is the mechanical stage. A style conversion changes the arrangement of author, year, title and source to match the target convention, and updates in-text markers accordingly. It does not change your sentences, results or the force of a claim. The protected-elements principle applies: citations, numbers, units, formulas, terminology and claim strength are kept.</p>
+<p>A journal that changes its style at revision sends you back to this stage alone. That is the cheapest possible revision, because stages one, three and four do not need repeating. Spot-check one reference you know well before and after, then move on.</p>
+<h2>Stage three: condense to a budget, not to a summary</h2>
+<p>A thesis chapter over its limit is a budget problem. Condense is listed among the document tools for exactly this kind of pass. The important discipline is to set the budget before the pass and to protect the evidence: the figures, the tables and the citations that carry the argument.</p>
+<p>Condensing a literature review is different from summarizing it. A summary produces a new text that stands alone; a condense pass shortens the existing text while keeping the structure and the sources. That distinction is why it belongs before translation and after verification. If you cut a citation here, there is nothing downstream to restore it.</p>
+<p>Check the result by reading the topic sentences and the numbers, not every word. If the argument still reads in sequence and the key figures are present, the pass did its job.</p>
+<h2>Stage four: translate the settled structure</h2>
+<p>Translate belongs after the content has stopped moving. The tool is listed as a document surface, and the document-level promises apply to it as to the others: formatting is kept, and the file returns editable. For a thesis with equations and tables, verify one of each after the pass. An equation that renders correctly in the source language can still lose a subscript in translation if you do not look.</p>
+<p>Keep terminology stable across chapters. The protected list names terminology as an element that should be kept, and that is especially useful when the same construct appears in methods, results and discussion. If you have a glossary, hold the translated terms against it.</p>
+<h2>Stage five: the final wording pass</h2>
+<p>Humanize is the last language stage, after structure and content are fixed. Its documented method is to target flagged passages, either selected by you or imported from a Turnitin or iThenticate report, and to rebuild the phrasing while keeping numbers, units, formulas, citations, terminology and claim strength. The file comes back as a DOCX, PPTX or TXT with original styling untouched and no word limit.</p>
+<p>Putting this pass last matters for cost and for logic. You are charged only for the words actually rewritten, so a targeted pass on a settled chapter is smaller than a pass on a draft you will still cut. And a rewrite cannot protect a claim you have not yet finalized. If a re-check still shows passages flagged at or above the stated threshold, you import the new report and the remaining passages are rewritten for free. That is a workflow, not a score promise.</p>
+<h2>Where Start Project enters the pipeline</h2>
+<p>The document tools operate on files you supply. When the work is not yet a file — an analysis to run, a literature set to read, a first draft to produce from data — Start Project is the entry point. The public workflow is explicit: describe the task and attach files, see a plan, and start only after confirmation. A second check runs before delivery. Revisions are requested in the project, with the scope explained first, a new version delivered and past versions kept.</p>
+<p>That model is useful at the front of the pipeline, not the end. Use it to produce the evidence table, the analysis and the first draft. Then export the deliverable and run the document passes above. Mixing the two — editing a project delivery by hand in a separate file — loses the version record that makes the revision path valuable.</p>
+<p>Projects are kept for six months after the last activity, with a reminder beforehand, and can be deleted at any time. Export what you need into your own repository once the pipeline is done.</p>
+<h2>Frequently asked questions</h2>
+<h3>Do all four document tools share one credit balance?</h3>
+<p>The Start Project pages and developer documentation describe a single balance across the paths, and the developer page states that the agent, skill and API paths spend the same balance. Credit use for each document job depends on the work done.</p>
+<h3>Should I condense before or after translating?</h3>
+<p>Before. Cutting a settled draft means translating less text, and removing a citation before translation avoids translating a sentence you will delete.</p>
+<h3>Does the wording pass change my numbers or citations?</h3>
+<p>No. Numbers, units, formulas, citations, terminology and claim strength are described as kept exactly as they were; only the phrasing is rebuilt.</p>
+<h3>Can I skip the reference check if the journal only changed its style?</h3>
+<p>Yes. A style change at revision is a Citation Fix job. The reference check belongs at the first submission, and repeating it is only necessary if the source set changed.</p>
+<h3>What file types come back from the document passes?</h3>
+<p>DOCX, PPTX and TXT files return editable, with original styling untouched. Research-project uploads accept Excel, CSV, Word, PDF and zip files up to five gigabytes in total.</p>
+<h2>Sources</h2>
+<ul>
+<li>HumanPen home page — https://humanpen.net/ (accessed 2026-11-25)</li>
+<li>HumanPen Start Project — https://humanpen.net/projects (accessed 2026-11-25)</li>
+<li>HumanPen Developer API — https://humanpen.net/developers (accessed 2026-11-25)</li>
+</ul>
+<p><a href="https://research.humanpen.net/?utm_source=the-thesis-pipeline-cite-check-condense-translate-submit">Start Project</a></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

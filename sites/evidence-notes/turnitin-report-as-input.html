@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The API takes a Turnitin report as an input file — and what that does and does not mean</title>
+<meta name="description" content="The HumanPen developer documentation shows a revision request that carries two files: the manuscript and a Turnitin.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/turnitin-report-as-input.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>The API takes a Turnitin report as an input file — and what that does and does not mean</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>The HumanPen developer documentation shows a revision request that carries two files: the manuscript and a Turnitin report.</p>
+<pre><code>curl -X POST &quot;$API/projects/$PROJECT/actions&quot; \
+  -H &quot;Authorization: Bearer $HP_API_KEY&quot; \
+  -F &quot;file=@paper.docx&quot; \
+  -F &quot;turnitin_file=@turnitin-report.pdf&quot; \
+  -F &quot;strategy=balanced&quot;</code></pre>
+<p>That is a mechanical fact about an API surface, and it is worth separating carefully from the claims people will want to make about it.</p>
+<h2>What it means</h2>
+<p>The report is treated as an input document, next to the manuscript. Practically, that lets a revision be aimed at the passages a similarity report actually flags, rather than at the whole document, and it means the targeting decision is made from the same artefact the journal will see.</p>
+<p>If you have ever revised a manuscript by guessing which sentences would be flagged, the difference is obvious: the guess is usually wrong, and the wrong kind of wrong — the sentences that read as generic are often not the ones with high similarity, and vice versa.</p>
+<h2>What it does not mean</h2>
+<p>It does not mean a submission will pass a similarity check. Similarity scores move for reasons that have nothing to do with the text — the comparison corpus changes, the settings change, quoted material is included or excluded. No input file changes that arithmetic.</p>
+<p>It does not mean the report is being used to reverse-engineer a detector. A similarity report measures overlap with a corpus. Academic-integrity tools and AI-text classifiers are different instruments with different failure modes, and a service that blurs them is either confused or selling something.</p>
+<blockquote>Two numbers that look like scores are not the same measurement. Overlap with a corpus is not a verdict about authorship.</blockquote>
+<p>It also does not mean the report is stored forever or shared. The documentation describes projects as running in an isolated sandbox, with files not shared and not used for training, and old versions retained; retention and deletion terms are product facts, so read the current documentation rather than a blog post.</p>
+<h2>Why this matters for a workflow</h2>
+<p>The interesting consequence is procedural. If the report is an input, then the revision is a planned operation with a stated target, and it can be scoped in the plan the author confirms: these passages, this strategy, these things to leave untouched. That is much easier to review than &quot;make it less similar&quot;, which is not a specification.</p>
+<p>It also gives the author something to check afterwards: did the revision actually leave the numbers and the citations alone in the passages that were touched? That is the failure that matters, and it is checkable.</p>
+<h2>What to check before relying on it</h2>
+<ul>
+<li>Confirm the parameter name and shape in the current documentation; API surfaces change.</li>
+<li>Confirm what file types and size limits apply to the report upload.</li>
+<li>Confirm the retention and deletion terms for uploaded files.</li>
+<li>Decide, before the run, which passages must not change — numbers, units, citations, and any sentence carrying a claim.</li>
+</ul>
+<p>A capability like this is only as good as the brief it is given. The API will accept the report; deciding what to do about it is still the author&#x27;s job.</p>
+<p>&lt;https://research.humanpen.net/?utm_source=evidence-notes&gt;</p>
+<p><em>Boundary: this note describes a documented API parameter. It makes no claim about similarity scores, detector outcomes, or acceptance, and product documentation is the authority on current behaviour.</em></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

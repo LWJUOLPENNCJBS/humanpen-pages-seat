@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three analysts, one dataset: version discipline that holds up on HumanPen Start Project</title>
+<meta name="description" content="When one person analyses a dataset, version control is a preference. When three people do, it is the only thing standing between a defensible result and a.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/one-dataset-three-analysts.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>Three analysts, one dataset: version discipline that holds up on HumanPen Start Project</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>When one person analyses a dataset, version control is a preference. When three people do, it is the only thing standing between a defensible result and a table whose provenance nobody can reconstruct. The symptoms are familiar: two files with the same name, three different Ns, and a figure that cannot be regenerated.</p>
+<p>This is the discipline we would impose on a shared project, whether the analysis is run by a team, by a student and a supervisor, or by one analyst plus HumanPen Start Project.</p>
+<p><em>Editorial disclosure: published by HumanPen. Product statements describe HumanPen Start Project as its public pages read on 24 November 2026. No synthetic benchmark was run.</em></p>
+<h2>The version events that must be recorded</h2>
+<table><thead><tr><th>Event</th><th>What must change in the record</th><th>What must not change silently</th></tr></thead><tbody><tr><td>New raw data arrive</td><td>A new raw file name, dated, with what was added</td><td>The canonical analysis file, until the merge is verified</td></tr><tr><td>A correction is applied</td><td>A dated note with the reason and the affected rows</td><td>The old file, which must remain retrievable</td></tr><tr><td>A variable is recoded</td><td>A codebook entry with the old and new coding</td><td>The definition of any outcome already reported</td></tr><tr><td>The population changes</td><td>A new named population, with inclusion rules stated</td><td>The denominators in tables already circulated</td></tr><tr><td>A model is re-specified</td><td>A note naming the previous specification and why it changed</td><td>The results already quoted in a draft</td></tr><tr><td>A table is regenerated</td><td>A diff of the numbers that moved</td><td>Any number without an explanation</td></tr><tr><td>A deliverable is superseded</td><td>The version number and the date of supersession</td><td>The previous version, which reviewers may ask about</td></tr></tbody></table>
+<h2>One file is canonical, and it says so in its name</h2>
+<p>Adopt a naming rule and never break it: a canonical file carries a date, a short reason, and no words like &quot;final&quot;. &quot;Final&quot; is a lie within a week. The canonical file is the only file any analysis may read, and every derivative is produced by a script rather than by hand.</p>
+<p>Then write one sentence in the project brief: this file, this version, this date. When someone asks which numbers are current, the answer is a file name rather than a recollection.</p>
+<h2>Publish the denominators before the models</h2>
+<p>Before anyone fits a model, agree on the population definitions and print the counts. Every table in every deliverable must then reconcile with those counts, and any table that does not is a defect rather than a variation.</p>
+<p>This is the earliest possible check and it is the one that catches the most. HumanPen Start Project reports &quot;every analysis population adds up&quot; as one of its four review items, which is the same rule applied inside a single delivery; across three analysts, it needs to be applied across deliveries.</p>
+<h2>Separate the data decision from the model decision</h2>
+<p>Two people disagreeing about a model is normal. Two people disagreeing about which rows are in the dataset is a governance failure. Keep the two conversations apart: data decisions get a dated entry in the log and an owner; model decisions get a note in the analysis plan.</p>
+<p>When a model change implies a data change, it needs both entries. That is the case where provenance is most often lost.</p>
+<h2>Make reruns the unit of trust</h2>
+<p>The rule that survives personnel changes is this: a result is current if a clean rerun from the canonical file reproduces it. Not &quot;if the file exists&quot;, not &quot;if the analyst says so&quot;.</p>
+<p>HumanPen Start Project&#x27;s fourth review item is the same idea in miniature — a clean rerun reproduces the results exactly — and its delivery keeps past versions when a revision is made. Together those two properties give a shared project something it usually lacks: a way to say what the numbers were on a given date.</p>
+<h2>When the numbers move, say why in one line</h2>
+<p>Every regenerated table should come with a one-line diff note: what moved, by how much, and why. &quot;Table two: N fell from the full set to the complete-case set after the missingness rule changed; estimate moved from X to Y&quot; is sufficient. Without the note, the next person will assume an error.</p>
+<p>Where a number moves in a way that changes a conclusion, that is not a diff note; it is a decision that needs the whole team, and usually the supervisor.</p>
+<h2>Give each analyst a named scope</h2>
+<p>Parallel work fails when scopes overlap. Assign sections rather than files: one person owns the descriptive tables, one owns the models, one owns the figures. Each output is generated by one script owned by one person, and the shared file is read-only for everyone.</p>
+<p>If two people must touch the same script, one of them waits. That is cheaper than reconciling two divergent versions of the same model.</p>
+<h2>Hand the discipline to the API when work is delegated</h2>
+<p>If part of the analysis is delegated to HumanPen Start Project, the version discipline becomes an interface. The project takes files, returns a plan, and produces a report plus code; the API exposes project state and events, and uploads are explicit steps rather than a shared drive. That means a delegated analysis has a stated input set — which is exactly the property that a shared drive destroys.</p>
+<p>State the canonical file&#x27;s identity in the brief, including its date, and ask for the analysis to be run on that version. Files can be uploaded up to 5 GB total, so the raw exports and the codebook can travel with the analysis file rather than being reconstructed later.</p>
+<h2>When the log and the code disagree</h2>
+<p>They will disagree, and the code wins as evidence while the log wins as intent. The procedure is to read the code, describe what it actually does, compare that with the log entry, and then decide which is right. Usually the code is right and the log is stale; occasionally the log records a decision that was never implemented, which is the more serious case because a reported result may not include it.</p>
+<p>Record the resolution as a new dated entry rather than editing the old one. The log is an audit trail, and an audit trail that has been tidied is no longer one.</p>
+<h2>What &quot;reproducible&quot; means when three people are involved</h2>
+<p>It does not mean that everyone can run everything. It means that for every reported number there is one named script, one named input file and one named person who can run it. That is a smaller and much more achievable standard than a fully automated pipeline, and it is the standard that survives a staff change.</p>
+<p>Write the mapping as a table with three columns: reported number, script, owner. Keep it next to the log. When a query arrives, the table answers it in a minute instead of a week.</p>
+<h2>Agree what counts as a change, before it happens</h2>
+<p>Write down, at the start, which changes require everyone&#x27;s agreement and which are individual decisions. In most projects the split is: data inclusion rules, outcome definitions and the headline model require agreement; figure styling, table ordering and text wording do not.</p>
+<p>That single distinction prevents most of the friction, because disagreements about styling get treated as disagreements about results when no such distinction has been made.</p>
+<h2>Frequently asked questions</h2>
+<h3>Do we need git for a shared dataset?</h3>
+<p>Git is good for scripts and bad for large data files. The workable pattern is version control for code, dated filenames plus a checksum for data, and one log for decisions. The log is what people actually read.</p>
+<h3>What if a co-author sends a corrected file mid-analysis?</h3>
+<p>Treat it as a new version event: name it, date it, record what changed, and re-run. Do not overwrite the file that the current draft was produced from, because the draft&#x27;s numbers must remain explainable.</p>
+<h3>How do we know which version a published paper used?</h3>
+<p>Write it down at submission: the canonical file name, the date, and the delivered report&#x27;s version. That single line answers most post-publication queries.</p>
+<h3>Is this overkill for a small project?</h3>
+<p>The cost is one log file and one naming rule. The alternative is a reviewer asking a question that nobody in the lab can answer, which is more expensive than either.</p>
+<h2>Sources</h2>
+<ul>
+<li>HumanPen Start Project, public product page, https://humanpen.net/projects (accessed 2026-11-24)</li>
+<li>HumanPen Developer API, project state, events and versioning documentation, https://humanpen.net/developers (accessed 2026-11-24)</li>
+</ul>
+<p><a href="https://research.humanpen.net/?utm_source=three-analysts-one-dataset-version-discipline">Start Project</a></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

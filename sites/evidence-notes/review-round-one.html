@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A second pass before delivery: what an independent check catches, and what it misses</title>
+<meta name="description" content="The most expensive error is the one that reaches the reader. Not the one that fails a test — a failing test is cheap. The expensive one is the table that.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/review-round-one.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>A second pass before delivery: what an independent check catches, and what it misses</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>The most expensive error is the one that reaches the reader. Not the one that fails a test — a failing test is cheap. The expensive one is the table that says 62.2 percent where the data say 63.5, on a page nobody re-read because the author had already read it eleven times.</p>
+<p>A second pass is the standard answer, and it is worth being precise about what it does.</p>
+<h2>Three classes of error, three different chances of catching them</h2>
+<p><strong>Arithmetic and consistency.</strong> Numbers that do not add up, percentages whose denominator is the wrong group, a total that disagrees with its parts, a p-value quoted in the text that differs from the table. These are mechanical, and a review pass catches most of them because it compares against the source rather than against memory.</p>
+<p><strong>Claim strength.</strong> &quot;Significant&quot; where the pre-specified analysis was not, &quot;trend towards&quot; where the estimate is flat, &quot;confirming&quot; where the design was not confirmatory. This is harder because it requires reading the sentence against the analysis plan, not only against the numbers. A review that only checks digits will pass a paragraph that overstates.</p>
+<p><strong>Structure and internal agreement.</strong> Abstract says 19,435 patients and the methods say 20,000; the figure legend uses a different group label from the table; the discussion cites a result that moved in the other direction after the sensitivity analysis. These are found by reading the whole document in one sitting, which is exactly what an author stops being able to do.</p>
+<blockquote>A reviewer who has read the draft eleven times is no longer a reader. That is the whole case for the second pass.</blockquote>
+<h2>What the second pass is not</h2>
+<p>It is not peer review. It cannot judge whether the question is worth asking, whether the design answers it, or whether the field already knows. It cannot detect a flawed assumption that is consistently applied across the whole analysis, because consistency is what it is checking for.</p>
+<p>It is also not a substitute for the author reading the manuscript. A check that reports &quot;all clear&quot; because it found nothing is only meaningful if it can also fail — a reviewer whose output is always clean is a reviewer that is not looking.</p>
+<h2>How this looks in practice</h2>
+<p>HumanPen&#x27;s project delivery describes the sequence as: work starts only after you approve the plan, and after a check by a second AI, reports, charts and code are delivered. The page&#x27;s worked example carries the result of that check as a line item: review passed, round one, with the primary endpoint comparison restated and the analysis populations reconciled.</p>
+<p>The interesting part is not the label. It is that the check produces a claim you can test: the endpoint numbers match, the populations add up, the counts reconcile. A check whose output cannot be falsified is decoration.</p>
+<h2>Where the human still has to be</h2>
+<p>Someone has to decide whether the plan was right. A second pass can confirm that the report matches the plan and that the numbers are internally consistent; it cannot tell you that the plan asked the wrong question, and it cannot take responsibility for a claim you are about to sign.</p>
+<p>That division is worth stating to co-authors explicitly, because &quot;it was checked&quot; is the sentence that gets over-trusted. Checked for what, by what, against what — if the answer is only &quot;consistency&quot;, then the inferential risk is still entirely with the authors.</p>
+<h2>A cheap protocol</h2>
+<ul>
+<li>Freeze the draft before the check. Fixing while checking produces a document where neither the checker nor the author knows which version was read.</li>
+<li>Check numbers against the analysis output, not against the previous draft.</li>
+<li>Check each claim in the abstract against the corresponding result, sentence by sentence.</li>
+<li>Record what was checked and what was not. The record is what makes the second pass auditable next time.</li>
+</ul>
+<p>&lt;https://research.humanpen.net/?utm_source=evidence-notes&gt;</p>
+<p><em>Boundary: this note describes an internal consistency check. It is not peer review, it does not assess scientific validity, and it makes no claim about acceptance.</em></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

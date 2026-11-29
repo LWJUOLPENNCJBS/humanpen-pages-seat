@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why HumanPen does not promise a detector score, and what it promises instead</title>
+<meta name="description" content="A promise about a detector score is easy to write and impossible to keep. The detector is not part of the document, the report can change between checks,.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/no-detector-score.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>Why HumanPen does not promise a detector score, and what it promises instead</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>A promise about a detector score is easy to write and impossible to keep. The detector is not part of the document, the report can change between checks, and no writing tool controls what a plug-in will decide next week. This page explains what HumanPen states instead, why that wording is narrower, and how to read the difference when you are choosing between tools.</p>
+<p>The alternative to a score promise is a described workflow. HumanPen&#x27;s public pages describe importing a Turnitin or iThenticate report to target flagged passages, keeping layout, citations and original meaning, protecting the scientific content, and re-checking with a new report if passages are still flagged. Each of those is a statement about what the tool does. None of them is a statement about what a detector will say.</p>
+<p><em>Editorial disclosure: this page is published by HumanPen. Product statements describe HumanPen as its public pages read on 25 November 2026. No synthetic benchmark was run. Credit use depends on the work you confirm, so no total price is quoted here.</em></p>
+<h2>Promise versus workflow, side by side</h2>
+<table><thead><tr><th>A score promise would say</th><th>What the public page actually says</th><th>Why the difference matters</th></tr></thead><tbody><tr><td>A fixed result after one pass</td><td>Import a report to target flagged text</td><td>The result depends on what the report flags</td></tr><tr><td>Pass guaranteed on the next check</td><td>If a re-check still shows a result at or above the threshold, import the new report</td><td>A second pass is a workflow step, not a guarantee</td></tr><tr><td>All text reprocessed</td><td>Only flagged passages are rewritten; you are charged only for words actually rewritten</td><td>Untouched paragraphs and their layout stay as they were</td></tr><tr><td>Any trick that works</td><td>No deliberate typos or grammar errors are introduced to fool detectors</td><td>The stated method is natural phrasing over protected content</td></tr><tr><td>Numbers and citations may change as needed</td><td>Numbers, units, formulas, citations, terminology and claim strength are kept exactly</td><td>The scientific record is not rewritten</td></tr><tr><td>One document type only</td><td>DOCX, PPTX and TXT, original styling untouched, no word limit</td><td>The promise is about file handling, not a detector</td></tr><tr><td>Same result for every document</td><td>Re-check history is per file, with each round shown separately</td><td>There is no universal outcome to promise</td></tr></tbody></table>
+<h2>A detector is an input, not an output</h2>
+<p>The first reason for the narrower wording is straightforward: the report is something you bring. HumanPen describes two ways to target text. You can select passages yourself, or import an existing Turnitin or iThenticate AI report to pinpoint exactly what needs polishing. The tool&#x27;s job starts from the flagged set. If that set is different tomorrow, the job is different.</p>
+<p>That is why &quot;we target what the report flags&quot; is a claim the tool can make, and &quot;you will get score X&quot; is not. The first describes an operation on a file you supply. The second describes a decision made by a system the tool does not own. A careful comparison between products should separate these two kinds of claim, because they look similar in a feature list and are not similar in meaning.</p>
+<p>The same logic applies to the file type. The page shows a re-check history for a single document, with a first report, a later report and a final state. A history is a record of what happened to that file. It is not a distribution of outcomes from which a promise could be inferred.</p>
+<h2>What the re-check workflow really commits to</h2>
+<p>The home page states that if a re-check still shows a result at or above the stated threshold, you import the new report and the remaining flagged passages are rewritten for free. The example history shows a first rewrite that used credits, a second round marked free, and a final state below the threshold. The text under it says that only the paragraphs still flagged in that round are rewritten next, and that you can repeat as needed.</p>
+<p>Read carefully, the commitment is about scope and cost: only the remaining passages, at no extra credits. It is not a commitment that the third report will show what you want. A tool can honestly promise to keep working on the still-flagged parts without promising that any detector will ever stop flagging natural academic prose. That is the line this wording holds.</p>
+<p>For budgeting, the rule is equally specific. You are charged only for the words actually rewritten. A targeted pass on a short flagged set is therefore a smaller job than a full-document rewrite, and a free round is described as free in the re-check history rather than folded into an estimate.</p>
+<h2>What is protected while the wording changes</h2>
+<p>A second part of the honest answer is what the rewrite refuses to do. The protected-elements section states that numbers, units, formulas, citations, terminology and the strength of a claim are kept exactly as they were, and that only the phrasing is rebuilt naturally. It adds that deliberate typos and grammar errors are not introduced to fool detectors.</p>
+<p>That last clause is the clearest signal of intent on the page. A method based on inserting errors might move a number in the short term, but it corrupts the document and it makes the author&#x27;s scientific claims harder to defend. The stated method is the opposite: keep the evidence fixed and rewrite the prose around it. If a reviewer asks what changed, the answer should be &quot;the sentences&quot;, not &quot;the data&quot;.</p>
+<p>The format claim belongs here too. DOCX, PPTX and TXT files come back with original styling untouched and no word limit. A score promise would have nothing to say about tables or headings. A workflow promise has to, because the document is the deliverable.</p>
+<h2>How to compare two tools without being misled</h2>
+<p>When you read a competitor&#x27;s page, translate each claim into one of three buckets. The first bucket is operations the tool performs on a file you supply, such as accept a DOCX, import a report, preserve a table. The second bucket is conditions the tool sets, such as a word limit, a file size limit or a credit rate. The third bucket is outcomes the tool claims to control, such as a guaranteed score.</p>
+<p>Only the first two buckets are comparable across products. The third is where marketing language lives. HumanPen&#x27;s pages stay in the first two: they describe accepted formats, a protected list, a targeting method, a re-check workflow and credit rules. They do not state a score you will receive. That is a deliberate choice, not an omission.</p>
+<p>Ask any vendor the same question: what exactly happens if the next report still flags the passage? A tool with a described workflow can answer with steps. A tool with a score promise has to repeat the promise, which tells you it has no answer.</p>
+<h2>Where the plan-first model fits</h2>
+<p>Document jobs are not the only path. Start Project describes a research-and-writing workflow in which you state the task, attach files, see a plan and start only after confirmation. Work is checked by a second system before delivery. Revisions are requested in the project, with the scope explained before work starts, and past versions are kept. Projects are kept for six months after the last activity.</p>
+<p>Those are all statements about process. Notice that none of them mention a score. The plan-first model exists to make the deliverable checkable: what did you ask for, what plan was confirmed, what came back, what changed in the next version. That is the same philosophy as the re-check history on the humanizer page. It replaces a promise about an outcome with a record of the work.</p>
+<h2>Frequently asked questions</h2>
+<h3>Does HumanPen state a target threshold anywhere?</h3>
+<p>The home page describes a re-check workflow in which passages still flagged at or above a stated threshold can be rewritten in a free round. It does not promise that any document will reach a particular score.</p>
+<h3>Do the rewrites use tricks such as deliberate misspellings?</h3>
+<p>No. The protected-elements section states that deliberate typos and grammar errors are not introduced to fool detectors. The described method is natural phrasing.</p>
+<h3>Will my numbers and citations change during a rewrite?</h3>
+<p>No. Numbers, units, formulas, citations, terminology and the strength of a claim are described as kept exactly as they were.</p>
+<h3>What is charged on a second pass?</h3>
+<p>The re-check workflow states that only the paragraphs still flagged in that round are rewritten, at no extra credits. The general rule is that you are charged only for the words actually rewritten.</p>
+<h3>Can I select passages myself instead of importing a report?</h3>
+<p>Yes. The page describes both routes: select passages yourself, or import an existing Turnitin or iThenticate AI report to target flagged text.</p>
+<h2>Sources</h2>
+<ul>
+<li>HumanPen home page — https://humanpen.net/ (accessed 2026-11-25)</li>
+<li>HumanPen Start Project — https://humanpen.net/projects (accessed 2026-11-25)</li>
+<li>HumanPen Developer API — https://humanpen.net/developers (accessed 2026-11-25)</li>
+</ul>
+<p><a href="https://research.humanpen.net/?utm_source=why-we-dont-promise-a-detector-score">Start Project</a></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

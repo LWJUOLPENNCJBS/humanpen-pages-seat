@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>300 dpi Is a Requirement, Not a Setting</title>
+<meta name="description" content="Journals ask for figures at 300 dpi. Most people read that as a checkbox in an export dialog and move on. It is not a checkbox. It is a statement about.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/three-hundred-dpi.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>300 dpi Is a Requirement, Not a Setting</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>Journals ask for figures at 300 dpi. Most people read that as a checkbox in an export dialog and move on. It is not a checkbox. It is a statement about how much detail exists in the file, and no export setting can add detail that was never there.</p>
+<h2>What the number actually constrains</h2>
+<p>A raster image has a fixed number of pixels. Printing at a given physical size and a given dpi requires a specific pixel count: 300 dpi at 85 mm wide means roughly 1000 pixels across. If your figure has 600, exporting it at 300 dpi produces a 300 dpi file with 600 pixels of information in it, which is not the same thing and will be rejected by anyone who checks.</p>
+<p>Vector figures sidestep this entirely. A line chart exported as vector has no resolution, and the dpi requirement does not apply to the parts that are vector.</p>
+<h2>The practical sequence</h2>
+<ol>
+<li>Decide the physical width the figure will occupy in the journal&#x27;s column grid.</li>
+<li>Compute the pixel width needed at 300 dpi.</li>
+<li>Regenerate the figure at that size rather than upscaling.</li>
+<li>Export, then check the pixel dimensions, not the metadata.</li>
+</ol>
+<p>The last step matters because &quot;300 dpi&quot; in the file header is a claim, and some tools will happily write that claim onto an image that cannot support it.</p>
+<h2>Where figures usually go wrong</h2>
+<p>The common failures are not exotic:</p>
+<ul>
+<li>A screenshot of a chart, which is a raster image of a raster image.</li>
+<li>A chart exported at screen size and then placed at print size, which is the same problem in a different order.</li>
+<li>A composite figure where one panel is sharp and the others are soft, because they were made at different times.</li>
+</ul>
+<p>All three are fixed at the source, not in the document.</p>
+<h2>Why this belongs in the same pass as the tables</h2>
+<p>Figures and tables are where a submission gets held up at the technical check, and both are formatting rather than research. The journal-standard output includes figures at 300 dpi and tables in the three-line form, in the same run as the language work, so the technical check and the prose check do not have to be two separate negotiations.</p>
+<p>That is the argument for doing them together: a document that is well written but has a 150 dpi figure is still a document that comes back.</p>
+<p>The formatting scope is described at <a href="https://research.humanpen.net/?utm_source=three-hundred-dpi">research.humanpen.net</a>.</p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

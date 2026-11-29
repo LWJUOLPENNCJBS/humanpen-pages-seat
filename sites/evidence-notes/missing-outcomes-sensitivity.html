@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Missing outcomes: why &quot;we noted the limitation&quot; is not a sensitivity analysis</title>
+<meta name="description" content="A trial reports a primary endpoint at six months for the patients it could follow. Some patients were lost, some missed the assessment, some died before.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/missing-outcomes-sensitivity.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>Missing outcomes: why &quot;we noted the limitation&quot; is not a sensitivity analysis</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>A trial reports a primary endpoint at six months for the patients it could follow. Some patients were lost, some missed the assessment, some died before it. The analysis in the paper handles that with a complete-case estimate plus a paragraph in the limitations. That paragraph is not an analysis, and reviewers increasingly say so.</p>
+<h2>The mechanism, stated plainly</h2>
+<p>Every missing outcome is a counterfactual you did not observe. If the missingness is unrelated to the outcome — which is almost never exactly true — the complete-case estimate is unbiased and the omission is harmless. If the people who dropped out were more likely to have the bad outcome, the complete-case estimate is biased in the optimistic direction, and no amount of prose repairs it.</p>
+<p>Two numbers decide how much this matters. The first is the proportion missing, overall and by arm. The second is the plausible difference in outcome between those observed and those missing. You know the first exactly and you have to argue the second, which is precisely why the analysis is a sensitivity analysis rather than an estimate.</p>
+<h2>What a useful one looks like</h2>
+<p>The standard construction is a tipping-point question: how different would the outcomes of the missing patients have to be, relative to the observed ones, for the conclusion to reverse? If the answer is &quot;they would have to be implausibly different&quot;, the finding is robust and you can say so with a number attached. If the answer is &quot;a modest difference would flip it&quot;, you have learned something important about your own result, and it belongs in the abstract rather than in a footnote.</p>
+<p>Multiple imputation answers a related but different question, and it depends on a model for the missing data that you also have to defend. It is not a synonym for sensitivity analysis, and presenting one as the other is the most common error in this area.</p>
+<blockquote>The point of the sensitivity analysis is not to make the missingness go away. It is to show how much the conclusion depends on an assumption you cannot test.</blockquote>
+<h2>Why this is a pipeline problem</h2>
+<p>Doing this properly means running the primary analysis several times under different assumptions, and keeping every version of the table straight. By hand, that is a day of copying numbers between documents and a real risk of transcribing the wrong column into the manuscript. Done in code, it is a loop with a parameter, and the output table labels each scenario so the reader can see what changed.</p>
+<p>The worked example on HumanPen&#x27;s project page is exactly this shape: an analysis set of 19,435 patients, death or dependency at six months as the main endpoint, and roughly 150 missing outcomes handled with a sensitivity analysis rather than a limitation sentence. The delivery is a report, the figures, and the code — so the sensitivity runs are re-derivable instead of being three numbers in a table with no provenance.</p>
+<h2>What this does not settle</h2>
+<p>A sensitivity analysis cannot tell you which assumption is true. It bounds the space of conclusions consistent with the data you have, and the interpretation still belongs to the authors. It also cannot fix a missingness mechanism that is informative in a way you have not modelled — if dropout was driven by an unmeasured variable that also drives the outcome, every method here is working inside an assumption that the data cannot check.</p>
+<p>And it does not substitute for follow-up. If the missingness is large, the honest response is often to describe the result as hypothesis-generating and to say in the abstract that the estimate is sensitive to the assumption, not to produce a confident number with a caveat.</p>
+<h2>A short checklist</h2>
+<ul>
+<li>Report the number missing, by arm, at each time point.</li>
+<li>State the primary analysis population and how it was defined.</li>
+<li>Run at least one tipping-point or worst-case analysis and report the threshold.</li>
+<li>Put the conclusion&#x27;s sensitivity in the abstract if it is material.</li>
+<li>Ship the code, so a reader who disagrees with the assumption can rerun it.</li>
+</ul>
+<p>&lt;https://research.humanpen.net/?utm_source=evidence-notes&gt;</p>
+<p><em>Boundary: this note describes a statistical practice. It is not clinical or statistical advice for a specific dataset, and it makes no claim about the acceptability of any manuscript.</em></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confirm the plan before anything runs</title>
+<meta name="description" content="There is a specific failure that automation makes worse rather than better: you hand over a vague request, the system works for twenty minutes, and what.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/plan-gate-before-run.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>Confirm the plan before anything runs</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>There is a specific failure that automation makes worse rather than better: you hand over a vague request, the system works for twenty minutes, and what comes back is competent work on the wrong question. Nothing was broken. The brief was.</p>
+<p>The fix is sequencing, not intelligence. Show the plan, get the confirmation, then run.</p>
+<h2>Why the confirmation has to come before the work, not after</h2>
+<p>A plan is cheap to change and expensive to discover late. If the plan is &quot;descriptive table of baseline characteristics, then a mixed model with site as a random intercept, then a sensitivity analysis excluding the two centres that enrolled fewer than ten patients&quot;, an author can read that in thirty seconds and say: no, the primary analysis should be a fixed effect for site, and I want the sensitivity analysis on the per-protocol set instead.</p>
+<p>That correction costs nothing at that moment. Made after delivery, it costs a rerun, a set of regenerated figures, and — the part people underestimate — a real risk that one of the old numbers survives into the manuscript because it was copied while the rerun was in progress.</p>
+<blockquote>A plan you can read in thirty seconds is worth more than a delivery you have to reverse-engineer.</blockquote>
+<h2>What a plan should contain</h2>
+<p>Enough that confirmation means something:</p>
+<ul>
+<li>the input files and what each one is assumed to be;</li>
+<li>the cleaning steps that change the analysis set, not just the ones that load it;</li>
+<li>the endpoint, the comparison, and the population;</li>
+<li>the model, including how repeated measures and clustering are handled;</li>
+<li>what will be produced: which tables, which figures, which code;</li>
+<li>what will not be done, stated explicitly.</li>
+</ul>
+<p>The last item is the one most often omitted and the most useful. &quot;Will not impute&quot;, &quot;will not adjust for multiple comparisons&quot;, &quot;will not include the interim data&quot; — each of those sentences prevents a misunderstanding later, and each is a decision that someone has to own.</p>
+<h2>The failure mode of the other direction</h2>
+<p>The opposite mistake is a plan so granular that confirming it is as much work as reading the output. If the plan is forty bullet points of library calls, the author stops reading at item six and clicks approve, which converts the gate into a formality. The plan should be at the level of statistical decisions, not implementation detail.</p>
+<p>There is a middle setting: decisions the author owns are in the plan; decisions the implementation owns are not. Nobody needs to approve a random seed policy. Everybody needs to approve the primary contrast.</p>
+<h2>How the gate is described in the product</h2>
+<p>HumanPen&#x27;s project page puts the gate in the flow itself: describe the task and attach the files, review the plan, and work starts only after your approval — with the delivery described as a report, charts and code arriving after a check by a second AI. The description of the worked example shows the same structure in miniature: the analysis set defined, the main endpoint named, a sensitivity analysis flagged, and then &quot;please confirm the plan&quot;.</p>
+<p>That is a specific claim about ordering, and it is the right one to make: a plan gate that can be skipped is not a gate.</p>
+<h2>What a gate cannot do</h2>
+<p>It cannot make a bad plan good. Approving a wrong model faster does not help, and a confirmation step can create false confidence — &quot;I approved it, so it must be right&quot;. The gate transfers a decision to the person best placed to make it; it does not make that decision correct.</p>
+<p>It also does not remove the need to read the output. A plan that is followed exactly can still produce a result that surprises you, and that surprise is information, not a defect.</p>
+<h2>A protocol that survives deadlines</h2>
+<p>Write the plan into the manuscript&#x27;s methods section as you confirm it. If a sentence in the plan cannot be written as a methods sentence, it was not a decision, it was a wish. This single habit catches most vague briefs before they become twenty minutes of wasted work.</p>
+<p>&lt;https://research.humanpen.net/?utm_source=evidence-notes&gt;</p>
+<p><em>Boundary: this note describes a workflow property and one product&#x27;s stated flow. It does not claim that any plan is correct, and approval is the author&#x27;s decision, not the service&#x27;s.</em></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

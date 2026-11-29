@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPU Training Is Not Supported, and That Is Worth Knowing Before You Upload</title>
+<meta name="description" content="The documentation says it plainly: GPU training is not yet supported. Analysis runs on Python or R. That sentence saves a certain kind of user a wasted.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/no-gpu.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>GPU Training Is Not Supported, and That Is Worth Knowing Before You Upload</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>The documentation says it plainly: GPU training is not yet supported. Analysis runs on Python or R. That sentence saves a certain kind of user a wasted afternoon, so it is worth unpacking rather than skimming.</p>
+<h2>Who this is for, and who it is not for</h2>
+<p>This is built for the document end of research: a paper that needs its analysis reproduced, its tables rebuilt to a journal&#x27;s standard, its citations checked, its prose tightened. The analysis runs in Python or R, which covers a very large share of what a social scientist, clinician, or engineer actually does to produce a table.</p>
+<p>It is not a training environment. If your work is fine-tuning a model, training an embedding space, or running a large simulation that needs a GPU, this is the wrong tool and no amount of prompt engineering changes that.</p>
+<h2>The boundary is honest, not temporary</h2>
+<p>&quot;Not yet supported&quot; is a statement about the current state, not a roadmap promise. Treat it that way. Plan the work as if the GPU will never appear, and if it does, that is a bonus rather than a dependency.</p>
+<p>The practical consequence is that you should separate two things that often get bundled:</p>
+<ul>
+<li>The document work, which this handles: analysis reproduction, formatting, tables, figures, references, language.</li>
+<li>The compute, which it does not: training, heavy numerical work, anything that needs accelerated hardware.</li>
+</ul>
+<p>Run the second in your own environment, export the artifacts, and bring the document in with the numbers already fixed.</p>
+<h2>What the boundary implies for your uploads</h2>
+<p>The tool reads the files you give it: Excel, CSV, Word, PDF, and zip, up to 5 GB total per project. It runs the analysis in Python or R, and analyses originally written in SPSS or Stata are performed in Python or R rather than by running those programs.</p>
+<p>If your source data live in Wind or CNKI, export them first. The tool does not reach into those platforms; it works from files.</p>
+<p>A GPU is not required for any of that, which is exactly why the limitation sits where it does. The heavy compute in this workflow is not matrix multiplication. It is reading a manuscript carefully, checking a reference against a database, and holding a journal&#x27;s style rules in your head for forty pages.</p>
+<p>That is also why the machine is a dedicated cloud computer per project, and why the sandbox is separate: your document is not sharing a runtime with someone else&#x27;s job, and it is not used to train anything.</p>
+<p>If you are deciding whether this fits, the honest test is one question: does the output you need end up in a document? If yes, continue. If no, this is not the tool.</p>
+<p>The full scope is described at <a href="https://research.humanpen.net/?utm_source=no-gpu">research.humanpen.net</a>.</p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

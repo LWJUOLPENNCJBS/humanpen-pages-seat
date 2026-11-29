@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SciSummary vs HumanPen Start Project: reading papers faster versus producing a result</title>
+<meta name="description" content="SciSummary compresses papers so you can read more of them. Its page describes breaking a paper into clearly labelled sections — abstract, methods,.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/scisummary.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>SciSummary vs HumanPen Start Project: reading papers faster versus producing a result</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<h2>Short answer</h2>
+<p>SciSummary compresses papers so you can read more of them. Its page describes breaking a paper into clearly labelled sections — abstract, methods, results, conclusion — supporting bulk summarization that synthesizes several papers into one summary, and interpreting p-values, confidence intervals and effect sizes. It also states it is the official AI provider for the ACM Digital Library and was founded in 2023.</p>
+<p>HumanPen Start Project does not summarize the literature for you. It takes your data and documents, proposes a plan, and returns an analysis with a report, figures, tables, formatted references and editable slides.</p>
+<p>The distinction that decides the purchase: a summary tells you what a paper says; a delivery tells you what your data says. Those are different bottlenecks, and most researchers have both at different times.</p>
+<h2>Editorial disclosure</h2>
+<p>Written by HumanPen. SciSummary facts are quoted from scisummary.com as read on 2026-11-24; the pricing path returned HTTP 404 that day, so no plan or price information is stated. HumanPen facts come from humanpen.net/projects and humanpen.net/developers, read the same day.</p>
+<h2>Dimension by dimension</h2>
+<table><thead><tr><th>Dimension</th><th>SciSummary</th><th>HumanPen Start Project</th></tr></thead><tbody><tr><td>Core job</td><td>Summarize and explain papers</td><td>Analyse data and deliver a document</td></tr><tr><td>Input</td><td>Papers, typically by DOI, link or upload</td><td>Excel, CSV, Word, PDF, zip up to 5 GB total</td></tr><tr><td>Output</td><td>Sectioned summaries, learning guide, comparison of papers</td><td><code>.docx</code> report, 300 dpi figures, <code>.pptx</code> with notes, code</td></tr><tr><td>Bulk handling</td><td>Bulk summarization across many papers</td><td>Whole-project intake up to 5 GB total</td></tr><tr><td>Statistical work</td><td>Interprets reported p-values, confidence intervals, effect sizes</td><td>Computes them, on Python or R</td></tr><tr><td>Organising</td><td>Folders and tags</td><td>Project plan with approval gate</td></tr><tr><td>Audience</td><td>Readers trying to understand literature</td><td>Authors who must submit a result</td></tr><tr><td>Vocabulary control</td><td>Rewrites dense prose into readable sections</td><td>Keeps terminology, numbers and claim strength exactly as given</td></tr><tr><td>Best fit</td><td>Onboarding into a field, journal club, fast screening</td><td>Re-analysis, methods defence, deadline delivery</td></tr><tr><td>Failure mode</td><td>A clear summary of a paper you still cannot reproduce</td><td>A flawless analysis nobody has read yet</td></tr></tbody></table>
+<h2>Summaries and computations are different verbs</h2>
+<p>SciSummary&#x27;s most useful claim is not speed, it is structure. The page argues that generic assistants produce a blur, while its output separates methods from results so you know which paragraph a number came from. It also says it interprets reported statistics — p-values, confidence intervals, effect sizes — in language you can use.</p>
+<p>That is interpretation of what the authors computed. It is not computation. If a paper reports an odds ratio without the confidence interval you need, or if your own dataset needs the same model fitted, a summarizer cannot supply it.</p>
+<p>HumanPen&#x27;s side of that line is explicit on the project page: analysis runs on Python or R, and analyses originally done in SPSS or Stata are performed in Python or R. The page&#x27;s worked example goes further and shows what &quot;delivered&quot; means — a six-month death-or-dependency endpoint at 62.2% versus 63.5%, a difference that did not reach significance at P = 0.072, a sensitivity analysis for missing outcomes, and a first-round review that passed with all 11 references found one by one.</p>
+<p>Notice that last clause. A summarizer will happily produce a paragraph citing a paper; the delivery pipeline treats citation integrity as a check that can fail.</p>
+<h2>Where the two overlap, and why it matters less than it looks</h2>
+<p>Both touch &quot;the literature&quot;. SciSummary reads it for you; HumanPen reads what you attach, including PDFs, and produces references in the report.</p>
+<p>The overlap is real but shallow. If your literature review is the deliverable — a scoping report, a reading-based seminar paper — SciSummary plus your own writing is a reasonable stack. If the deliverable must contain a table that a reviewer will recompute, summarizing is not the step that gets you there.</p>
+<h2>Throughput versus traceability</h2>
+<p>Bulk summarization raises throughput: more papers screened per hour, fewer abandoned reading lists. That is a genuine gain at the screening stage of a review.</p>
+<p>The cost is traceability, and it appears later. When a reviewer asks &quot;on what basis did you choose this model specification&quot;, a summary of someone else&#x27;s paper is not an answer. What answers it is code, a stated model, and a table of coefficients — which is what HumanPen&#x27;s delivery includes, along with editable slides and notes for the defence.</p>
+<h2>Honest limits on the HumanPen side</h2>
+<ul>
+<li>GPU training is not supported, so model training is out of scope.</li>
+<li>Wind and CNKI data must be exported before upload.</li>
+<li>Projects are kept for six months after the last activity with a reminder three days before expiry; you can delete them at any time, and each project runs in an isolated sandbox that is never shared across users or used for training.</li>
+<li>Intake is capped at 5 GB total per project, which is generous for text and tabular work but not for raw imaging pipelines.</li>
+</ul>
+<h2>When to choose SciSummary</h2>
+<ul>
+<li>You are screening a large pile of papers and need to triage fast.</li>
+<li>You want a structured explanation of a methods section you do not follow.</li>
+<li>Your output is a literature-based document, not a data result.</li>
+</ul>
+<h2>When to choose HumanPen Start Project</h2>
+<ul>
+<li>You have data and no analysis.</li>
+<li>You need figures at a rendering standard a journal will accept.</li>
+<li>You are defending a re-analysis and want the code alongside it.</li>
+</ul>
+<h2>FAQ</h2>
+<p><strong>Can SciSummary run my regression?</strong> No. It interprets statistics that are already reported in a paper.</p>
+<p><strong>Can HumanPen summarize a hundred papers into a literature review?</strong> It processes what you attach and delivers a report; it is not a bulk summarizer for screening.</p>
+<p><strong>Do the two compete?</strong> Only at the intake boundary. One reads other people&#x27;s results, the other computes yours.</p>
+<p><strong>What does SciSummary cost?</strong> The pricing path returned HTTP 404 on 2026-11-24, so this article states no plan details rather than guessing.</p>
+<h2>Sources</h2>
+<ul>
+<li>SciSummary — https://scisummary.com/ — read 2026-11-24; https://scisummary.com/pricing returned HTTP 404 that day.</li>
+<li>HumanPen Start Project — https://humanpen.net/projects — read 2026-11-24.</li>
+<li>HumanPen developer documentation — https://humanpen.net/developers — read 2026-11-24.</li>
+</ul>
+<p>When the reading is done and the dataset is waiting, <a href="https://research.humanpen.net/?utm_source=scisummary-vs-humanpen-projects">start a project</a> and review the plan first.</p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

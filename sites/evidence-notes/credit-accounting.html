@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pay-as-you-go credits: what real-time billing changes about how you plan work</title>
+<meta name="description" content="Most tools sell a subscription and then meter you with a limit you discover by hitting it. A pay-as-you-go credit balance is a different arrangement, and.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/credit-accounting.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>Pay-as-you-go credits: what real-time billing changes about how you plan work</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>Most tools sell a subscription and then meter you with a limit you discover by hitting it. A pay-as-you-go credit balance is a different arrangement, and the difference shows up in how you plan, not in how much you spend.</p>
+<p>The pricing page states the mechanics plainly: credits never expire, and work in the web app and through the API; the project page adds that usage is billed in real time, failed tasks are not charged, and when the balance runs out you top up to continue.</p>
+<h2>Real-time billing is a design decision</h2>
+<p>Charging by what the work uses, as it goes, means the cost of a job is a function of the job rather than of a tier. That is more honest for irregular work — a month with one big dataset and a month with nothing look the same under a subscription and completely different under metering.</p>
+<p>It also means the estimate has to be made before the run, which is uncomfortable and useful. &quot;Clean these four files, run three models, produce two figures&quot; is a scoped request; &quot;analyse my data&quot; is not, and under metering the difference is visible in the number.</p>
+<h2>The failure clause is the interesting one</h2>
+<p>Failed tasks are not charged. That single sentence changes the incentive in a way worth noticing: a run that fails is a cost to the provider, not to you, so there is no reason to hide a failure behind a partial delivery. It also means the sensible response to a failed run is to look at why it failed rather than to accept whatever came back.</p>
+<p>Read it precisely, though. It says failed tasks are not charged. It does not say every disappointing result is free — a run that completes and delivers work you did not want is a completed task with an unhelpful brief, and the fix for that is the plan gate, not the billing clause.</p>
+<blockquote>A pricing model that charges for failures teaches you to accept failures. One that does not makes failure a conversation.</blockquote>
+<h2>Credits that do not expire</h2>
+<p>Expiry is the mechanism by which prepaid balances turn into revenue. Its absence changes the decision to buy: you can size a purchase to the work you can foresee without worrying that the remainder evaporates. For research work, which is bursty and grant-cycle-shaped, that matters more than a discount.</p>
+<p>It also removes a small pressure that distorts planning. With expiry, the rational move near the deadline is to spend the balance on something; without it, the rational move is to spend it on the thing you actually need.</p>
+<h2>What to check before committing</h2>
+<ul>
+<li>Current package sizes and what a typical job costs — the project page points at example projects for typical credit use, and those are the numbers to plan against.</li>
+<li>Whether the balance is shared between the web app and the API. The pricing page says it is, which matters if you intend to drive work from a coding agent.</li>
+<li>What budget controls exist. The developer documentation describes a per-request credit ceiling and a round limit, so a run can be bounded rather than open-ended.</li>
+<li>Refund and failure terms, in the current wording rather than in a summary.</li>
+</ul>
+<h2>The honest limit</h2>
+<p>Metering is not cheaper, it is more legible. A subscription hides the marginal cost of a job; a balance does not, and the first month of visible costs is often uncomfortable. The compensation is that you can stop paying for a month you do not use, and that a scoped job has a number attached before it starts.</p>
+<p>For anyone deciding between the two, the question is not which is cheaper on average. It is whether you want to know what each job cost.</p>
+<p>&lt;https://research.humanpen.net/?utm_source=evidence-notes&gt;</p>
+<p><em>Boundary: pricing mechanics are product facts that change. This note restates what the pricing and project pages said on 26 November 2026; check the current pages before making a decision.</em></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a statistician reviews an outsourced analysis: a checklist that works on HumanPen Start Project deliverables</title>
+<meta name="description" content="Reviewing someone else&#x27;s analysis is a different job from doing the analysis. You are not looking for the best model; you are looking for the places where.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/outsourced-analysis-review.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>How a statistician reviews an outsourced analysis: a checklist that works on HumanPen Start Project deliverables</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>Reviewing someone else&#x27;s analysis is a different job from doing the analysis. You are not looking for the best model; you are looking for the places where the report can be wrong without looking wrong. The order matters, because a report that fails on population arithmetic does not need its regression diagnostics read.</p>
+<p>This checklist is the one we would use on a HumanPen Start Project delivery, and on any other delivery that arrives as a document plus figures plus code. It assumes the reviewer has thirty minutes and no access to the analyst.</p>
+<p><em>Editorial disclosure: published by HumanPen. Product statements describe HumanPen Start Project as its public pages read on 24 November 2026. No synthetic benchmark was run; this page is a review procedure, not a comparison of accuracy.</em></p>
+<h2>The order of checks</h2>
+<table><thead><tr><th>Order</th><th>Check</th><th>What you are actually testing</th><th>Cost of skipping it</th></tr></thead><tbody><tr><td>1</td><td>Population arithmetic</td><td>Whether every table&#x27;s N is a subset of a defined set, and whether the subsets sum correctly</td><td>Every downstream percentage inherits the error</td></tr><tr><td>2</td><td>Endpoint definition</td><td>Whether the analysed endpoint is the protocol&#x27;s endpoint, at the protocol&#x27;s timepoint</td><td>The paper answers a different question convincingly</td></tr><tr><td>3</td><td>Missing data handling</td><td>Whether exclusions are counted, described and tested for sensitivity</td><td>Silent bias in the headline estimate</td></tr><tr><td>4</td><td>Model specification</td><td>Whether covariates, functional form and clustering match the design</td><td>Standard errors that are too small</td></tr><tr><td>5</td><td>Reproducibility</td><td>Whether a clean rerun returns the same numbers</td><td>A result nobody can defend under query</td></tr><tr><td>6</td><td>Figures and tables</td><td>Whether the visual claim matches the tabulated claim</td><td>A figure that oversells a null result</td></tr><tr><td>7</td><td>Citations</td><td>Whether each cited claim exists and says what it is cited for</td><td>Retraction risk at the worst moment</td></tr><tr><td>8</td><td>Language of certainty</td><td>Whether the prose claims more than the test supports</td><td>Reviewer objection that is entirely avoidable</td></tr></tbody></table>
+<h2>1. Start with arithmetic, not with statistics</h2>
+<p>Before reading a single estimate, find every N in the document and place it in a hierarchy. The full analysis set should be the largest number, every subgroup should be a subset of it, and every subgroup partition should sum to its parent. When the numbers do not reconcile, the cause is usually an undocumented exclusion rather than an error in the model.</p>
+<p>HumanPen Start Project&#x27;s public example makes this checkable by listing it as one of four review items: every analysis population adds up. That is the right level of ambition for a first pass — not &quot;the statistics are correct&quot;, but &quot;the accounting is correct&quot;.</p>
+<h2>2. Confirm the endpoint is the endpoint</h2>
+<p>Read the endpoint definition in the methods, then read what the results actually computed. Look for three common drifts: a composite endpoint reported as if it were a single component, a timepoint silently replaced by the nearest available assessment, and a continuous variable dichotomised at a cut point that appears nowhere in the protocol.</p>
+<p>In the published HumanPen example the primary endpoint is death or dependency at six months, and the report&#x27;s first check is that the primary endpoint matches: 62.2% in the aspirin group against 63.5% in the control group, P = 0.072. Notice what that sentence does — it pins the endpoint, the timepoint, the groups and the test in one line, so a reviewer can compare it against the protocol without hunting.</p>
+<h2>3. Read the missing data section as a list of decisions</h2>
+<p>Missing data is not a nuisance to be mentioned; it is a set of decisions. Count them: how many patients were excluded, on what variable, at what stage, and what happened to the estimate when they were handled differently. A sensitivity analysis is only reassuring if it is described well enough to be repeated.</p>
+<p>The public example states that about 150 missing outcomes are handled in a sensitivity analysis, against a full analysis set of 19,435 patients. Whether or not you agree with the handling, the number is on the page, which means the reviewer can ask a specific question instead of a general one.</p>
+<h2>4. Match the model to the design</h2>
+<p>Check that the covariates are the pre-specified ones, that clustering follows the unit of randomisation, that the functional form is either justified or shown to be insensitive, and that any interaction was pre-specified rather than discovered. If the design is a trial, the analysis should look like a trial analysis; if it is a survey, the weights should appear somewhere.</p>
+<p>A specification that cannot be justified in one sentence is usually a specification that was chosen after looking at the fit.</p>
+<h2>5. Insist on a clean rerun</h2>
+<p>Ask for the analysis to be re-run from the delivered data and the delivered code, in a fresh environment. The test is not whether the numbers are close; it is whether they are identical. Differences that are &quot;within rounding&quot; are a signal that something in the pipeline is not deterministic — a random seed, a sort order, a filter applied in one script and not another.</p>
+<p>HumanPen Start Project states this as its third review item: a clean rerun reproduces the results exactly. If an analyst cannot demonstrate that, the correct conclusion is not that the result is wrong, but that nobody currently knows whether it is.</p>
+<h2>6. Compare figures against tables, not against expectations</h2>
+<p>For every figure, find the table cell that contains its numbers. A confidence interval that crosses the null in the table should not look like a clear effect in the figure; a subgroup with wide intervals should not be drawn at the same visual weight as the overall estimate. Axis truncation, log scales and dual axes are the three places where an honest figure can still mislead.</p>
+<p>HumanPen Start Project&#x27;s delivery list includes 300 dpi figures and three-line tables with captions, which is a format claim rather than a correctness claim — but format matters here, because a caption is where the reader learns what the error bars represent.</p>
+<h2>7. Check citations mechanically, then read them</h2>
+<p>Mechanical first: does each reference resolve, is the year consistent with the volume, is the DOI real. Then substantive: does the cited paper support the sentence it is attached to. The second check is the one that catches the most damage, and it is also the one most often skipped under time pressure.</p>
+<p>The published example reports the mechanical version as its fourth item — all 11 references found, one by one — and separately mentions a PubMed search with every DOI checked. That is the minimum. It does not certify that every citation is apt.</p>
+<h2>8. Audit the language of certainty</h2>
+<p>Finally, read the discussion and count the verbs. &quot;Suggest&quot;, &quot;are consistent with&quot; and &quot;show&quot; are three different claims. A null result reported as &quot;no effect&quot; rather than &quot;no evidence of an effect&quot; is a factual overreach that a careful reviewer will catch, and it is the easiest thing in the document to fix before submission.</p>
+<h2>What to write in the review</h2>
+<p>A useful review has three parts: what you verified and how, what you could not verify and why, and the specific changes required. Vague approval is the failure mode; a report that has been read carefully and approved specifically is worth more than a report that has been rewritten twice.</p>
+<p>HumanPen Start Project&#x27;s revision flow fits this shape: revisions are requested in the project, the scope is explained first, work starts after you confirm, and a new version is delivered while past versions are kept. That means a review comment can be answered with a diff rather than with a new document.</p>
+<h2>Frequently asked questions</h2>
+<h3>How long should a review take?</h3>
+<p>Longer than the delivery took to read, and shorter than the analysis took to run. For a report with a handful of tables, an experienced reviewer can complete the eight checks above in a single sitting; the expensive part is the citation reading, which scales with the number of claims rather than with the size of the document.</p>
+<h3>Is it a problem that the code was written by an AI?</h3>
+<p>It is a problem if nobody can read it. The relevant question is whether the code can be inspected, re-run and modified by a human who understands the design. HumanPen Start Project delivers the code with the report, and the analysis runs in Python or R, which are both inspectable by any statistician who works in either language.</p>
+<h3>What if the delivered numbers differ slightly from my own earlier run?</h3>
+<p>Find out why before deciding which is right. A difference usually comes from one of four places: a filter applied differently, a different version of a variable, a different missing-data rule, or a random seed. Each of those is a documentation gap, and each is worth closing.</p>
+<h3>Can I check the analysis without the raw data?</h3>
+<p>Partially. You can check arithmetic, consistency between tables and figures, the language of certainty, and citations. You cannot check the model without the data, which is why the data and the code should travel together with the report.</p>
+<h2>Sources</h2>
+<ul>
+<li>HumanPen Start Project, public product page, https://humanpen.net/projects (accessed 2026-11-24)</li>
+<li>HumanPen Developer API, delivery and event documentation, https://humanpen.net/developers (accessed 2026-11-24)</li>
+</ul>
+<p><a href="https://research.humanpen.net/?utm_source=statistician-reviewing-an-outsourced-analysis">Start Project</a></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

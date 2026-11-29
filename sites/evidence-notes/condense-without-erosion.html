@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Condense is not the same operation as cutting</title>
+<meta name="description" content="Shortening a manuscript to a word count is usually described as trimming, and that framing is why it goes wrong. Trimming implies removing material from.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/condense-without-erosion.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>Condense is not the same operation as cutting</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>Shortening a manuscript to a word count is usually described as trimming, and that framing is why it goes wrong. Trimming implies removing material from the edges. What a word limit actually demands is deciding which claims the paper can still support once the supporting detail is gone.</p>
+<h2>Three operations people call &quot;shortening&quot;</h2>
+<p><strong>Compression.</strong> The same claim in fewer words. &quot;It is possible to observe that the effect appears to be larger in the subgroup&quot; becomes &quot;the effect was larger in the subgroup&quot;. This is pure gain and it is where most of the savings are.</p>
+<p><strong>Deletion.</strong> Removing a claim and everything that supports it. Also legitimate, and the only honest way to hit a tight limit when the paper is trying to do too much.</p>
+<p><strong>Erosion.</strong> Keeping the sentence and dropping the qualifier, the n, the confidence interval, or the caveat. This is what happens when someone shortens by deleting words rather than by choosing claims, and it is how a hedged finding becomes an overstated one.</p>
+<p>The first two are editorial decisions. The third is a defect, and it is invisible to a word counter — every version is the same length requirement, only one of them is defensible.</p>
+<blockquote>A word limit is a request to remove claims, not to remove hedges.</blockquote>
+<h2>The numbers that cannot be compressed</h2>
+<p>There is a class of content where compression is not available: sample sizes, effect estimates with intervals, p-values for the primary comparison, the definition of the analysis population, and the direction of every reported effect. These are load-bearing. Removing one changes what the paper asserts, even when the sentence still reads smoothly.</p>
+<p>An honest condensation pass treats those as fixed points and works around them. If the limit cannot be met without touching them, the paper needs a supplement, not a tighter sentence.</p>
+<h2>Where a tool can help, and where the decision stays</h2>
+<p>HumanPen lists Condense among its tools. The reasonable scope of that kind of feature is the compression layer: finding the phrases that carry no information, the sentences that restate the previous one, the method description that repeats what the figure legend already says.</p>
+<p>It cannot decide which claim to drop, because that is a judgement about what the paper is for. And it should not be trusted to preserve meaning by default in a technical sentence — a compressed methods sentence can lose the one clause that made the procedure reproducible, and it will still read well.</p>
+<p>That is why the check after condensation is not &quot;does it read well&quot; but &quot;does every number, unit and qualifier still match the analysis output&quot;.</p>
+<h2>A working protocol</h2>
+<ol>
+<li>Fix the limit and the fixed points before starting.</li>
+<li>Compress first, everywhere, and measure how far that gets you. Often it is most of the way.</li>
+<li>If still over, choose which claims to delete — as whole units, with their evidence.</li>
+<li>Diff the result against the analysis output for every number.</li>
+<li>Read the abstract separately. It is the section most often damaged, because it is the most compressed already.</li>
+</ol>
+<h2>The thing to refuse</h2>
+<p>Refusing to erode a claim is not stubbornness. A manuscript that fits the limit by dropping the confidence interval is a manuscript that will be read as more certain than the data allow, and the correction, when it comes, is worse than the cut would have been.</p>
+<p>&lt;https://research.humanpen.net/?utm_source=evidence-notes&gt;</p>
+<p><em>Boundary: this note describes an editorial operation and the stated scope of one tool. It does not claim any specific text will meet a specific limit, and it does not replace the author&#x27;s judgement about which claims to keep.</em></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

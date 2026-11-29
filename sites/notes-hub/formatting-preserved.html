@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What &quot;formatting preserved&quot; actually means in HumanPen, and what it does not</title>
+<meta name="description" content="&quot;Formatting preserved&quot; is one of those phrases that sounds absolute and never is. Every document tool means something slightly different by it. This page.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/formatting-preserved.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>What &quot;formatting preserved&quot; actually means in HumanPen, and what it does not</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>&quot;Formatting preserved&quot; is one of those phrases that sounds absolute and never is. Every document tool means something slightly different by it. This page states exactly what HumanPen&#x27;s public pages claim, where the claim stops, and what you should check on the file that comes back. The aim is not to sell the phrase but to make it testable.</p>
+<p>The claim itself is modest when read literally. HumanPen says a DOCX, PPTX or TXT file comes back with its original styling untouched however long the document. It also names a set of protected elements that are kept exactly as they were: numbers, units, formulas, citations, terminology and the strength of a claim. Only the phrasing is rebuilt. Those two statements together describe a document-level rewrite, not a re-creation of your layout from scratch.</p>
+<p><em>Editorial disclosure: this page is published by HumanPen. Product statements describe HumanPen as its public pages read on 25 November 2026. No synthetic benchmark was run. Credit use depends on the work you confirm, so no total price is quoted here.</em></p>
+<h2>The claim, element by element</h2>
+<table><thead><tr><th>Element</th><th>What the public page says</th><th>What you should still check</th></tr></thead><tbody><tr><td>Overall file type</td><td>DOCX, PPTX and TXT are accepted and the file returns as an editable document</td><td>Open it in your own word processor, not a preview pane</td></tr><tr><td>Styling</td><td>Original styling untouched, however long the document</td><td>Compare a styled heading and a body paragraph with the original</td></tr><tr><td>Bold, links and styles</td><td>Kept</td><td>Search for a link target and confirm it still resolves</td></tr><tr><td>Tables and numbering</td><td>In place; original table layout kept</td><td>Look at a multi-page table and its caption</td></tr><tr><td>Numbers and units</td><td>Kept exactly as they were</td><td>Diff every numeric cell against your source table</td></tr><tr><td>Formulas and maths</td><td>Inline and display maths intact</td><td>Open one equation, not just its rendered line</td></tr><tr><td>Citations</td><td>Untouched</td><td>Check one in-text citation and its reference-list entry</td></tr><tr><td>Terminology</td><td>Protected</td><td>Compare your defined terms against a glossary</td></tr><tr><td>Strength of a claim</td><td>Kept as it was</td><td>Read the verbs: &quot;associated with&quot; must not become &quot;caused&quot;</td></tr></tbody></table>
+<p>The table is deliberately split into two kinds of row. The first group is what the page states. The second is what a careful author verifies anyway, because a formatting claim is a statement about the tool&#x27;s behaviour, not about the correctness of your manuscript.</p>
+<h2>What &quot;untouched styling&quot; does mean</h2>
+<p>Styling here refers to the visible structure of a document that a word processor manages: paragraph styles, bold and italic runs, link formatting, numbering, table layout and captions. The home page shows a before-and-after example in which a heading, a group statistics table with a control row, and the surrounding numbering remain in place while the sentence above the table changes. The text underneath the example names what survived: bold, links and styles kept; tables and numbering in place; original table layout kept.</p>
+<p>For a thesis or a journal submission, this is the part that saves the most rework. A rewrite that returns plain text forces you to rebuild every heading level, reapply every caption style and re-check every cross-reference. A rewrite that returns the same document with changed sentences lets you read the result as a document. That is the practical content of the claim.</p>
+<p>Length is part of it too. The page states there is no word limit for these document jobs and that the styling is kept however long the document. In practice, that means the check you perform should be done on the pages you care about most, not only on the first page. A long chapter is where numbering and cross-references tend to drift, if they drift at all.</p>
+<h2>What it does not mean</h2>
+<p>It does not mean the tool re-types your equations. Formula and maths are listed as protected and intact, which is a promise not to alter them, not a promise to re-render them more beautifully. If an equation is already ugly in the original, it will still be ugly in the return. The same applies to a table whose design was a poor choice in the first place. Preserving a layout preserves your decisions, good and bad.</p>
+<p>It does not mean the tool edits a reference library. Citations are kept, and a supplied report can be checked for references found one by one, but there is no metadata store behind the document. It does not mean the tool fixes a broken citation that was already broken. Protected means unchanged, not repaired.</p>
+<p>It does not mean a new document is created in a different template. There is no &quot;convert to journal style&quot; promise in the phrase. If the target venue has its own file template, moving the content into that template is still your job, and doing it before the rewrite is usually easier than doing it after.</p>
+<p>Finally, it does not mean a detector score. The pages describe a targeted rewrite and a re-check workflow. They do not state that any particular score will follow, and the protected-elements section explicitly says the tool does not introduce deliberate typos or grammar errors to mislead a detector.</p>
+<h2>The protected list is the real specification</h2>
+<p>Of all the wording on the page, the protected-elements list is the most useful to an author. Numbers, units, formulas, citations, terminology and the strength of a claim are kept exactly as they were. Only the phrasing is rebuilt naturally. That list tells you what kind of pass to expect: a linguistic pass over sentences, with the scientific content held fixed.</p>
+<p>It also tells you where to aim your verification. A reviewer&#x27;s worst discovery is not an awkward sentence; it is a changed result. If the tool keeps the number, unit, formula, citation, term and claim strength, then a numeric diff and a citation spot-check cover the high-risk surface. The prose still needs reading, because a natural rewrite can be wrong about emphasis even when every number is right.</p>
+<p>This is why the phrase &quot;document-level&quot; matters. A text-box humanizer sees a string. A document-level tool sees a file with tables, headings, references and equations, and the protected list is the statement of what it will not touch in that file.</p>
+<h2>Targeting changes the arithmetic, not the layout</h2>
+<p>HumanPen can rewrite passages you select yourself or passages flagged by an imported Turnitin or iThenticate report. The page states that you are charged only for the words actually rewritten. That is a costing rule, but it has a formatting consequence too: untouched paragraphs stay untouched, including their layout. A targeted pass is therefore smaller than a whole-document pass on both dimensions.</p>
+<p>The documented re-check workflow follows the same logic. If a later report still shows a result at or above the stated threshold, you import the new report and only the remaining flagged passages are rewritten for free. The point for this page is not the score; it is that the second pass is also targeted. It does not reprocess the whole file, which is why the same tables, headings and citations are still there afterwards.</p>
+<h2>A verification pass you can actually run</h2>
+<p>Open the original and the return side by side. First compare the document map or navigation pane: heading levels, section order and page count. Second, pick one table and read every cell against the original. Third, open one equation and one citation. Fourth, search for a link and confirm the target is intact. Fifth, read the paragraphs that changed and ask whether the claim still has the same force. That is five checks and it takes minutes, not hours.</p>
+<p>If any of those differ in a way you did not ask for, say so in the project revision request rather than patching the file by hand. Revisions are handled in the project: the scope is explained first, work starts after confirmation, a new version is delivered and past versions are kept. Keeping the fix in the same thread preserves the audit trail.</p>
+<h2>Frequently asked questions</h2>
+<h3>Does &quot;original styling untouched&quot; apply to long documents?</h3>
+<p>The home page says DOCX, PPTX and TXT have no word limit and that the file comes back with original styling untouched however long the document. Verify across the whole file, not just the opening pages.</p>
+<h3>Are equations rewritten?</h3>
+<p>No. Inline and display maths are described as intact, and formulas are on the protected list. The tool does not improve or redesign an equation.</p>
+<h3>Will my citations be renumbered?</h3>
+<p>The pages say citations are untouched. If the original numbering was inconsistent, that inconsistency remains; the tool is not a citation manager.</p>
+<h3>What about deliberate typos to lower a detector result?</h3>
+<p>The page explicitly says no deliberate typos or grammar errors are introduced to fool detectors. The rewrite is described as natural phrasing over protected content.</p>
+<h3>Is a preserved table layout the same as a journal-ready table?</h3>
+<p>No. HumanPen&#x27;s research projects deliver three-line tables and captions to standard, but a preserved layout simply means your original layout is still there. Check the venue&#x27;s own requirements separately.</p>
+<h2>Sources</h2>
+<ul>
+<li>HumanPen home page — https://humanpen.net/ (accessed 2026-11-25)</li>
+<li>HumanPen Start Project — https://humanpen.net/projects (accessed 2026-11-25)</li>
+<li>HumanPen Developer API — https://humanpen.net/developers (accessed 2026-11-25)</li>
+</ul>
+<p><a href="https://research.humanpen.net/?utm_source=what-formatting-preserved-actually-means">Start Project</a></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

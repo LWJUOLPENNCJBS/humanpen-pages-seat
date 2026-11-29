@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From a supervisor&#x27;s tracked-changes file to a clean submission with HumanPen</title>
+<meta name="description" content="A supervisor returns a DOCX full of insertions, deletions and comments. The science is settled and the piece is still not submittable, because a.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/tracked-changes-to-clean-file.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>From a supervisor&#x27;s tracked-changes file to a clean submission with HumanPen</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>A supervisor returns a DOCX full of insertions, deletions and comments. The science is settled and the piece is still not submittable, because a submission system will not accept other people&#x27;s markup. Turning that file into a clean copy is a document problem with a data problem inside it: you must accept the right changes and keep the numbers intact. This page describes the pass and shows where HumanPen&#x27;s document tools fit, and where they do not.</p>
+<p>The relevant promise is about the file. HumanPen states that DOCX, PPTX and TXT files return editable with original styling untouched, however long the document, and that bold, links, styles, tables and numbering are kept. Numbers, units, formulas, citations, terminology and claim strength are protected during a wording pass. Those statements are about preserving a document, not about deciding which reviewer comment was right — that decision stays with you.</p>
+<p><em>Editorial disclosure: this page is published by HumanPen. Product statements describe HumanPen as its public pages read on 25 November 2026. No synthetic benchmark was run. Credit use depends on the work you confirm, so no total price is quoted here.</em></p>
+<h2>The jobs in a marked-up file</h2>
+<table><thead><tr><th>Mark in the file</th><th>What it means</th><th>Your decision</th><th>What a tool must not do</th></tr></thead><tbody><tr><td>Insertion</td><td>Proposed new wording</td><td>Accept or reject</td><td>Change a number while accepting</td></tr><tr><td>Deletion</td><td>Proposed removal</td><td>Accept or reject</td><td>Delete a citation you meant to keep</td></tr><tr><td>Comment</td><td>A question, not text</td><td>Answer it, then remove it</td><td>Turn a comment into body text</td></tr><tr><td>Formatting change</td><td>A style preference</td><td>Accept or ignore</td><td>Flatten the heading structure</td></tr><tr><td>Number edit</td><td>A corrected value</td><td>Verify against the source</td><td>Propagate a typo</td></tr><tr><td>Citation edit</td><td>A source change</td><td>Check the reference exists</td><td>Renumber silently</td></tr><tr><td>Claim-strength edit</td><td>A hedging change</td><td>Check it matches the evidence</td><td>Strengthen beyond the data</td></tr></tbody></table>
+<p>The first three rows are markup to resolve. The last four are content changes hiding inside markup, and they are where a clean-up pass can do damage if it is blind to the protected elements.</p>
+<h2>Step one: resolve the changes as a person</h2>
+<p>Before any tool touches the file, accept or reject the tracked changes in your word processor. There is no shortcut for this, because each decision is a judgement about your own argument. Work through the document once with comments visible and answer each one, either in the comment thread or by making the change and then deleting the comment.</p>
+<p>Pay particular attention to edits touching numbers and claim strength. A supervisor who changes &quot;was associated with&quot; to &quot;caused&quot; may be asking a question rather than asserting a fact. A corrected value in a results table must match the analysis file, not just look plausible. The public review example is a useful model for the standard: a primary endpoint that matches, populations that add up, a rerun that reproduces the results, and every reference found.</p>
+<p>Once the file has no visible markup, you have a clean copy with the accepted decisions baked in. That is the input for a document pass. Feeding a still-marked file into a rewrite risks treating insertions, deletions and comments as prose.</p>
+<h2>Step two: keep the decision record</h2>
+<p>A clean file loses the history of what was decided. Keep it somewhere else. A short table with the comment, your decision and the reason is enough, and it saves an argument at proof stage when a co-author asks why a sentence changed. In a Start Project, the equivalent record is the version history: revisions are requested in the project, the scope is explained first, work starts after confirmation, a new version is delivered and past versions are kept.</p>
+<p>If the supervisor&#x27;s markup produced enough changes that the prose now reads unevenly, this is the point to consider a targeted wording pass. HumanPen&#x27;s humanize surface rewrites passages you select or passages flagged by an imported report, and charges only for the words actually rewritten. Selecting only the paragraphs that changed keeps the rest of the accepted manuscript untouched.</p>
+<h2>Step three: the wording pass, with protected elements on</h2>
+<p>The stated method of the wording pass is to rebuild phrasing naturally while keeping numbers, units, formulas, citations, terminology and the strength of a claim exactly as they were. The page also says that deliberate typos and grammar errors are not introduced to fool detectors. That is a good description of the boundary for this job: the tool may make a sentence read cleanly, but it may not change what the sentence claims.</p>
+<p>After the pass, verify the format layer. The file should still be a DOCX, with headings, bold, links, tables and numbering in place and the original table layout kept. Open a multi-page table and an equation, not just the first paragraph. If the supervisor had reformatted a section, that reformatting is preserved as part of the original styling, so check it against the journal&#x27;s requirements separately.</p>
+<p>For a long thesis, do the check on the sections that changed and on one section that did not. The unchanged section is a control: if it changed shape, something went wrong with the file handling.</p>
+<h2>When to send the clean copy back through a project</h2>
+<p>If the supervisor&#x27;s comments asked for an analysis change rather than a wording change, the clean copy is not the end of the job. Start Project handles revisions as new rounds with an explained scope and a preserved version history. Send the specific request — re-run the sensitivity analysis with the corrected coding, rebuild the forest plot with the new endpoint — rather than attaching the marked-up file and hoping the intent survives. The plan step exists to turn a comment into a checkable instruction.</p>
+<p>This is also where the data dictionary earns its place. A comment that says the exclusion rule changed is only actionable if the coded variable and its rule are written down. The public example is explicit about naming the analysis set and how missing outcomes are handled. Mirror that in your request and the returned version can be checked against the comment that prompted it, instead of against your memory of a conversation.</p>
+<h2>Step four: style, then submit</h2>
+<p>A submission system may require a specific citation style. That is a Citation Fix job, and it belongs after the wording pass so that it is done once. The conversion changes the arrangement of citations, not the wording or the sources. Spot-check one full reference and one in-text marker, then confirm the file opens cleanly in the word processor you will upload from.</p>
+<p>Keep the marked-up original, the clean copy and the decision record together. A journal that asks for a further change at proof stage is much easier to handle when you can see what was already accepted. Projects on HumanPen are kept for six months after the last activity with a reminder, and can be deleted at any time, but your own repository should hold the final files permanently.</p>
+<h2>Why not let a tool decide the changes</h2>
+<p>A rewrite tool sees text, not authority. It cannot know that the supervisor&#x27;s deletion was tentative, that a comment was addressed in a later meeting, or that a changed number was a typo in the supervisor&#x27;s read of the table. Those are decisions about evidence and people. The tool&#x27;s value starts after you have made them, when the clean copy needs a careful pass that preserves everything you just decided.</p>
+<p>This is the honest boundary of the whole workflow. Document tools make a settled manuscript cleaner and correctly formatted. They do not settle the manuscript. If you still have open comments or unresolved disagreements with a supervisor, resolve them first; no amount of formatting will substitute.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can HumanPen accept tracked changes for me?</h3>
+<p>The document passes operate on the file you supply. Resolve insertions, deletions and comments in your word processor first, then submit the clean copy for a wording or formatting pass.</p>
+<h3>Will a wording pass change numbers my supervisor corrected?</h3>
+<p>No. Numbers, units, formulas, citations, terminology and claim strength are listed as protected and kept exactly as they were. Verify the corrected value against the analysis before the pass, though — the tool preserves what is in the file.</p>
+<h3>Are comments turned into body text?</h3>
+<p>A comment is markup, not prose. Resolve and remove comments before submitting the file for a pass, so that only body text is rewritten.</p>
+<h3>Does the returned file keep my tables and headings?</h3>
+<p>The home page states that bold, links and styles are kept, tables and numbering are in place, and original table layout is kept, with original styling untouched and no word limit.</p>
+<h3>What if the revision also changes the citation style?</h3>
+<p>Run Citation Fix after the wording pass and any structural cuts, so the style conversion is done once on the final text.</p>
+<h2>Sources</h2>
+<ul>
+<li>HumanPen home page — https://humanpen.net/ (accessed 2026-11-25)</li>
+<li>HumanPen Start Project — https://humanpen.net/projects (accessed 2026-11-25)</li>
+<li>HumanPen Developer API — https://humanpen.net/developers (accessed 2026-11-25)</li>
+</ul>
+<p><a href="https://research.humanpen.net/?utm_source=tracked-changes-file-to-clean-submission">Start Project</a></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

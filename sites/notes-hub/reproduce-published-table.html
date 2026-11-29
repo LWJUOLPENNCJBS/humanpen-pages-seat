@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reproduce a published table from PDF to rerun you can audit with HumanPen</title>
+<meta name="description" content="A published table is a claim that somebody else&#x27;s numbers can be checked. Reproducing it is one of the most useful exercises in research, and one of the.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/reproduce-published-table.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>Reproduce a published table from PDF to rerun you can audit with HumanPen</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>A published table is a claim that somebody else&#x27;s numbers can be checked. Reproducing it is one of the most useful exercises in research, and one of the most tedious: find the source data, infer the analysis, match the formatting, then write down where yours differs. This page describes that as a pipeline and shows where HumanPen Start Project fits, using the product&#x27;s own worked example as the model.</p>
+<p>The example is an IST secondary analysis. The public page states a full analysis set of nineteen thousand four hundred thirty-five patients, a primary endpoint of death or dependency at six months, and about one hundred fifty missing outcomes handled with a sensitivity analysis. It shows an aspirin group at sixty-two point two percent and a control group at sixty-three point five percent, with a P value of zero point zero seven two. That level of detail is what makes a reproduction checkable.</p>
+<p><em>Editorial disclosure: this page is published by HumanPen. Product statements describe HumanPen as its public pages read on 25 November 2026. No synthetic benchmark was run. Credit use depends on the work you confirm, so no total price is quoted here.</em></p>
+<h2>The reproduction pipeline</h2>
+<table><thead><tr><th>Stage</th><th>What you extract</th><th>What you must decide</th><th>Deliverable</th></tr></thead><tbody><tr><td>Read the paper</td><td>Population, endpoint, timepoint</td><td>What exactly was compared</td><td>A one-sentence question</td></tr><tr><td>Find the data</td><td>Source file, dictionary, coding</td><td>Which columns define the population</td><td>A prepared dataset</td></tr><tr><td>Infer the analysis</td><td>Model, contrasts, missing-data rule</td><td>What was pre-specified</td><td>A written analysis plan</td></tr><tr><td>Rerun</td><td>Same numbers from the prepared data</td><td>How close is close enough</td><td>Code and output</td></tr><tr><td>Compare</td><td>Your table against the published one</td><td>Where and why they differ</td><td>A comparison note</td></tr><tr><td>Format</td><td>Figures and tables to journal standard</td><td>Which convention applies</td><td>Editable figure and table files</td></tr><tr><td>Verify</td><td>Reference list and citations</td><td>Are all sources found</td><td>Checked draft</td></tr></tbody></table>
+<p>The pipeline is shaped by the product&#x27;s own use case. Start Project lists &quot;reproducing published results&quot; as a use case: it reruns a paper&#x27;s regressions and figures, with notes on differences. The review example adds what the check covers — a primary endpoint that matches, analysis populations that add up, a clean rerun that reproduces the results exactly, and every reference found one by one.</p>
+<h2>Stage one: write the question the paper answered</h2>
+<p>Before touching data, write one sentence naming the population, the endpoint and the timepoint. The public example does this: a full analysis set, death or dependency at six months, with missing outcomes handled separately. A reproduction that skips this step drifts into computing whatever the columns allow, and the resulting table can be correct in arithmetic and wrong as an answer.</p>
+<p>Capture the pre-specified contrasts and the missing-data rule in the same note. If the paper states that about one hundred fifty missing outcomes receive a sensitivity analysis, that is a decision to reproduce, not a rounding detail. In the example the primary comparison is reported with an odds ratio and a confidence interval and a P value, and the review states that the endpoint matches across groups. Those are the numbers your rerun must land on.</p>
+<h2>Stage two: prepare the data and the dictionary</h2>
+<p>HumanPen&#x27;s research projects accept Excel, CSV, Word, PDF and zip files up to five gigabytes in total. Wind and CNKI data should be exported first. If the published study used a statistical package, note that analyses originally done in SPSS or Stata are performed using Python or R — so the reproduction will be a reimplementation in one of those languages, not a replay in the original package.</p>
+<p>Write a data dictionary as you go: which column is the endpoint, how missing values are coded, which variables define the analysis set. The dictionary is what makes the rerun auditable by someone else. It is also what lets you explain a difference later: if your number disagrees, the first place to look is a definition, not a random seed.</p>
+<p>Stage three: get a plan before the run</p>
+<p>Start Project is explicit about the order: describe the task and attach files, the system confirms requirements and proposes a plan, and work starts only after your approval. After a check by a second system, reports, charts and code are delivered. Read the plan against your one-sentence question. If the plan computes a different estimand, correct it before approval — changing it afterwards is a new round, not a correction.</p>
+<p>For an API-driven reproduction, the developer page describes the same shape. A project moves through states, and while it waits for input the required-input field says what to do next. Confirm the plan by naming the version you were shown. That version discipline matters in a reproduction, where a later reader needs to know which plan produced which table.</p>
+<h2>Stage four: rerun and write the difference note</h2>
+<p>A reproduction is not a pass/fail test. Small differences are expected when a rule is described in prose rather than code. The public example is unusually clear about this: a clean rerun reproduces the results exactly, and a separate comparison report with notes on differences is part of the deliverable. Aim to match, and write down every place you cannot.</p>
+<p>The note should say what you changed, why, and how much the result moved. If you had to choose a different coding for a missing category, state it. If you used Python where the paper used Stata, say so. A reader who can follow the difference is served better by an honest mismatch than by a suspiciously perfect match.</p>
+<p>Revisions follow the project path: request the change in the project, see the scope explained before work starts, confirm, and receive a new version while past versions are kept. Do not patch the code in a separate file and lose the link between plan and result.</p>
+<h2>Stage five: format for a reader, not a screen</h2>
+<p>A reproduction is easier to trust when it looks like the paper. HumanPen&#x27;s research page describes journal-grade figures at three hundred dpi and three-line tables with captions to standard. The documented use cases also list R or Python code alongside a Word report, and a comparison report with figures and code for reproduced results.</p>
+<p>Keep the code with the document. A table without code is an assertion; a table with code is an invitation to check. The isolated sandbox described on the page encrypts data in transit, never shares a project across users or uses it for training, and allows deletion at any time. That is relevant when the source data is licensed or sensitive.</p>
+<h2>Stage six: verify the scholarship</h2>
+<p>Check the reference list the way the review example does: every reference found, one by one. Then confirm that the sentences around your table cite the sources that actually support them. HumanPen&#x27;s document tools keep citations, numbers and claim strength unchanged during a wording pass, which is what you want when the table is the point of the document.</p>
+<p>Projects are kept for six months after the last activity, with a reminder three days before expiry, and can be deleted at any time. Export the report, code, figures and comparison note into your own repository after the reproduction is accepted.</p>
+<h2>Frequently asked questions</h2>
+<h3>Can HumanPen replay an analysis in the original statistical package?</h3>
+<p>No. Analyses originally done in SPSS or Stata are performed using Python or R. A reproduction is a reimplementation in one of those languages, with code delivered.</p>
+<h3>What does the review example actually check?</h3>
+<p>It states that the primary endpoint matches, every analysis population adds up, a clean rerun reproduces the results, and all eleven references were found one by one.</p>
+<h3>Is a perfect match required?</h3>
+<p>No. The deliverable described for reproduced results is a comparison report, figures and code, with notes on differences. Documenting a difference is part of the job.</p>
+<h3>What file sizes and formats does a project accept?</h3>
+<p>Excel, CSV, Word, PDF and zip files up to five gigabytes in total. Export Wind or CNKI data first.</p>
+<h3>Does the tool promise a journal will accept the reproduction?</h3>
+<p>No. It describes a plan-first workflow, a second check, and specific deliverables. Editorial decisions are outside any tool.</p>
+<h2>Sources</h2>
+<ul>
+<li>HumanPen Start Project — https://humanpen.net/projects (accessed 2026-11-25)</li>
+<li>HumanPen home page — https://humanpen.net/ (accessed 2026-11-25)</li>
+<li>HumanPen Developer API — https://humanpen.net/developers (accessed 2026-11-25)</li>
+</ul>
+<p><a href="https://research.humanpen.net/?utm_source=reproduce-a-published-table-with-humanpen">Start Project</a></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

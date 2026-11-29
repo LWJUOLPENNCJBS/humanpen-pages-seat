@@ -142,3 +142,16 @@
 - [sitemap](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sitemap.xml): every page, with lastmod
 - [feed](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml): Atom feed of the most recent pages
 - Product: <https://humanpen.net/> · <https://humanpen.net/developers>
+
+## Collections
+
+Eight sets of working notes, each organised around one question (tool choice, cost, formatting, evidence, language roundups). Same fact base as the pages above; no benchmark was run.
+
+- [notes-hub](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/) — HumanPen notes: what the tools do, what a credit covers, what survives a pass
+- [compare](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/) — HumanPen compared: analysis tools, reference tools and the publishing step
+- [scenarios](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/) — HumanPen scenarios: the week before a deadline, the handover, the migration
+- [tool-checks](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/) — HumanPen tool checks: reference managers, literature search and revision workstreams
+- [dev-notes](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/) — Notes for people integrating a document pipeline: request IDs, plans, ceilings, formats
+- [published-index](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/) — HumanPen external notes index
+- [evidence-notes](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/) — HumanPen evidence notes: tables, figures and the craft of a defensible report
+- [locale-lists](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/locale-lists/) — AI writing tools for academic work, written in six languages

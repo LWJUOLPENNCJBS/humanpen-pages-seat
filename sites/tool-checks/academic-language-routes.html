@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentence-level language tools versus a document-level rewrite: four options compared</title>
+<meta name="description" content="Most academic writing tools work on one sentence at a time. You put the cursor somewhere, you get a suggestion, you accept or ignore it. Grammarly,.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/academic-language-routes.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>Sentence-level language tools versus a document-level rewrite: four options compared</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<h2>Short answer</h2>
+<p>Most academic writing tools work on one sentence at a time. You put the cursor somewhere, you get a suggestion, you accept or ignore it. Grammarly, Writefull and Trinka all live in that model, with different specialisations: general clarity and tone, journal-calibrated academic English, and academic integrity plus plagiarism checking.</p>
+<p>HumanPen works on a different unit: the whole document. It imports a report, rewrites only the passages marked as flagged, and returns the file with its original styling untouched — DOCX, PPTX or TXT, with no word limit.</p>
+<p>The choice hinges on one question: do you need better sentences, or do you need a whole file changed while everything else stays exactly as it was?</p>
+<h2>Editorial disclosure</h2>
+<p>Written by HumanPen. Grammarly, Writefull and Trinka facts are quoted from their own pages as read on 2026-11-24 and are not independently audited. HumanPen facts come from humanpen.net (home and projects), read the same day. No prices are quoted from any vendor.</p>
+<h2>Four tools, four units of work</h2>
+<table><thead><tr><th>Dimension</th><th>Grammarly</th><th>Writefull</th><th>Trinka</th><th>HumanPen</th></tr></thead><tbody><tr><td>Unit of work</td><td>Sentence and paragraph, as you type</td><td>Sentence, inside Word or Overleaf</td><td>Sentence and document, with integrity checks</td><td>The whole file</td></tr><tr><td>Specialisation</td><td>General clarity, tone, correctness</td><td>Academic English calibrated on journal literature</td><td>Academic writing plus integrity and plagiarism checks</td><td>Targeted rewrite of flagged passages</td></tr><tr><td>Where it runs</td><td>Editor, browser, desktop apps</td><td>Word, Overleaf (LaTeX), upload for a full check</td><td>Web editor and integrations</td><td>Web app and API</td></tr><tr><td>Handles LaTeX</td><td>Not the focus</td><td>Yes, inside Overleaf</td><td>Not the focus</td><td>Not the focus</td></tr><tr><td>Preserves layout</td><td>N/A — you edit in place</td><td>Track Changes in the revised document</td><td>N/A</td><td>Original styling untouched</td></tr><tr><td>Citation handling</td><td>No</td><td>Terminology-aware but not a citation fixer</td><td>No</td><td>Citations, numbers and claim strength kept exactly</td></tr><tr><td>Plagiarism or similarity check</td><td>No</td><td>No</td><td>Plagiarism checks are part of its plans</td><td>Imports a similarity report to target the rewrite</td></tr><tr><td>Privacy posture as stated</td><td>Does not sell or monetise content; third-party providers may not train on user content</td><td>Texts and searches not stored or used for training; encrypted connection</td><td>Instant data deletion and no AI training stated on its plans</td><td>Isolated sandbox, never shared across users, not used for training, deletable</td></tr><tr><td>Scale evidence</td><td>40 million people and 50,000 organizations, per the vendor</td><td>Language models trained on millions of journal articles</td><td>Used by universities as an integrity solution</td><td>DOCX, PPTX and TXT with no word limit</td></tr><tr><td>Best fit</td><td>Everyday clarity, including non-academic writing</td><td>Non-native speakers writing papers in Word or LaTeX</td><td>Institutions that need integrity tooling alongside language help</td><td>A flagged document that must come back structurally identical</td></tr></tbody></table>
+<h2>The unit-of-work difference is not cosmetic</h2>
+<p>A sentence-level tool assumes you will read every suggestion. That is the right assumption for an abstract you are polishing, and the wrong one for a three-hundred-page thesis on a deadline.</p>
+<p>A document-level rewrite assumes the opposite: that most of the document is fine and only specific passages need to change. HumanPen&#x27;s page states the mechanism — import a similarity report, and only the flagged passages are rebuilt. It also states the guardrail: numbers, units, formulas, citations, terminology and the strength of a claim stay as they were, and the product does not introduce typos or grammar errors to defeat detectors.</p>
+<p>That guardrail is the interesting part. It means the tool is deliberately bad at one thing people sometimes want — making text look less machine-written by degrading it — and deliberately good at preserving the parts a reviewer will check.</p>
+<h2>What each tool is genuinely better at</h2>
+<p><strong>Grammarly</strong> is the broadest. Its page is about clarity, credibility and tone in any writing, with security statements aimed at organisations: content is not sold or monetised, and third-party providers may not train on user content. It also cites a SOC 2 Type 2 report. If your writing problem spans email, grant summaries and papers, one tool that covers all three has real value.</p>
+<p><strong>Writefull</strong> is the most academic-specific of the three. Its edits come from language models trained on journal articles, it works inside Word and inside Overleaf&#x27;s LaTeX editor, and its paraphraser offers rewrites at several levels while the Academizer converts informal phrasing into academic register. For a non-native speaker drafting in LaTeX, that integration is the deciding feature.</p>
+<p><strong>Trinka</strong> bundles language help with integrity tooling. Its plans include plagiarism-check allowances and AI writing requests, it states instant data deletion and no AI training, and it positions itself to universities as an academic integrity solution. If your institution is buying, that framing matters more than sentence quality.</p>
+<h2>Where document-level rewriting is the only thing that works</h2>
+<p>Consider the specific artefact: a submitted manuscript whose similarity report came back with flagged paragraphs scattered across methods and discussion. Every sentence around them is fine. The formatting is a journal template. References are numbered in a house style that took a week to get right.</p>
+<p>A sentence-level tool would have you accept or reject suggestions across hundreds of paragraphs, in an editor, in a document whose layout you then have to re-verify.</p>
+<p>A document-level rewrite does one pass on the flagged passages and returns the file with styling intact. HumanPen states exactly that, and adds a second-round rule: if a re-check still shows 20% or higher, import the new report and the remaining flagged passages are rewritten at no extra credit cost.</p>
+<p>Notice what is absent from that promise: no claim about what a detector will report. That is the honest boundary, and any vendor promising a score is selling something they cannot control.</p>
+<h2>Constraints before you commit</h2>
+<ul>
+<li>HumanPen intake accepts Excel, CSV, Word, PDF and zip up to 5 GB total for projects; document tools take DOCX, PPTX and TXT with no word limit.</li>
+<li>HumanPen projects are kept six months after last activity with a reminder three days before expiry, and can be deleted at any time.</li>
+<li>HumanPen is not a grammar checker for everyday writing; it targets documents, not emails.</li>
+<li>Trinka&#x27;s plans meter usage by pages and AI requests, so heavy drafting may hit plan limits faster than expected — check the allowance against your actual volume.</li>
+</ul>
+<h2>When to choose each</h2>
+<ul>
+<li><strong>Grammarly</strong> — writing across formats, teams that need org-wide consistency and a security story.</li>
+<li><strong>Writefull</strong> — non-native speakers writing papers in Word or LaTeX who want journal-calibrated suggestions.</li>
+<li><strong>Trinka</strong> — an institution that needs language help and integrity tooling in one procurement.</li>
+<li><strong>HumanPen</strong> — a flagged document that must come back structurally identical, or a whole file that needs rewriting without touching layout.</li>
+</ul>
+<h2>FAQ</h2>
+<p><strong>Can HumanPen replace Grammarly?</strong> No. It rewrites documents at passage level; it does not coach your everyday writing.</p>
+<p><strong>Will a rewritten passage pass a similarity check?</strong> No vendor can promise a score, and this article does not. What HumanPen offers is a second free round on the remaining flagged passages if a re-check still shows 20% or higher.</p>
+<p><strong>Does Writefull work outside Word and Overleaf?</strong> Its page describes in-editor feedback in Word and LaTeX in Overleaf, plus an upload-based check for submission.</p>
+<p><strong>Which one preserves my template?</strong> HumanPen states the file returns with its original styling untouched; Writefull uses Track Changes within your document, which is a different mechanism with a different review experience.</p>
+<h2>Sources</h2>
+<ul>
+<li>Grammarly — https://www.grammarly.com/ — read 2026-11-24.</li>
+<li>Writefull — https://www.writefull.com/ — read 2026-11-24.</li>
+<li>Trinka — https://www.trinka.ai/ — read 2026-11-24.</li>
+<li>HumanPen — https://humanpen.net/ — read 2026-11-24.</li>
+<li>HumanPen Start Project — https://humanpen.net/projects — read 2026-11-24.</li>
+</ul>
+<p>If the document is flagged and the template must survive, <a href="https://research.humanpen.net/?utm_source=academic-language-tools-four-routes">try a document pass</a> with 100 free credits on registration.</p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

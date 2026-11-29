@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From a research question to an evidence table: four routes compared</title>
+<meta name="description" content="Four tools sit at four different points on the same pipeline, which is why comparisons between them usually go in.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/literature-triage-routes.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>From a research question to an evidence table: four routes compared</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<h2>Short answer</h2>
+<p>Four tools sit at four different points on the same pipeline, which is why comparisons between them usually go in circles.</p>
+<p>Undermind is a literature agent: it searches, ranks and writes up what exists. Elicit searches a very large corpus and generates structured reports and extraction tables. SciSummary compresses papers into readable sections and explains the statistics inside them. HumanPen Start Project does none of those — it takes your data or your documents and returns an analysed deliverable with figures, tables, references and slides.</p>
+<p>The useful question is not &quot;which is best&quot; but &quot;which step is currently blocking me&quot;. This page maps the steps so you can answer it in a minute rather than a week of trials.</p>
+<h2>Editorial disclosure</h2>
+<p>Written by HumanPen. Competitor facts are quoted from each vendor&#x27;s own public pages as read on 2026-11-24 and are not independently audited. HumanPen facts come from humanpen.net/projects and humanpen.net/developers, read the same day. Where a vendor page was unreachable that day, this article says so rather than filling the gap.</p>
+<h2>The four routes, side by side</h2>
+<table><thead><tr><th>Step in the pipeline</th><th>Undermind</th><th>Elicit</th><th>SciSummary</th><th>HumanPen Start Project</th></tr></thead><tbody><tr><td>Frame the question</td><td>Yes, in natural language</td><td>Yes, semantic search without exact keywords</td><td>No</td><td>Yes, described in your brief</td></tr><tr><td>Search the literature</td><td>Yes — vendor claims 2× the relevant papers of AI web search</td><td>Yes — 138 million papers and 545,000 clinical trials</td><td>No</td><td>No</td></tr><tr><td>Rank and select</td><td>Yes</td><td>Yes, with screening workflows</td><td>Yes, per paper</td><td>No</td></tr><tr><td>Read the full text</td><td>Fetches open-access PDFs, you supply the rest</td><td>Full-text chat on covered papers</td><td>Yes, sectioned summaries</td><td>Yes, on documents you upload</td></tr><tr><td>Extract into a table</td><td>Produces a writeup with citations</td><td>Structured reports and extraction; a published case matched 1,502 of 1,511 data points</td><td>Section-level summary, not a table</td><td>Builds tables from your data</td></tr><tr><td>Interpret reported statistics</td><td>Narrative synthesis</td><td>Yes, within reports</td><td>Yes — p-values, confidence intervals, effect sizes</td><td>Computes them</td></tr><tr><td>Run your own analysis</td><td>No</td><td>No</td><td>No</td><td>Yes — Python or R</td></tr><tr><td>Produce the manuscript artifact</td><td>Draft writeup</td><td>Report, figures, slides</td><td>Explanation</td><td><code>.docx</code>, 300 dpi figures, <code>.pptx</code> with notes, code</td></tr><tr><td>Cost shape</td><td>Per-user research agent</td><td>Per user, per month, tiered by usage</td><td>Not stated on the pricing path we reached</td><td>Pay-as-you-go credits that do not expire</td></tr></tbody></table>
+<h2>Route one: Undermind, for the shape of a field</h2>
+<p>Undermind&#x27;s page frames the product as &quot;your AI co-researcher for the literature&quot;, claims 2× as many relevant papers as AI web search, and shows a completed search returning 57 relevant papers before producing a writeup in which citations are attached to claims. It names research institutions among its users and states plainly that it fetches open-access PDFs while you upload the rest.</p>
+<p>That last sentence is the most honest line on any of these pages. No literature agent has full text to everything; the ones that admit it are easier to plan around.</p>
+<p>Choose it when your problem is coverage: you suspect a body of work exists that your keyword searches are missing.</p>
+<h2>Route two: Elicit, for extraction at scale</h2>
+<p>Elicit&#x27;s page cites 138 million academic papers and 545,000 clinical trials, semantic search that does not require the right keywords, and reports built on a systematic-review-inspired process. It also publishes a case in which a policy-facing review&#x27;s data extraction matched 1,502 of 1,511 data points.</p>
+<p>That case is the relevant evidence for anyone building an evidence table: the claim is not &quot;we summarize&quot;, it is &quot;we extract into columns at a measurable accuracy&quot;. If your review needs forty columns across thousands of papers, this is the family of tool to evaluate.</p>
+<h2>Route three: SciSummary, for comprehension</h2>
+<p>SciSummary does something the others do less explicitly: it explains. Papers are broken into clearly labelled sections, and reported statistics are interpreted — p-values, confidence intervals, effect sizes — in language a reader can use. It supports bulk summarization across several papers, and states it was founded in 2023 and is the official AI provider for the ACM Digital Library.</p>
+<p>This is the right tool when you are the reader, not the author. Journal club, onboarding into a new field, triaging a reading list before a meeting.</p>
+<h2>Route four: HumanPen, for the artifact</h2>
+<p>HumanPen&#x27;s project page describes a different loop entirely: attach files and describe what you need, the system confirms requirements and proposes a plan, work starts after your approval, and a second AI checks before reports, charts and code are delivered. Intake accepts Excel, CSV, Word, PDF and zip up to 5 GB total; analysis runs on Python or R, and work originally done in SPSS or Stata is performed in Python or R; GPU training is not supported.</p>
+<p>The page&#x27;s worked example is a re-analysis: a six-month death-or-dependency endpoint at 62.2% versus 63.5%, not significant at P = 0.072, with a sensitivity analysis for missing outcomes and a first-round review that passed with all 11 references found one by one.</p>
+<p>That is not literature work. It is the step after the literature: your data, a defensible table, and a document.</p>
+<h2>Where the handoffs break</h2>
+<p>Three handoffs cause most of the lost weeks.</p>
+<p><strong>From search to extraction.</strong> A ranked reading list is not a table. Someone must decide the columns, then fill them, then check the fills. Elicit is built for that; Undermind stops one step earlier.</p>
+<p><strong>From extraction to analysis.</strong> An evidence table of other people&#x27;s effect sizes is not your result. If the paper needs a pooled estimate or a re-analysis, you have moved into a different category of work.</p>
+<p><strong>From analysis to document.</strong> This is where HumanPen sits, and where most deadlines actually die: correct numbers, wrong table format, figures at screen resolution, a deck built by screenshot.</p>
+<h2>A decision rule that survives contact with a deadline</h2>
+<ul>
+<li>If you cannot name the ten papers that matter: Undermind or Elicit.</li>
+<li>If you can name them but cannot parse the methods: SciSummary.</li>
+<li>If the table of extracted findings is the deliverable: Elicit.</li>
+<li>If the table must contain your own computed estimates: HumanPen.</li>
+<li>If the deadline is a submission and the document does not exist: HumanPen, and start with the plan.</li>
+</ul>
+<h2>Constraints, stated plainly</h2>
+<ul>
+<li>HumanPen projects are retained for six months after the last activity, with a reminder three days before expiry, and can be deleted at any time; each runs in an isolated sandbox, is never shared across users and is not used for training.</li>
+<li>HumanPen is not a search engine. It does not find papers for you.</li>
+<li>SciSummary&#x27;s pricing path returned HTTP 404 on 2026-11-24, so no plan comparison is offered here.</li>
+<li>No vendor in this comparison publishes an independent audit of its accuracy claims; treat vendor figures as vendor figures.</li>
+</ul>
+<h2>FAQ</h2>
+<p><strong>Can I replace all four with one?</strong> No, and any vendor claiming so is describing its own scope loosely. Search, extraction, comprehension and computation are four different contracts.</p>
+<p><strong>Which pair covers the most ground?</strong> Elicit plus HumanPen covers discovery-to-delivery for data-driven work; Undermind plus HumanPen covers it for theory-driven work.</p>
+<p><strong>Is HumanPen useful before I have data?</strong> Marginally — it reads documents you upload. Its value starts when there is something to analyse.</p>
+<h2>Sources</h2>
+<ul>
+<li>Undermind — https://www.undermind.ai/ — read 2026-11-24.</li>
+<li>Elicit — https://elicit.com/ — read 2026-11-24.</li>
+<li>SciSummary — https://scisummary.com/ — read 2026-11-24; pricing path returned HTTP 404.</li>
+<li>HumanPen Start Project — https://humanpen.net/projects — read 2026-11-24.</li>
+<li>HumanPen developer documentation — https://humanpen.net/developers — read 2026-11-24.</li>
+</ul>
+<p>If the missing step is the analysis rather than the search, <a href="https://research.humanpen.net/?utm_source=literature-triage-four-routes">start a project</a> and read the plan before you approve it.</p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/">evidence-notes</a> — table, figure and reporting craft</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>

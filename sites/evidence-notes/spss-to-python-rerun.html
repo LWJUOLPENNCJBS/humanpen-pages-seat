@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rerunning an SPSS or Stata analysis in Python or R: what you gain, what it costs</title>
+<meta name="description" content="A lab has an analysis that was done years ago in SPSS, with a syntax file nobody has opened since. The results are in a published paper. Now someone wants.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/spss-to-python-rerun.html">
+<style>
+:root{--ink:#1a1a1a;--muted:#5b5b5b;--line:#e2e2e2;--bg:#fbfbf9;--accent:#1f4d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+header.site{border-bottom:1px solid var(--line);margin-bottom:2rem;padding-bottom:1rem}
+header.site a{color:var(--ink);text-decoration:none;font-weight:650;letter-spacing:-.01em}
+header.site .tag{display:block;color:var(--muted);font-size:.85rem;font-weight:400;margin-top:.25rem}
+h1{font-size:1.9rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2rem 0 .6rem;letter-spacing:-.01em}
+h3{font-size:1.05rem;margin:1.5rem 0 .4rem}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+li{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#f2f2ee;font-weight:600}
+blockquote{margin:1rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--accent);color:var(--muted)}
+code{background:#f2f2ee;padding:.1rem .3rem;border-radius:3px;font-size:.9em}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.85rem;margin:0 0 1.6rem}
+.note{background:#f2f2ee;border:1px solid var(--line);border-radius:6px;padding:.9rem 1rem;margin:1.4rem 0;font-size:.92rem}
+.cta{display:inline-block;margin:1.6rem 0 0;padding:.65rem 1.1rem;background:var(--accent);color:#fff;border-radius:5px;text-decoration:none;font-weight:550}
+footer{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+.cards{list-style:none;padding:0}
+.cards li{border-bottom:1px solid var(--line);padding:.85rem 0}
+.cards a{font-weight:550;text-decoration:none}
+.cards span{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site"><a href="/">HumanPen Evidence Notes<span class="tag">Notes on reading AI-writing reports, plans and deliverables</span></a></header>
+<h1>Rerunning an SPSS or Stata analysis in Python or R: what you gain, what it costs</h1>
+<p class="meta">HumanPen field note · 26 November 2026</p>
+<p>A lab has an analysis that was done years ago in SPSS, with a syntax file nobody has opened since. The results are in a published paper. Now someone wants to extend it, or a journal asks for the data and code, or a co-author has left and the licence has lapsed. The question is always the same: rerun it, and if so in what.</p>
+<h2>The honest answer first</h2>
+<p>A rerun is not a translation. It is a re-implementation, and the output will differ. Some differences are cosmetic — decimal places, label ordering, how a factor is displayed. Some are not: default handling of missing values, the reference category for a categorical predictor, the variance estimator for a clustered design, and the treatment of ties in a rank test all differ between packages by default.</p>
+<p>That means the goal of a rerun is not &quot;identical numbers&quot;. It is &quot;the same analysis, with every divergence explained&quot;. Anyone who promises byte-identical output from a different engine is either using a trivial analysis or has not checked.</p>
+<h2>Where the value is</h2>
+<p>The value of moving to Python or R is not the language. It is that the whole path becomes one script: read the data, clean it, fit the model, draw the figure, write the table. Once that exists, three things become possible that were previously impossible.</p>
+<p>First, a reviewer&#x27;s subgroup request becomes a parameter change rather than a new afternoon. Second, the manuscript&#x27;s numbers can be regenerated from the script, so a late data correction propagates instead of silently invalidating the tables. Third, another person can check the analysis without access to a licence.</p>
+<p>There is a fourth, less comfortable benefit: re-implementing an analysis forces you to read it. Syntax files from a decade ago routinely contain a recode that nobody remembers and a filter that was applied to one table but not another. Finding that is unpleasant and better than not finding it.</p>
+<blockquote>The deliverable that matters is not the new script. It is the sentence you can now write: this number comes from this line.</blockquote>
+<h2>What it costs</h2>
+<p>Time, mostly, and a period where two sets of numbers disagree. Budget for the divergence review: run both, tabulate the differences, and classify each one as cosmetic, explained by a documented default, or unexplained. The unexplained ones are the reason to do this at all.</p>
+<p>There is also a documentation debt. A script without a comment on why a filter exists is only marginally better than a GUI session, because the next person still cannot tell intent from implementation. The rerun is the moment to write that down, while the person who knows is still reachable.</p>
+<h2>How this fits a delivery</h2>
+<p>HumanPen&#x27;s project page states the position directly: analysis runs on Python or R, and analyses originally done in SPSS or Stata are performed using Python or R. The report, figures and code come back together, with figures at 300 dpi and tables built to journal conventions.</p>
+<p>That framing gets one thing right that a lot of &quot;AI analysis&quot; products get wrong: the code is part of the deliverable, not an internal detail. If you cannot see the recode, you cannot check the recode.</p>
+<h2>What it cannot fix</h2>
+<p>A rerun cannot recover a decision that was never recorded. If the original analysis excluded a group for a reason that is not in the syntax and not in anyone&#x27;s memory, no amount of re-implementation will reproduce the intent — it will reproduce the code, which may not be the same thing. In that case the right output is a documented ambiguity, not a confident number.</p>
+<p>It also cannot make an underpowered analysis powered, and it cannot resolve a design problem. Moving engines changes the plumbing, not the inference.</p>
+<h2>A practical order of work</h2>
+<ol>
+<li>Get the syntax, the data dictionary, and the published tables.</li>
+<li>Re-implement in stages, checking counts and descriptives before models.</li>
+<li>Tabulate divergences and classify them; do not chase cosmetic ones.</li>
+<li>Rebuild the tables and figures from the script, not from the old outputs.</li>
+<li>Keep the divergence note in the repository. It is the most useful document you will produce.</li>
+</ol>
+<p>&lt;https://research.humanpen.net/?utm_source=evidence-notes&gt;</p>
+<p><em>Boundary: this note describes a rerun practice and one product&#x27;s stated delivery. It makes no claim that any specific rerun will reproduce published results exactly.</em></p>
+<div class="note">If you are here because a report or a delivery did not match the plan you agreed to, the fastest route is to start a project, upload the material, and confirm the plan before anything runs. <a href="https://research.humanpen.net/">Open HumanPen</a>.</div>
+<a class="cta" href="https://research.humanpen.net/">Start a project</a>
+<footer>
+<p>Published by HumanPen. Product statements describe the public pages at humanpen.net as read on 26 November 2026. This site is a separate surface from the HumanPen blog; each page carries its own canonical URL here.</p>
+<ul style="list-style:none;padding:0;font-size:.85rem"><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/">notes-hub</a> — field notes on tools, credits and formatting</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/">compare</a> — tool-by-tool comparisons</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/">scenarios</a> — deadline, handover and migration scenarios</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/">tool-checks</a> — reference, literature and revision checks</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/">published-index</a> — index of every external note</li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/">dev-notes</a> — API, pipeline and format-boundary notes</li></ul>
+<p><a href="https://research.humanpen.net/">research.humanpen.net</a> · <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/sitemap.xml">sitemap</a></p>
+</footer>
+</div>
+</body>
+</html>
