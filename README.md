@@ -19,7 +19,8 @@ No benchmark was run for these pages, and nothing here promises a detector score
 | [Evidence notes](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/) | how the claims were read and dated |
 | [Language lists](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/locale-lists/) | roundups written in the reader's own language |
 
-Hub: <https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/>
+Landing page: <https://lwjuolpenncjbs.github.io/humanpen-pages-seat/>
+Collections: <https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/>
 Per-page notes: <https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/>
 Machine-readable index of the whole set: [`llms.txt`](llms.txt) · [`sitemap.xml`](sitemap.xml) · [`feed.xml`](feed.xml)
 
