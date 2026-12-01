@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages and function-level comparisons. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons and scene briefs. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -20,20 +20,6 @@
 - [HumanPen for Vancouver to APA 7: from numbered medical citations to author-date](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/vancouver-to-apa-7-citation-conversion.html): Vancouver to APA 7 with HumanPen: numbered notes become author-date, the list turns alphabetical, the DOCX returns editable, about 5 credits per 1,000 words.
 - [Which HumanPen tool do I need? Five functions, one page](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/which-humanpen-tool-do-i-need.html): A chooser for HumanPen's five functions — Humanize, Start Project, Condense, Citation Fix, Translate — and what each returns, with cost per 1,000 words.
 - [Which HumanPen tool do I need? A sixty-second chooser](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/which-humanpen-tool-do-i-need-a-sixty-second-chooser.html): The product has five named surfaces and one project workflow, which is more than enough to make a first-time visitor hesitate. This page is a decision aid, not a tour. Answer one q
-
-## Citation format listicles — which tool for which stage of the reference list
-
-- [Zitierweise 2026: Welches Werkzeug für welche Phase der Arbeit](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-de.html): Literaturverzeichnis im falschen Stil, Abgabe naht: welches Werkzeug in welcher Phase hilft und warum das Umstellen des ganzen Dokuments andere Arbeit ist.
-- [Citas y referencias en 2026: qué herramienta sirve para cada parte del trabajo](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-es.html): Referencias en el estilo equivocado y la entrega encima: qué herramienta sirve para cada parte del TFG y por qué convertir el documento es otra tarea.
-- [Citer et référencer en 2026 : quel outil pour quelle étape du mémoire](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-fr.html): Bibliographie au mauvais format, dépôt proche : quel outil pour chaque étape du mémoire, et pourquoi convertir le document entier est autre chose.
-- [Citazioni e bibliografia nel 2026: quale strumento per ogni fase della tesi](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-it.html): Bibliografia nel formato sbagliato, consegna vicina: quale strumento serve in ogni fase della tesi e perché convertire il documento è un altro lavoro.
-- [2026年、参考文献の書式はどの道具で直すか](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ja.html): 提出前日に書式違いに気づいた。集める・挿す・丸ごと変換の三段に分ければ、どの道具がどこに向くか見える。六つの道具と、変換では直せないものまで。
-- [2026년, 참고문헌 양식은 무엇으로 고칠까](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ko.html): 제출 전날 참고문헌 양식이 틀린 걸 알았다면. 모으기·넣기·통째로 바꾸기 세 단계로 도구 여섯 개를 놓고, 기계적 변환이 고치지 못하는 것까지 적었다.
-- [Przypisy i bibliografia w 2026: które narzędzie na którym etapie pracy](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-pl.html): Bibliografia w złym formacie, termin oddania blisko: które narzędzie pomaga na jakim etapie i dlaczego zmiana formatu w całym dokumencie to inna praca.
-- [Ferramentas de citação em 2026: qual serve para cada etapa do TCC](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-pt.html): Referências no formato errado e entrega perto: qual ferramenta resolve cada etapa do TCC e por que converter o documento inteiro é outra tarefa.
-- [Ссылки и список литературы в 2026: какой инструмент на каком этапе](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ru.html): Список литературы оформлен не по ГОСТ, срок сдачи близко: какой инструмент нужен на каждом этапе и почему переоформление всего документа — отдельная работа.
-- [2026 年参考文献格式工具怎么选：按任务分工，不按名气](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-zh-hans.html): 稿子写完了，参考文献格式却不对？按收集、插入、整篇转换三段任务拆开，看六个工具各管一段，含 GB/T 7714 与常见误区。
-- [2026 年參考文獻格式怎麼選：按任務分工，不按名氣](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-zh-hant.html): 稿子寫完了，參考文獻格式卻不對？按蒐集、插入、整篇轉換三段任務拆開，看六個工具各管哪一段，含系所規定與 APA、Chicago 混用的情況。
 
 ## Language listicles — 2026 tool roundups
 
@@ -79,12 +65,32 @@
 - [Wordtune vs HumanPen Condense: Rewriting Sentences vs Meeting a Word Budget](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/wordtune-vs-humanpen-condense.html): Wordtune paraphrases, rewrites and summarises text. HumanPen Condense edits your DOCX down to a target word count, keeping citations and layout.
 - [Zotero vs HumanPen Citation Fix: Write-Time Citation vs Post-Hoc Conversion](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/zotero-vs-humanpen-citation-fix.html): Zotero inserts citations as you write. HumanPen Citation Fix converts a finished .docx to 12 styles at 5 credits per 1,000 words. Different jobs.
 
+## Scene briefs — one deadline, one short local checklist
+
+- [Vor dem Abschluss der Literaturübersicht: Werkzeuge für Zitate, Layout und Export — scene brief](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-de.html): Vor dem Abschluss der Literaturübersicht: Zitate, Layout und Export im Blick.
+- [Prima del deposito della tesi: strumenti per chiudere forma e riferimenti — scene brief](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-it.html): Prima del deposito della tesi: forma, riferimenti e file finale.
+- [투고 전 점검: 원고와 부록 파일을 함께 다루는 도구들 — scene brief](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-ko.html): 투고 전 원고와 부록 파일의 일관성을 확인하는 짧은 안내.
+- [Przed spotkaniem z promotorem: narzędzia do ostatniej korekty slajdów i tekstu — scene brief](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-pl.html): Przed spotkaniem z promotorem: krótka lista kontrolna plików i form.
+- [Antes da defesa: ferramentas para fechar a versão final do PDF — scene brief](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-pt.html): Antes da defesa: o que verificar no ficheiro final e onde o HumanPen entra.
+- [Перед сдачей курсовой: инструменты, которые доводят файл до финала — scene brief](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-ru.html): Перед сдачей курсовой: что сверить в финальном файле и где помогает HumanPen.
+
 ## Other notes
 
 - [A reviewer response in three days: triage, re-analysis and the letter, with HumanPen Start Project](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/a-reviewer-response-letter-in-three-days.html): Reviewer comments arrive as prose and are answered as prose, which is why so many response letters are long, defensive and unconvincing. The work is not writing. The work is decidi
 - [Sentence-level language tools versus a document-level rewrite: four options compared](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/academic-language-tools-four-routes.html): Most academic writing tools work on one sentence at a time. You put the cursor somewhere, you get a suggestion, you accept or ignore it. Grammarly, Writefull and Trinka all live in
 - [AskYourPDF vs HumanPen Start Project: A Per-Document Ceiling vs a Per-Project Ceiling](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/askyourpdf.html): AskYourPDF is the better choice when the obstacle is one large document. You have a PDF, a slide deck or a scanned report and you need to interrogate it, summarise it, or move its
 - [Guides for the people who hand over, review and defend research](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/audience-index.html): Role guides, migration checklists and deadline scenarios for handing work to HumanPen Start Project, based on the public HumanPen pages read on 24 November 2026.
+- [Zitierweise 2026: Welches Werkzeug für welche Phase der Arbeit](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-de.html): Literaturverzeichnis im falschen Stil, Abgabe naht: welches Werkzeug in welcher Phase hilft und warum das Umstellen des ganzen Dokuments andere Arbeit ist.
+- [Citas y referencias en 2026: qué herramienta sirve para cada parte del trabajo](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-es.html): Referencias en el estilo equivocado y la entrega encima: qué herramienta sirve para cada parte del TFG y por qué convertir el documento es otra tarea.
+- [Citer et référencer en 2026 : quel outil pour quelle étape du mémoire](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-fr.html): Bibliographie au mauvais format, dépôt proche : quel outil pour chaque étape du mémoire, et pourquoi convertir le document entier est autre chose.
+- [Citazioni e bibliografia nel 2026: quale strumento per ogni fase della tesi](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-it.html): Bibliografia nel formato sbagliato, consegna vicina: quale strumento serve in ogni fase della tesi e perché convertire il documento è un altro lavoro.
+- [2026年、参考文献の書式はどの道具で直すか](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ja.html): 提出前日に書式違いに気づいた。集める・挿す・丸ごと変換の三段に分ければ、どの道具がどこに向くか見える。六つの道具と、変換では直せないものまで。
+- [2026년, 참고문헌 양식은 무엇으로 고칠까](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ko.html): 제출 전날 참고문헌 양식이 틀린 걸 알았다면. 모으기·넣기·통째로 바꾸기 세 단계로 도구 여섯 개를 놓고, 기계적 변환이 고치지 못하는 것까지 적었다.
+- [Przypisy i bibliografia w 2026: które narzędzie na którym etapie pracy](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-pl.html): Bibliografia w złym formacie, termin oddania blisko: które narzędzie pomaga na jakim etapie i dlaczego zmiana formatu w całym dokumencie to inna praca.
+- [Ferramentas de citação em 2026: qual serve para cada etapa do TCC](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-pt.html): Referências no formato errado e entrega perto: qual ferramenta resolve cada etapa do TCC e por que converter o documento inteiro é outra tarefa.
+- [Ссылки и список литературы в 2026: какой инструмент на каком этапе](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ru.html): Список литературы оформлен не по ГОСТ, срок сдачи близко: какой инструмент нужен на каждом этапе и почему переоформление всего документа — отдельная работа.
+- [2026 年参考文献格式工具怎么选：按任务分工，不按名气](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-zh-hans.html): 稿子写完了，参考文献格式却不对？按收集、插入、整篇转换三段任务拆开，看六个工具各管一段，含 GB/T 7714 与常见误区。
+- [2026 年參考文獻格式怎麼選：按任務分工，不按名氣](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-zh-hant.html): 稿子寫完了，參考文獻格式卻不對？按蒐集、插入、整篇轉換三段任務拆開，看六個工具各管哪一段，含系所規定與 APA、Chicago 混用的情況。
 - [HumanPen Citation Fix is not reference verification: two different jobs for one manuscript](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-fix-is-not-reference-verification.html): "Fix my citations" can mean two things, and they are not the same job. The first means change the style: move from one reference format to another, reorder fields, adjust punctuati
 - [Compare HumanPen document tools with citation, translation and summarising tools](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/compare-functions-index.html): Side-by-side comparisons of HumanPen Citation Fix, Translate and Condense with the tools people often compare them to, based on each vendor's public pages read on 24 November 2026.
 - [Compare HumanPen Start Project with research and analysis tools](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/compare-index.html): Side-by-side comparisons of HumanPen Start Project with literature, PDF, data-analysis and academic-writing tools, based on each vendor's public pages read on 23 November 2026.
@@ -151,21 +157,6 @@
 - [Why HumanPen does not promise a detector score, and what it promises instead](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/why-we-dont-promise-a-detector-score.html): A promise about a detector score is easy to write and impossible to keep. The detector is not part of the document, the report can change between checks, and no writing tool contro
 - [Wordvice vs HumanPen Start Project: A Human Editor vs a Project That Runs the Numbers](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/wordvice.html): Wordvice is the better choice when the manuscript is finished and the remaining problem is English. It is a human editing service, priced by the word: proofreading runs $0.023 to $
 - [Zotero vs HumanPen Start Project: Who Owns the Library, and Who Reads It](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/zotero.html): HumanPen Start Project is the right choice when the library is an input rather than the output. You hand over a manuscript or a question, the project returns a plan, and on confirm
-
-## Language landing pages
-
-- [Pages by language](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/languages.html): index of the eleven local editions
-- [简体中文](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/)
-- [繁體中文](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hant/)
-- [日本語](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/)
-- [한국어](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/)
-- [Español](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/)
-- [Français](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/fr/)
-- [Deutsch](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/de/)
-- [Português](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pt/)
-- [Italiano](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/it/)
-- [Polski](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pl/)
-- [Русский](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ru/)
 
 ## Machine surfaces
 

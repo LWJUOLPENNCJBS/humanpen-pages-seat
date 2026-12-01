@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/</loc></url>
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/de/</loc></url>
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/</loc></url>
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/fr/</loc></url>
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/it/</loc></url>
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/</loc></url>
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/de/index.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/index.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/fr/index.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/it/index.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/index.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/index.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/languages.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/apa-7-to-gb-t-7714-citation-conversion.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/apa-7-to-ieee-citation-conversion.html</loc></url>
@@ -88,6 +88,12 @@
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reverso-vs-humanpen-translate.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/rows.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/rstudio.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-de.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-it.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-ko.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-pl.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-pt.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scene-r23-ru.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scholarcy-vs-humanpen-condense.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/shorten-abstract-to-250-words.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/shorten-dissertation-chapter-to-8000-words.html</loc></url>
@@ -107,9 +113,9 @@
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/wordvice.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/zotero-vs-humanpen-citation-fix.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/zotero.html</loc></url>
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pl/</loc></url>
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pt/</loc></url>
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ru/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pl/index.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pt/index.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ru/index.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/atlas-ti.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/covidence.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/graphpad-prism.html</loc></url>
@@ -204,6 +210,6 @@
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/scisummary.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/smartpls.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/undermind.html</loc></url>
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/</loc></url>
-  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hant/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/index.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hant/index.html</loc></url>
 </urlset>
