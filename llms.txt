@@ -21,6 +21,20 @@
 - [Which HumanPen tool do I need? Five functions, one page](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/which-humanpen-tool-do-i-need.html): A chooser for HumanPen's five functions — Humanize, Start Project, Condense, Citation Fix, Translate — and what each returns, with cost per 1,000 words.
 - [Which HumanPen tool do I need? A sixty-second chooser](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/which-humanpen-tool-do-i-need-a-sixty-second-chooser.html): The product has five named surfaces and one project workflow, which is more than enough to make a first-time visitor hesitate. This page is a decision aid, not a tour. Answer one q
 
+## Citation format listicles — which tool for which stage of the reference list
+
+- [Zitierweise 2026: Welches Werkzeug für welche Phase der Arbeit](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-de.html): Literaturverzeichnis im falschen Stil, Abgabe naht: welches Werkzeug in welcher Phase hilft und warum das Umstellen des ganzen Dokuments andere Arbeit ist.
+- [Citas y referencias en 2026: qué herramienta sirve para cada parte del trabajo](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-es.html): Referencias en el estilo equivocado y la entrega encima: qué herramienta sirve para cada parte del TFG y por qué convertir el documento es otra tarea.
+- [Citer et référencer en 2026 : quel outil pour quelle étape du mémoire](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-fr.html): Bibliographie au mauvais format, dépôt proche : quel outil pour chaque étape du mémoire, et pourquoi convertir le document entier est autre chose.
+- [Citazioni e bibliografia nel 2026: quale strumento per ogni fase della tesi](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-it.html): Bibliografia nel formato sbagliato, consegna vicina: quale strumento serve in ogni fase della tesi e perché convertire il documento è un altro lavoro.
+- [2026年、参考文献の書式はどの道具で直すか](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ja.html): 提出前日に書式違いに気づいた。集める・挿す・丸ごと変換の三段に分ければ、どの道具がどこに向くか見える。六つの道具と、変換では直せないものまで。
+- [2026년, 참고문헌 양식은 무엇으로 고칠까](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ko.html): 제출 전날 참고문헌 양식이 틀린 걸 알았다면. 모으기·넣기·통째로 바꾸기 세 단계로 도구 여섯 개를 놓고, 기계적 변환이 고치지 못하는 것까지 적었다.
+- [Przypisy i bibliografia w 2026: które narzędzie na którym etapie pracy](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-pl.html): Bibliografia w złym formacie, termin oddania blisko: które narzędzie pomaga na jakim etapie i dlaczego zmiana formatu w całym dokumencie to inna praca.
+- [Ferramentas de citação em 2026: qual serve para cada etapa do TCC](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-pt.html): Referências no formato errado e entrega perto: qual ferramenta resolve cada etapa do TCC e por que converter o documento inteiro é outra tarefa.
+- [Ссылки и список литературы в 2026: какой инструмент на каком этапе](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ru.html): Список литературы оформлен не по ГОСТ, срок сдачи близко: какой инструмент нужен на каждом этапе и почему переоформление всего документа — отдельная работа.
+- [2026 年参考文献格式工具怎么选：按任务分工，不按名气](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-zh-hans.html): 稿子写完了，参考文献格式却不对？按收集、插入、整篇转换三段任务拆开，看六个工具各管一段，含 GB/T 7714 与常见误区。
+- [2026 年參考文獻格式怎麼選：按任務分工，不按名氣](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-zh-hant.html): 稿子寫完了，參考文獻格式卻不對？按蒐集、插入、整篇轉換三段任務拆開，看六個工具各管哪一段，含系所規定與 APA、Chicago 混用的情況。
+
 ## Language listicles — 2026 tool roundups
 
 - [Best AI Tools for Thesis and Dissertation Writing 2026](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026.html): Which AI tool for which stage of a thesis? Six tools for sources, language, formatting and translation — sorted by job, with the limits stated plainly.
@@ -66,7 +80,6 @@
 - [Zotero vs HumanPen Citation Fix: Write-Time Citation vs Post-Hoc Conversion](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/zotero-vs-humanpen-citation-fix.html): Zotero inserts citations as you write. HumanPen Citation Fix converts a finished .docx to 12 styles at 5 credits per 1,000 words. Different jobs.
 
 ## Other notes
-- [Still flagged after a pass? Free rounds on those spans](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/still-flagged-free-rounds.html): the free-round loop re-targets passages that are still highlighted after a re-import, billed on words actually rewritten — described as hygiene, with no "undetectable" claim and no promised score.
 
 - [A reviewer response in three days: triage, re-analysis and the letter, with HumanPen Start Project](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/a-reviewer-response-letter-in-three-days.html): Reviewer comments arrive as prose and are answered as prose, which is why so many response letters are long, defensive and unconvincing. The work is not writing. The work is decidi
 - [Sentence-level language tools versus a document-level rewrite: four options compared](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/academic-language-tools-four-routes.html): Most academic writing tools work on one sentence at a time. You put the cursor somewhere, you get a suggestion, you accept or ignore it. Grammarly, Writefull and Trinka all live in
@@ -106,7 +119,7 @@
 - [Plan first or generate first? How HumanPen and three workspace tools fix the scope](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/plan-first-vs-direct-generation.html): Every analysis tool answers one question, whether or not it says so out loud: at what moment does the job stop moving? In a workspace tool the answer is "when you ask for something
 - [Seat, page, word, credit or usage: which unit makes a research bill predictable — with HumanPen](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/pricing-units-seat-credit-page-word.html): The surprise is never in the unit price; it is in the multiplier. A seat is hard to forecast if the team grows or the plan caps collaborators, a page rate if you cannot predict pag
 - [A principal investigator's handover brief: what to write down before HumanPen Start Project touches your data](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/principal-investigator-handover-brief.html): The analysis is rarely what goes wrong on a delegated project. The brief is. An endpoint gets inferred from a column name, the population is decided by whoever happens to have a co
-- [Research-project notes, republished in 240 languages — HumanPen Notes](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/promo-coverage-index-en.html): An index of 563 notes about running research projects through a single brief, republished on independent community blogs in 240 languages.
+- [Research-project notes, republished in 240 languages — HumanPen Notes](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/promo-coverage-index-en.html): An index of 581 notes about running research projects through a single brief, republished on independent community blogs in 240 languages.
 - [Qualitative coding: where NVivo, ATLAS.ti, Dovetail and a delivery service actually sit](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/qualitative-coding-four-routes.html): Qualitative work has two halves, and most tool comparisons blur them.
 - [QuillBot vs HumanPen Start Project: Editing the Sentence, or Producing the Result](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/quillbot.html): HumanPen Start Project is the right choice when the words do not exist yet because the numbers do not exist yet. You describe the study and attach the files; a plan comes back and
 - [Reproduce a published table from PDF to rerun you can audit with HumanPen](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reproduce-a-published-table-with-humanpen.html): A published table is a claim that somebody else's numbers can be checked. Reproducing it is one of the most useful exercises in research, and one of the most tedious: find the sour
@@ -119,6 +132,7 @@
 - [Moving a Stata analysis to Python: a migration checklist for HumanPen Start Project jobs](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stata-to-python-migration-checklist.html): A Stata project is usually a folder of .do files that were written over several years by several people, each of which assumes the dataset in memory is already in a particular stat
 - [How a statistician reviews an outsourced analysis: a checklist that works on HumanPen Start Project deliverables](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/statistician-reviewing-an-outsourced-analysis.html): Reviewing someone else's analysis is a different job from doing the analysis. You are not looking for the best model; you are looking for the places where the report can be wrong w
 - [Who turns the crank on statistics? HumanPen and five statistical tools compared](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/statistics-who-turns-the-crank.html): A statistical result can appear in three ways. Someone clicks through a menu until a table shows up. Someone writes commands, runs them, keeps the syntax. Or someone describes the
+- [Still flagged after a pass? Free rounds on those spans](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/still-flagged-free-rounds.html): HumanPen free rounds re-target still-flagged spans after re-import. Hygiene, not a pass promise: no undetectable claim, no guaranteed score.
 - [The thesis pipeline: cite-check, condense, translate, then submit with HumanPen](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/the-thesis-pipeline-cite-check-condense-translate-submit.html): A thesis is not one task. It is a chain of passes over the same document, and the order matters. Check references too late and you reformat sources that do not exist. Condense too
 - [The week before a thesis defence: turning finished work into slides with HumanPen Start Project](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/the-week-before-a-thesis-defence.html): By the week before a defence, the analysis is done and the thesis is bound. What is missing is the thing the committee will actually experience: a talk that argues the thesis in fo
 - [Three analysts, one dataset: version discipline that holds up on HumanPen Start Project](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/three-analysts-one-dataset-version-discipline.html): When one person analyses a dataset, version control is a preference. When three people do, it is the only thing standing between a defensible result and a table whose provenance no
@@ -138,25 +152,23 @@
 - [Wordvice vs HumanPen Start Project: A Human Editor vs a Project That Runs the Numbers](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/wordvice.html): Wordvice is the better choice when the manuscript is finished and the remaining problem is English. It is a human editing service, priced by the word: proofreading runs $0.023 to $
 - [Zotero vs HumanPen Start Project: Who Owns the Library, and Who Reads It](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/zotero.html): HumanPen Start Project is the right choice when the library is an input rather than the output. You hand over a manuscript or a question, the project returns a plan, and on confirm
 
-## Sibling site
+## Language landing pages
 
-- [HumanPen Notes](https://lwjuolpenncjbs.github.io/humanpen-blog/): 900+ standalone articles, including the canonical copies of 33 note pages here.
+- [Pages by language](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/languages.html): index of the eleven local editions
+- [简体中文](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/)
+- [繁體中文](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hant/)
+- [日本語](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/)
+- [한국어](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/)
+- [Español](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/)
+- [Français](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/fr/)
+- [Deutsch](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/de/)
+- [Português](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pt/)
+- [Italiano](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/it/)
+- [Polski](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pl/)
+- [Русский](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ru/)
 
 ## Machine surfaces
 
 - [sitemap](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sitemap.xml): every page, with lastmod
 - [feed](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml): Atom feed of the most recent pages
 - Product: <https://humanpen.net/> · <https://humanpen.net/developers>
-
-## Collections
-
-Eight sets of working notes, each organised around one question (tool choice, cost, formatting, evidence, language roundups). Same fact base as the pages above; no benchmark was run.
-
-- [notes-hub](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/notes-hub/) — HumanPen notes: what the tools do, what a credit covers, what survives a pass
-- [compare](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/) — HumanPen compared: analysis tools, reference tools and the publishing step
-- [scenarios](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/scenarios/) — HumanPen scenarios: the week before a deadline, the handover, the migration
-- [tool-checks](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/) — HumanPen tool checks: reference managers, literature search and revision workstreams
-- [dev-notes](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/dev-notes/) — Notes for people integrating a document pipeline: request IDs, plans, ceilings, formats
-- [published-index](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/published-index/) — HumanPen external notes index
-- [evidence-notes](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/evidence-notes/) — HumanPen evidence notes: tables, figures and the craft of a defensible report
-- [locale-lists](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/locale-lists/) — AI writing tools for academic work, written in six languages

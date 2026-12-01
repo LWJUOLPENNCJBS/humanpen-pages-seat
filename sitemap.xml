@@ -1,10 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/de/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/fr/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/it/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/languages.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/apa-7-to-gb-t-7714-citation-conversion.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/apa-7-to-ieee-citation-conversion.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/askyourpdf.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/audience-index.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-de.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-es.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-fr.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-it.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ja.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ko.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-pl.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-pt.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-ru.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-zh-hans.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-citation-tools-2026-zh-hant.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-de.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-es.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/best-thesis-ai-tools-2026-fr.html</loc></url>
@@ -89,6 +107,9 @@
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/wordvice.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/zotero-vs-humanpen-citation-fix.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/zotero.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pl/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pt/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ru/</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/atlas-ti.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/covidence.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/compare/graphpad-prism.html</loc></url>
@@ -183,4 +204,6 @@
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/scisummary.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/smartpls.html</loc></url>
   <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sites/tool-checks/undermind.html</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/</loc></url>
+  <url><loc>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hant/</loc></url>
 </urlset>
