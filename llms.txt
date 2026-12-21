@@ -186,3 +186,10 @@
 - [sitemap](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/sitemap.xml): every page, with lastmod
 - [feed](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml): Atom feed of the most recent pages
 - Product: <https://humanpen.net/> · <https://humanpen.net/developers>
+- [HumanPen podle formátu souboru: co umí DOCX, PPTX, XLSX, PDF, EPUB a TXT](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-cs.html)
+- [HumanPen efter filtype: hvad DOCX, PPTX, XLSX, PDF, EPUB og TXT kan](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-da.html)
+- [HumanPen tiedostomuodoittain: mitä DOCX, PPTX, XLSX, PDF, EPUB ja TXT voivat tehdä](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-fi.html)
+- [HumanPen per bestandsformaat: wat DOCX, PPTX, XLSX, PDF, EPUB en TXT kunnen](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-nl.html)
+- [HumanPen etter filformat: hva DOCX, PPTX, XLSX, PDF, EPUB og TXT kan](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-no.html)
+- [HumanPen per filformat: vad DOCX, PPTX, XLSX, PDF, EPUB och TXT kan göra](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-sv.html)
+- [HumanPen by file format (index)](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-index.html)
