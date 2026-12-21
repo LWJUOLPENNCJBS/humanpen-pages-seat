@@ -82,6 +82,11 @@
 - [Kredyty i limity HumanPen: co przyjmuje każde narzędzie i ile kosztuje 1.000 słów](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r26-pl.html): Kredyty za 1.000 słów, akceptowane formaty, czas przechowywania plików i limity, o których trzeba wiedzieć przed wysłaniem pracy.
 - [Créditos e limites do HumanPen: o que cada ferramenta aceita e quanto custa](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r26-pt.html): Quanto custa cada ferramenta em créditos por 1.000 palavras, quais formatos ela aceita e que limites conhecer antes de enviar o arquivo.
 - [Кредиты и лимиты HumanPen: что принимает каждый инструмент и сколько стоит 1 000 слов](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r26-ru.html): Кредиты за 1 000 слов, поддерживаемые форматы, срок хранения файлов и лимиты, о которых стоит знать до отправки работы.
+- [Créditos y límites de HumanPen: qué acepta cada herramienta y cuánto cuesta por 1.000 palabras](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-es.html): Cuántos créditos cuesta cada herramienta por 1.000 palabras, qué formatos acepta y qué límites conviene conocer antes de subir el archivo.
+- [Crédits et limites de HumanPen : ce qu'accepte chaque outil et ce qu'il coûte pour 1 000 mots](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-fr.html): Combien de crédits coûte chaque outil pour 1 000 mots, quels formats il accepte et quelles limites connaître avant d'envoyer le fichier.
+- [HumanPen のクレジットと上限：各ツールが受け付ける形式と 1,000 語あたりのコスト](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-ja.html): 1,000 語あたりのクレジット数、受け付けるファイル形式、保存期間、アップロード前に知っておきたい上限。
+- [HumanPen 积分与限制：各工具接受什么、每 1,000 词多少积分](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-zh-hans.html): 每 1,000 词消耗多少积分、接受哪些文件格式、文件保留几天，以及上传前该知道的限制。
+- [HumanPen 點數與限制：各工具接受什麼、每 1,000 詞多少點數](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-zh-hant.html): 每 1,000 詞消耗多少點數、接受哪些檔案格式、檔案保留幾天，以及上傳前該知道的限制。
 
 ## Other notes
 
