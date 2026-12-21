@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs and credits-and-limits references. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references and a citation-format glossary. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -87,6 +87,15 @@
 - [HumanPen のクレジットと上限：各ツールが受け付ける形式と 1,000 語あたりのコスト](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-ja.html): 1,000 語あたりのクレジット数、受け付けるファイル形式、保存期間、アップロード前に知っておきたい上限。
 - [HumanPen 积分与限制：各工具接受什么、每 1,000 词多少积分](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-zh-hans.html): 每 1,000 词消耗多少积分、接受哪些文件格式、文件保留几天，以及上传前该知道的限制。
 - [HumanPen 點數與限制：各工具接受什麼、每 1,000 詞多少點數](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-zh-hant.html): 每 1,000 詞消耗多少點數、接受哪些檔案格式、檔案保留幾天，以及上傳前該知道的限制。
+
+## Citation-format glossary — the six terms, defined
+
+- [Zitierformate in sechs Begriffen: Kurzbeleg, Literaturverzeichnis, Autor-Jahr, numerisch, Fußnoten, Zitierstil](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-de.html): Die sechs Begriffe aus Prüfungsordnungen und Zitierrichtlinien kurz erklärt, mit Fundstelle und häufigstem Fehler.
+- [I formati di citazione in sei termini: citazione nel testo, bibliografia, autore-data, numerico, note e stile](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-it.html): I sei termini che compaiono nei regolamenti di tesi e nelle norme delle riviste, spiegati in breve, e come capire quale sistema chiede il proprio corso.
+- [인용 형식 여섯 가지 용어: 본문 인용, 참고문헌 목록, 저자-연도, 숫자 방식, 각주, 인용 스타일](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-ko.html): 학위논문 규정에 자주 나오는 인용 용어 여섯 가지를 짧게 풀고, 우리 학과가 어떤 방식을 요구하는지 확인하는 방법.
+- [Formaty cytowania w sześciu terminach: przypis w tekście, bibliografia, autor-data, system numeryczny, przypisy i styl](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-pl.html): Sześć terminów z regulaminów prac dyplomowych i wytycznych czasopism — krótko, z miejscem występowania i najczęstszym błędem.
+- [Formatos de citação em seis termos: citação no texto, lista de referências, autor-data, numérico, notas e estilo](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-pt.html): Os seis termos que aparecem nos manuais de formatação acadêmica, explicados sem jargão, e como descobrir qual sistema o seu programa exige.
+- [Форматы цитирования в шести терминах: ссылка в тексте, список литературы, автор-год, числовой, сноски и стиль](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-ru.html): Шесть терминов из вузовских положений о цитировании — коротко, с местом встречи и типичной ошибкой.
 
 ## Other notes
 
