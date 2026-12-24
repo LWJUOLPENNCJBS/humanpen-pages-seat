@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-24T09:29:52Z</updated>
+  <updated>2026-12-24T09:41:35Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>卡住先別急著重跑</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hant.html</id>
+    <updated>2026-12-24T09:41:35Z</updated>
+    <summary>上傳沒反應、餘額沒更新、格式沒保住、改完還被標紅，先按卡點對照一遍再決定要不要重來。失敗的任務不扣點數，檔案保留 7 天。</summary>
+  </entry>
+  <entry>
+    <title>卡住了，先别急着重跑</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hans.html</id>
+    <updated>2026-12-24T09:41:35Z</updated>
+    <summary>上传没反应、余额没更新、格式没保住、改完还被标红，先按卡点对照一遍再决定要不要重来。失败的任务不扣点数，文件保留 7 天。</summary>
+  </entry>
+  <entry>
+    <title>止まったら、まず再実行しない</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-ja.html</id>
+    <updated>2026-12-24T09:41:35Z</updated>
+    <summary>アップロードが進まない、残高が更新されない、書式が崩れる、再度フラグが残る。慌てて再実行する前に、症状ごとに確認する場所をまとめました。</summary>
+  </entry>
+  <entry>
+    <title>Quand ça bloque, ne relancez pas tout de suite</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-fr.html</id>
+    <updated>2026-12-24T09:41:35Z</updated>
+    <summary>Envoi bloqué, solde non mis à jour, mise en page modifiée ou passages toujours signalés : vérifiez le bon point avant de relancer une tâche.</summary>
+  </entry>
+  <entry>
+    <title>Si se atasca, no repita de golpe</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-es.html</id>
+    <updated>2026-12-24T09:41:35Z</updated>
+    <summary>No sube el archivo, el saldo no se actualiza, se pierde el formato o siguen apareciendo pasajes marcados. Revise primero el punto exacto antes de volver a enviar.</summary>
+  </entry>
+  <entry>
+    <title>Wenn es hakt, erst nicht neu starten</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-de.html</id>
+    <updated>2026-12-24T09:41:35Z</updated>
+    <summary>Upload bleibt hängen, Guthaben aktualisiert sich nicht, Format weicht ab oder markierte Stellen bleiben. Prüfen Sie zuerst die passende Stelle statt sofort neu zu starten.</summary>
+  </entry>
   <entry>
     <title>交稿前十分鐘，別急著點送出</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-zh-hant.html</id>
     <updated>2026-12-21T19:14:25Z</updated>
     <summary>用五個欄位與四類文獻的佔位示例，對照 APA 7 與 Chicago（作者-年份）在正文標註、作者寫法與文獻表排序上的差異。</summary>
-  </entry>
-  <entry>
-    <title>GB/T 7714 与 APA 7 对照：同一批文献，两种写法差在哪</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-zh-hans.html</id>
-    <updated>2026-12-21T19:14:25Z</updated>
-    <summary>用五处规则和四类文献的占位示例对照 GB/T 7714 与 APA 7：排序方式、正文标注、作者写法分别差在哪里，以及何时需要转换。</summary>
-  </entry>
-  <entry>
-    <title>APA 7 と SIST 02 の参考文献：同じ文献を二つの様式で書く</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-ja.html</id>
-    <updated>2026-12-21T19:14:25Z</updated>
-    <summary>五つの項目と四種類の文献のプレースホルダー例で、APA 7 と SIST 02 の並べ方・句読点・著者名の違いを対照する。</summary>
-  </entry>
-  <entry>
-    <title>APA 7 et Vancouver : la même référence écrite de deux façons</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-fr.html</id>
-    <updated>2026-12-21T19:14:25Z</updated>
-    <summary>Cinq différences de présentation et des exemples avec variables pour quatre types de sources, pour voir ce qui change quand on passe d&#x27;un style à l&#x27;autre.</summary>
-  </entry>
-  <entry>
-    <title>APA 7 y Vancouver: la misma referencia escrita de dos maneras</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-es.html</id>
-    <updated>2026-12-21T19:14:25Z</updated>
-    <summary>Cinco diferencias de formato y ejemplos con marcadores para cuatro tipos de fuente, para ver qué cambia al pasar de APA 7 a Vancouver.</summary>
-  </entry>
-  <entry>
-    <title>Research-project notes, republished in 240 languages — HumanPen Notes</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/promo-coverage-index-en.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/promo-coverage-index-en.html</id>
-    <updated>2026-12-21T19:06:20Z</updated>
-    <summary>An index of 593 notes about running research projects through a single brief, republished on independent community blogs in 240 languages.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen by file format - DOCX, PPTX, XLSX, PDF, EPUB, TXT</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-index.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-index.html</id>
-    <updated>2026-12-21T19:04:45Z</updated>
-    <summary>Start from the file you already have: what HumanPen can and cannot do with DOCX, PPTX, XLSX, PDF, EPUB and TXT, in six languages.</summary>
   </entry>
 </feed>

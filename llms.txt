@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards and pre-submission check cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards and trouble-shooting cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -131,6 +131,15 @@
 - [Antes de enviar: dez minutos de conferência](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-pt.html): Lista de checagem do rascunho pronto: números, figuras e tabelas, citações, arquivo editável, créditos e prazo de guarda dos arquivos.
 - [Перед отправкой — десять минут на проверку](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-ru.html): Чек-лист перед сдачей готового текста: цифры, номера рисунков и таблиц, ссылки и редактируемый формат, а также кредиты и срок хранения файлов.
 - [交稿前十分鐘，別急著點送出](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-zh-hant.html): 定稿之前花十分鐘過一遍數字、圖表編號、引用和原檔格式，比交完再回爐省事。這張自檢卡也講清額度、檔案保留與哪些問題改語氣補不回來。
+
+## Trouble-shooting cards — stuck uploads, credits, formats and flags
+
+- [Wenn es hakt, erst nicht neu starten](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-de.html): Upload bleibt hängen, Guthaben aktualisiert sich nicht, Format weicht ab oder markierte Stellen bleiben. Prüfen Sie zuerst die passende Stelle statt sofort neu zu starten.
+- [Si se atasca, no repita de golpe](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-es.html): No sube el archivo, el saldo no se actualiza, se pierde el formato o siguen apareciendo pasajes marcados. Revise primero el punto exacto antes de volver a enviar.
+- [Quand ça bloque, ne relancez pas tout de suite](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-fr.html): Envoi bloqué, solde non mis à jour, mise en page modifiée ou passages toujours signalés : vérifiez le bon point avant de relancer une tâche.
+- [止まったら、まず再実行しない](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-ja.html): アップロードが進まない、残高が更新されない、書式が崩れる、再度フラグが残る。慌てて再実行する前に、症状ごとに確認する場所をまとめました。
+- [卡住了，先别急着重跑](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hans.html): 上传没反应、余额没更新、格式没保住、改完还被标红，先按卡点对照一遍再决定要不要重来。失败的任务不扣点数，文件保留 7 天。
+- [卡住先別急著重跑](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hant.html): 上傳沒反應、餘額沒更新、格式沒保住、改完還被標紅，先按卡點對照一遍再決定要不要重來。失敗的任務不扣點數，檔案保留 7 天。
 
 ## Other notes
 

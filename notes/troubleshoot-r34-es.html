@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Si se atasca, no repita de golpe</title>
+<meta name="description" content="No sube el archivo, el saldo no se actualiza, se pierde el formato o siguen apareciendo pasajes marcados. Revise primero el punto exacto antes de volver a enviar.">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-es.html">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="zh-Hans" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hant.html">
+<link rel="alternate" hreflang="ja" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-ja.html">
+<link rel="alternate" hreflang="es" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-es.html">
+<link rel="alternate" hreflang="fr" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-fr.html">
+<link rel="alternate" hreflang="de" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-de.html">
+<link rel="alternate" hreflang="x-default" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/index.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Si se atasca, no repita de golpe">
+<meta property="og:description" content="No sube el archivo, el saldo no se actualiza, se pierde el formato o siguen apareciendo pasajes marcados. Revise primero el punto exacto antes de volver a enviar.">
+<meta property="og:url" content="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-es.html">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-es.html#article", "headline": "Si se atasca, no repita de golpe", "description": "No sube el archivo, el saldo no se actualiza, se pierde el formato o siguen apareciendo pasajes marcados. Revise primero el punto exacto antes de volver a enviar.", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "es", "author": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "publisher": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "mainEntityOfPage": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-es.html"}</script>
+<style>
+:root{--fg:#14181f;--mut:#5b6472;--line:#e3e7ee;--bg:#fff;--accent:#0b5fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+ "PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Malgun Gothic",sans-serif}
+.wrap{max-width:800px;margin:0 auto;padding:28px 20px 72px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;
+ border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:32px;font-size:14px;flex-wrap:wrap}
+.top a{color:var(--fg);text-decoration:none;font-weight:600}
+.top .nav a{color:var(--mut);font-weight:400;margin-left:14px}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:0 0 18px}
+h2{font-size:21px;margin:38px 0 12px;padding-top:6px}
+h3{font-size:17px;margin:26px 0 8px}
+p{margin:0 0 16px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f6f8fb;font-weight:600}
+code{background:#f3f5f9;padding:1px 5px;border-radius:4px;font-size:13.5px}
+a{color:var(--accent)}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+.cta{margin:36px 0;padding:20px 22px;border:1px solid var(--line);border-radius:10px;background:#fafbfd}
+.cta a{font-weight:700;text-decoration:none}
+.cards{list-style:none;padding:0;margin:22px 0}
+.cards li{padding:14px 0;border-bottom:1px solid var(--line)}
+.cards a{font-weight:600;text-decoration:none;font-size:17px}
+.cards span{display:block;color:var(--mut);font-size:14.5px;margin-top:4px}
+.langs{margin-top:30px;font-size:14px;color:var(--mut);line-height:2}
+.langs a{margin-right:12px;white-space:nowrap}
+.foot{margin-top:40px;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="https://humanpen.net/">HumanPen</a>
+<div class="nav"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/languages.html">Languages</a><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/task-guides-index.html">Task guides</a><a href="https://humanpen.net/developers">Developer API</a></div></div>
+<main>
+<h1>Si se atasca, no repita de golpe</h1>
+<h2>Primero, la conclusión</h2>
+<p>Cuando algo falla a mitad de un trabajo, la reacción habitual es volver a subir el archivo sin mirar: se gastan créditos de más, se sobrescribe el original y el problema sigue ahí. Casi todos los bloqueos tienen un lugar concreto donde mirar. El cobro y el saldo dependen de si el trabajo terminó bien; el formato, del tipo de archivo enviado; los pasajes que siguen marcados tienen una segunda pasada gratuita; y si no encuentra el archivo, primero conviene mirar cuánto tiempo se conserva. Esta tarjeta reúne seis bloqueos frecuentes para que sepa qué revisar, cuándo detenerse y cuándo escribir al soporte. Los datos del producto proceden de las páginas públicas de HumanPen leídas el 24 de diciembre de 2026; no se ha hecho ninguna prueba comparativa.</p>
+<h2>Identifique el síntoma antes de actuar</h2>
+<ul><li>Abra el historial de trabajos y compruebe si el proceso sigue en curso, terminó correctamente o falló o se canceló; cada estado pide una acción distinta.</li><li>Conserve el archivo original y el informe de detección importado sin sobrescribirlos ni renombrarlos durante la revisión.</li><li>Confirme qué función está usando: Humanize admite DOCX, PPTX y TXT; Translate admite PDF, DOCX, PPTX, XLSX, EPUB, HTML y TXT.</li><li>Solo vuelva a enviar si se trata de un error de uso; si es saldo, cobro o un fallo, revise la tabla y escriba al soporte con el ID del trabajo.</li></ul>
+<h2>Seis bloqueos y dónde mirar</h2>
+<table><thead><tr><th>Lo que ve</th><th>Dónde mirar primero</th><th>Qué hacer</th></tr></thead><tbody>
+<tr><td>El pago se completó pero el saldo no cambia</td><td>Confirmación del pago y recarga de la página</td><td>Suele reflejarse en segundos; si tras unos minutos sigue igual, recargue o escriba a support@humanpen.net con el número de pedido</td></tr>
+<tr><td>No encuentra el archivo subido ni el enlace de descarga</td><td>Plazo de conservación e historial</td><td>Los archivos del trabajo se eliminan a los 7 días, pero el registro permanece; el límite por subida es de 5 GB</td></tr>
+<tr><td>El formato o la maquetación al descargar no coincide</td><td>Tipo de archivo enviado</td><td>Humanize devuelve DOCX, PPTX y TXT en el mismo formato: DOCX y PPTX siguen editables y TXT conserva saltos y sangrías; Translate devuelve el formato con el que subió el archivo</td></tr>
+<tr><td>Marcó media frase y se reescribió el párrafo entero</td><td>Unidad mínima de reescritura</td><td>El párrafo es la unidad mínima, por lo que la selección parcial se amplía y se le muestra para confirmar; solo se cobran las palabras realmente reescritas</td></tr>
+<tr><td>Después del tratamiento siguen marcados algunos pasajes</td><td>Entrada gratuita en la página de resultado</td><td>Pulse Free re-humanize, importe un informe de Turnitin o iThenticate y vuelva a tratar sin coste solo los pasajes que siguen marcados</td></tr>
+<tr><td>El rango de palabras no quedó donde esperaba</td><td>Control de extensión y aviso de error</td><td>El recuento converge al rango pero puede desviarse un poco; ajuste un escalón más estrecho para dejar margen. Si hay error, escriba con el ID del trabajo</td></tr>
+</tbody></table>
+<h2>Tres cosas que conviene guardar antes de revisar</h2>
+<ul><li>ID del trabajo: aparece en cada entrada del historial y permite al soporte localizar exactamente ese proceso.</li><li>Número de pedido: junto con el correo de la cuenta, sirve para consultar un pago o un problema de créditos.</li><li>Archivo original e informe: guarde una copia sin tocar para poder distinguir si falló el formato, la selección o el informe importado.</li></ul>
+<h2>Cómo se cuentan los créditos y la conservación</h2>
+<ul><li>El registro otorga 100 créditos gratuitos de una sola vez y los créditos comprados no caducan. Se reservan al iniciar el trabajo y se cobran solo cuando tiene éxito; los trabajos fallidos o cancelados nunca se cobran.</li><li>Humanize cuesta 100 créditos por cada 1.000 palabras y 200 créditos por cada 1.000 palabras en PPT, y solo factura las palabras efectivamente reescritas. Translate cuesta unos 10 créditos por cada 1.000 palabras y solo cobra cuando la traducción se completa.</li><li>Los archivos del trabajo se conservan 7 días y después se eliminan, mientras el registro del trabajo permanece. Translate procesa documentos de cientos de páginas sin dividirlos y ofrece 12 idiomas de destino afinados.</li></ul>
+<h2>Cuándo no debe reintentar y sí escribir al soporte</h2>
+<ul><li>Si el trabajo falló o se canceló y aun así vio un cargo: detenga los trabajos nuevos y escriba a support@humanpen.net con el ID del trabajo y el correo de la cuenta.</li><li>Si tras unos minutos el saldo sigue en cero: recargue y, si no se corrige, pida que consulten el pedido con su número; comprar de nuevo no arregla el saldo.</li><li>Si el mensaje de error no es claro o el archivo no sube una y otra vez: envíe el ID del trabajo junto con el formato y el tamaño del archivo.</li></ul>
+<h2>Lo que esta tarjeta no hace</h2>
+<p>No afirmamos que supere ningún detector ni prometemos puntuación alguna, y no sustituimos las normas de su centro, revista o tutor; no se ha realizado ninguna prueba comparativa. Las condiciones de cobro y conservación que prevalecen son las publicadas por HumanPen en cada momento.</p>
+<h2>Siga con</h2>
+<p>Si primero quiere tratar solo los pasajes marcados, o revisar los límites de créditos, mire estas dos páginas; el resto de páginas del idioma están en el índice.</p>
+<ul><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-es.html">Guía de pasajes marcados (español)</a></li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-es.html">Créditos y límites (español)</a></li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/">Índice de páginas en español</a></li></ul>
+<p><a href="https://humanpen.net/projects?utm_source=troubleshoot-r34-es">humanpen.net/projects →</a></p>
+<p>All pages read 24 December 2026; no synthetic benchmark was run.</p>
+<div class="cta"><p style="margin:0"><a href="https://humanpen.net/projects?utm_source=troubleshoot-r34-es">humanpen.net/projects &rarr;</a></p></div>
+<div class="langs"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/">简体中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hant/">繁體中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/">日本語</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/">한국어</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/" aria-current="page">Español</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/fr/">Français</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/de/">Deutsch</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pt/">Português</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/it/">Italiano</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pl/">Polski</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ru/">Русский</a></div>
+<div class="foot">Published by HumanPen. Product statements reflect HumanPen's own public pages as read on 24 December 2026; competitors are at category level only, and no comparative benchmark was run.</div>
+</main>
+</div>
+</body>
+</html>

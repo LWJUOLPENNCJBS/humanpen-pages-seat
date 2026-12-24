@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>止まったら、まず再実行しない</title>
+<meta name="description" content="アップロードが進まない、残高が更新されない、書式が崩れる、再度フラグが残る。慌てて再実行する前に、症状ごとに確認する場所をまとめました。">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-ja.html">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="zh-Hans" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hant.html">
+<link rel="alternate" hreflang="ja" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-ja.html">
+<link rel="alternate" hreflang="es" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-es.html">
+<link rel="alternate" hreflang="fr" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-fr.html">
+<link rel="alternate" hreflang="de" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-de.html">
+<link rel="alternate" hreflang="x-default" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/index.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="止まったら、まず再実行しない">
+<meta property="og:description" content="アップロードが進まない、残高が更新されない、書式が崩れる、再度フラグが残る。慌てて再実行する前に、症状ごとに確認する場所をまとめました。">
+<meta property="og:url" content="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-ja.html">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-ja.html#article", "headline": "止まったら、まず再実行しない", "description": "アップロードが進まない、残高が更新されない、書式が崩れる、再度フラグが残る。慌てて再実行する前に、症状ごとに確認する場所をまとめました。", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "ja", "author": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "publisher": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "mainEntityOfPage": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-ja.html"}</script>
+<style>
+:root{--fg:#14181f;--mut:#5b6472;--line:#e3e7ee;--bg:#fff;--accent:#0b5fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+ "PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Malgun Gothic",sans-serif}
+.wrap{max-width:800px;margin:0 auto;padding:28px 20px 72px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;
+ border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:32px;font-size:14px;flex-wrap:wrap}
+.top a{color:var(--fg);text-decoration:none;font-weight:600}
+.top .nav a{color:var(--mut);font-weight:400;margin-left:14px}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:0 0 18px}
+h2{font-size:21px;margin:38px 0 12px;padding-top:6px}
+h3{font-size:17px;margin:26px 0 8px}
+p{margin:0 0 16px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f6f8fb;font-weight:600}
+code{background:#f3f5f9;padding:1px 5px;border-radius:4px;font-size:13.5px}
+a{color:var(--accent)}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+.cta{margin:36px 0;padding:20px 22px;border:1px solid var(--line);border-radius:10px;background:#fafbfd}
+.cta a{font-weight:700;text-decoration:none}
+.cards{list-style:none;padding:0;margin:22px 0}
+.cards li{padding:14px 0;border-bottom:1px solid var(--line)}
+.cards a{font-weight:600;text-decoration:none;font-size:17px}
+.cards span{display:block;color:var(--mut);font-size:14.5px;margin-top:4px}
+.langs{margin-top:30px;font-size:14px;color:var(--mut);line-height:2}
+.langs a{margin-right:12px;white-space:nowrap}
+.foot{margin-top:40px;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="https://humanpen.net/">HumanPen</a>
+<div class="nav"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/languages.html">Languages</a><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/task-guides-index.html">Task guides</a><a href="https://humanpen.net/developers">Developer API</a></div></div>
+<main>
+<h1>止まったら、まず再実行しない</h1>
+<h2>まず結論</h2>
+<p>不具合に遭ったとき、いきなり同じファイルを再アップロードして点数を余分に消費したり、元ファイルを上書きしたりする人が少なくありません。たいていの詰まりには決まった確認箇所があります。課金と残高はジョブが成功したかどうか、書式はどの種類のファイルを入れたか、赤い指示が残るなら専用の無料再実行入口、ファイルが見つからないなら保存期間を先に見る。ここでは六つの代表的な詰まりについて、どこを確認し、いつ手を止めて、いつサポートへ連絡すべきかを整理しました。製品の説明は 2026 年 12 月 24 日時点の HumanPen 公開ページに基づき、他ツールとの比較試験は行っていません。</p>
+<h2>症状を先に見分ける</h2>
+<ul><li>まずジョブ履歴を開き、実行中・成功・失敗またはキャンセルのどれかを確認します。状態が違えば取るべき行動も変わります。</li><li>元のファイルと読み込んだ検出レポートは手元に残し、調査中に上書きしたり名前を変えたりしないでください。</li><li>使っている機能を確認します。Humanize は DOCX・PPTX・TXT、Translate は PDF・DOCX・PPTX・XLSX・EPUB・HTML・TXT に対応しています。</li><li>操作の間違いと分かった場合だけ再実行し、残高・課金・エラーなら下表を確認してからジョブ ID を添えて問い合わせます。</li></ul>
+<h2>六つの詰まりと確認先</h2>
+<table><thead><tr><th>見えている症状</th><th>まず見る場所</th><th>対処</th></tr></thead><tbody>
+<tr><td>支払いは終わったのに残高が変わらない</td><td>決済確認と再読み込み</td><td>通常は数秒で反映されます。数分たっても更新されない場合はページを再読み込みし、注文番号を添えて support@humanpen.net へ</td></tr>
+<tr><td>アップロードしたファイルやダウンロード案内が見当たらない</td><td>保存期間とジョブ履歴</td><td>ジョブファイルは 7 日後に削除されますが、ジョブ履歴は残ります。一度のアップロードは 5 GB まで</td></tr>
+<tr><td>書き出した書式やレイアウトが違う</td><td>送信したファイルの種類</td><td>Humanize は DOCX・PPTX・TXT を同じ形式で返し、DOCX と PPTX は編集可能、TXT は改行とインデントを保ちます。Translate も送信時と同じ形式で返ります</td></tr>
+<tr><td>段落の一部だけ選んだのに全体が書き換わった</td><td>書き換えの最小単位</td><td>段落が最小単位のため、一部の選択は段落全体へ広げて確認画面に表示されます。実際に書き換えた語数だけ課金されます</td></tr>
+<tr><td>処理後もまだフラグが残っている</td><td>結果ページの無料再実行</td><td>Free re-humanize から Turnitin または iThenticate のレポートを読み込み、まだ検出に残っている段落だけを無料で再処理できます</td></tr>
+<tr><td>指定した語数範囲から外れた</td><td>語数指定とエラー報告</td><td>語数は範囲に近づきますが前後することがあるため、実際の必要より一歩狭く設定して余裕を残します。エラーならジョブ ID を添えて問い合わせます</td></tr>
+</tbody></table>
+<h2>調べる前に残しておく三つ</h2>
+<ul><li>ジョブ ID：ジョブ履歴の各件に表示され、サポートが該当処理を追える唯一の手がかりです。</li><li>注文番号：決済や点数に関する問い合わせでは、アカウントのメールアドレスとともに必要になります。</li><li>元ファイルと検出レポート：未編集のコピーを残しておけば、書式・選択範囲・レポートのどこが原因か切り分けられます。</li></ul>
+<h2>点数と保存の考え方</h2>
+<ul><li>登録で 100 クレジットの無料枠が一度に付与され、購入したクレジットは失効しません。ジョブ開始時に予約され、成功した時点で課金されるため、失敗またはキャンセルされたジョブは課金されません。</li><li>Humanize は 1,000 語ごとに 100 クレジット、PPT は 1,000 語ごとに 200 クレジットで、実際に書き換えた語数のみ請求されます。Translate は 1,000 語ごとに約 10 クレジットで、翻訳が成功した場合のみ課金されます。</li><li>ジョブファイルは 7 日後に削除され、ジョブ履歴は残ります。Translate は数百ページの文書も分割せずに処理でき、12 言語向けの専用調整に対応しています。</li></ul>
+<h2>再実行せず、そのまま問い合わせる場合</h2>
+<ul><li>失敗やキャンセルなのに点数が引かれている：新しいジョブを止め、ジョブ ID とアカウントのメールアドレスを添えて support@humanpen.net へ連絡します。</li><li>数分待っても残高がゼロのまま：再読み込み後も戻らないときは注文番号を添えて決済を照会してもらいます。重複購入では残高は直りません。</li><li>エラー表示が読めない、またはファイルが何度も上がらない：ジョブ ID に加えて形式と容量を伝えるほうが、試行錯誤より早く解決します。</li></ul>
+<h2>このカードがしないこと</h2>
+<p>本ページは検出結果や点数をお約束しません。学院・ジャーナル・指導教員の規定に代わるものでもなく、他ツールとの比較試験も行っていません。課金と保存の詳細は HumanPen 公開ページの現在の説明が優先されます。</p>
+<h2>次に読む</h2>
+<p>フラグが付いた段落だけを先に直したい場合や、点数と制限を先に押さえたい場合は、以下のページをご覧ください。</p>
+<ul><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-ja.html">フラグ段落の速查カード（日本語）</a></li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-ja.html">クレジットと制限の早見表（日本語）</a></li><li><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/">日本語ページの索引</a></li></ul>
+<p><a href="https://humanpen.net/projects?utm_source=troubleshoot-r34-ja">humanpen.net/projects →</a></p>
+<p>All pages read 24 December 2026; no synthetic benchmark was run.</p>
+<div class="cta"><p style="margin:0"><a href="https://humanpen.net/projects?utm_source=troubleshoot-r34-ja">humanpen.net/projects &rarr;</a></p></div>
+<div class="langs"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/">简体中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hant/">繁體中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/" aria-current="page">日本語</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/">한국어</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/">Español</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/fr/">Français</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/de/">Deutsch</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pt/">Português</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/it/">Italiano</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pl/">Polski</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ru/">Русский</a></div>
+<div class="foot">Published by HumanPen. Product statements reflect HumanPen's own public pages as read on 24 December 2026; competitors are at category level only, and no comparative benchmark was run.</div>
+</main>
+</div>
+</body>
+</html>
