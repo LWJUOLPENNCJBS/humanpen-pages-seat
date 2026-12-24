@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards, trouble-shooting cards and scope-boundary cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards, trouble-shooting cards and one-click thesis path cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -141,14 +141,14 @@
 - [卡住了，先别急着重跑](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hans.html): 上传没反应、余额没更新、格式没保住、改完还被标红，先按卡点对照一遍再决定要不要重来。失败的任务不扣点数，文件保留 7 天。
 - [卡住先別急著重跑](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hant.html): 上傳沒反應、餘額沒更新、格式沒保住、改完還被標紅，先按卡點對照一遍再決定要不要重來。失敗的任務不扣點數，檔案保留 7 天。
 
-## Scope-boundary cards — what the tool explicitly does not do
+## One-click thesis path cards — from materials to finished draft
 
-- [Prima guarda cosa non fa](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-it.html): Addestramento su GPU, accesso diretto a Wind e CNKI, revisione del PDF e promesse sui punteggi dei detector: i limiti reali prima di iniziare.
-- [먼저 안 하는 일부터 확인하세요](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ko.html): GPU 학습, Wind·CNKI 직결, PDF 문장 교정, 검출 점수 약속까지. 시작 전에 명확히 지원하지 않는 범위를 짚어 주는 카드입니다.
-- [Najpierw sprawdź, czego nie robi](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pl.html): Trening na GPU, bezpośredni dostęp do Wind i CNKI, poprawianie PDF i obietnice wyniku detektora — uczciwa lista granic przed startem.
-- [Primeiro veja o que ele não faz](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pt.html): Treinamento em GPU, acesso direto a Wind e CNKI, revisão de PDF e promessa de pontuação em detector: os limites reais antes de começar.
-- [Сначала посмотрите, чего он не делает](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ru.html): Обучение на GPU, прямой доступ к Wind и CNKI, правка PDF и обещания баллов по детектору: честный список границ перед bắt đầu.
-- [先看清它不接哪些活](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-zh-hant.html): GPU 訓練、Wind 與 CNKI 直連、PDF 句子改寫、檢測分數承諾，這些都在範圍之外。花點數之前先看清楚邊界。
+- [Von den Unterlagen zum Entwurf: sechs Schritte vor dem Start](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-de.html): Was ein „Ein-Klick-Paper" wirklich abdeckt: Material hochladen, Plan bestätigen, Bericht, Abbildungen und Code erhalten – ohne Zusagen zu Erkennungswerten.
+- [De los archivos al borrador: seis pasos antes de empezar](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-es.html): Qué significa realmente sacar un trabajo con un solo clic: subir materiales, aprobar el plan y recibir informe, gráficos y código, sin promesas de detección.
+- [Des documents au brouillon : six étapes avant de lancer](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-fr.html): Ce que couvre vraiment un parcours en un clic : dépôt des sources, validation du plan, puis rapport, figures et code, sans promesse de détection.
+- [資料から一稿まで、始める前に知っておきたい六つの段階](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ja.html): ワンクリックで論文に至る道のりを、資料の投入から計画の承認、報告書・図・コードの受け取りまで具体的に整理したカードです。
+- [자료를 올려 초고까지, 누르기 전에 볼 여섯 단계](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ko.html): 한 번에 논문을 뽑는 경로를 자료 제출에서 계획 승인, 보고서·그림·코드 수령까지 짚어 주는 카드입니다. 검출 결과 약속은 없습니다.
+- [从一堆资料到一版成稿，点下去之前先看这六步](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-zh-hans.html): 一键出论文到底一键在哪：先交资料再确认计划，随后拿到报告、图与代码；额度、保留与不承诺的范围逐条写清。
 
 ## Other notes
 
@@ -216,6 +216,12 @@
 - [ResearchRabbit vs HumanPen Start Project: Citation-Graph Discovery vs Executed Analysis](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/researchrabbit.html): Choose ResearchRabbit when you are still deciding what to read. It takes up to 50 seed articles on the free tier, or 300 on RR+, and turns them into a map of the literature you can
 - [Rows vs HumanPen Start Project: A Spreadsheet With AI Tasks vs a Project That Ends in a Report](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/rows.html): Rows is the better choice when the work lives in a grid and the question is "what does this table say". It is a spreadsheet with AI tasks attached to it, and it is priced by how ma
 - [RStudio vs HumanPen Start Project: You Write the R, or You Approve the Plan](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/rstudio.html): HumanPen Start Project is the right choice when the deliverable is a document rather than a session. You describe the study, attach the data, and the project returns a plan; work s
+- [Prima guarda cosa non fa](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-it.html): Addestramento su GPU, accesso diretto a Wind e CNKI, revisione del PDF e promesse sui punteggi dei detector: i limiti reali prima di iniziare.
+- [먼저 안 하는 일부터 확인하세요](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ko.html): GPU 학습, Wind·CNKI 직결, PDF 문장 교정, 검출 점수 약속까지. 시작 전에 명확히 지원하지 않는 범위를 짚어 주는 카드입니다.
+- [Najpierw sprawdź, czego nie robi](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pl.html): Trening na GPU, bezpośredni dostęp do Wind i CNKI, poprawianie PDF i obietnice wyniku detektora — uczciwa lista granic przed startem.
+- [Primeiro veja o que ele não faz](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pt.html): Treinamento em GPU, acesso direto a Wind e CNKI, revisão de PDF e promessa de pontuação em detector: os limites reais antes de começar.
+- [Сначала посмотрите, чего он не делает](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ru.html): Обучение на GPU, прямой доступ к Wind и CNKI, правка PDF и обещания баллов по детектору: честный список границ перед bắt đầu.
+- [先看清它不接哪些活](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-zh-hant.html): GPU 訓練、Wind 與 CNKI 直連、PDF 句子改寫、檢測分數承諾，這些都在範圍之外。花點數之前先看清楚邊界。
 - [Moving an SPSS analysis to R: the migration checklist we use on HumanPen Start Project jobs](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/spss-to-r-migration-checklist.html): Almost every SPSS analysis that arrives for re-doing comes with the same request: keep the results, change the tool. That is the wrong framing. The results are a consequence of a h
 - [Stata vs HumanPen Start Project: A Script You Can Rerun, or a Project You Can Hand Over](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stata.html): Stata is the stronger choice when the analysis is a command line you intend to own. Its public page is built around a single promise — "accurate, reproducible results" — and around
 - [Moving a Stata analysis to Python: a migration checklist for HumanPen Start Project jobs](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stata-to-python-migration-checklist.html): A Stata project is usually a folder of .do files that were written over several years by several people, each of which assumes the dataset in memory is already in a particular stat

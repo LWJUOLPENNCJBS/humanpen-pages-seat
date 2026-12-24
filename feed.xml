@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-24T09:51:21Z</updated>
+  <updated>2026-12-24T17:23:20Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>从一堆资料到一版成稿，点下去之前先看这六步</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-zh-hans.html</id>
+    <updated>2026-12-24T17:23:20Z</updated>
+    <summary>一键出论文到底一键在哪：先交资料再确认计划，随后拿到报告、图与代码；额度、保留与不承诺的范围逐条写清。</summary>
+  </entry>
+  <entry>
+    <title>자료를 올려 초고까지, 누르기 전에 볼 여섯 단계</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ko.html</id>
+    <updated>2026-12-24T17:23:20Z</updated>
+    <summary>한 번에 논문을 뽑는 경로를 자료 제출에서 계획 승인, 보고서·그림·코드 수령까지 짚어 주는 카드입니다. 검출 결과 약속은 없습니다.</summary>
+  </entry>
+  <entry>
+    <title>資料から一稿まで、始める前に知っておきたい六つの段階</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ja.html</id>
+    <updated>2026-12-24T17:23:20Z</updated>
+    <summary>ワンクリックで論文に至る道のりを、資料の投入から計画の承認、報告書・図・コードの受け取りまで具体的に整理したカードです。</summary>
+  </entry>
+  <entry>
+    <title>Des documents au brouillon : six étapes avant de lancer</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-fr.html</id>
+    <updated>2026-12-24T17:23:20Z</updated>
+    <summary>Ce que couvre vraiment un parcours en un clic : dépôt des sources, validation du plan, puis rapport, figures et code, sans promesse de détection.</summary>
+  </entry>
+  <entry>
+    <title>De los archivos al borrador: seis pasos antes de empezar</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-es.html</id>
+    <updated>2026-12-24T17:23:20Z</updated>
+    <summary>Qué significa realmente sacar un trabajo con un solo clic: subir materiales, aprobar el plan y recibir informe, gráficos y código, sin promesas de detección.</summary>
+  </entry>
+  <entry>
+    <title>Von den Unterlagen zum Entwurf: sechs Schritte vor dem Start</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-de.html</id>
+    <updated>2026-12-24T17:23:20Z</updated>
+    <summary>Was ein „Ein-Klick-Paper&quot; wirklich abdeckt: Material hochladen, Plan bestätigen, Bericht, Abbildungen und Code erhalten – ohne Zusagen zu Erkennungswerten.</summary>
+  </entry>
   <entry>
     <title>先看清它不接哪些活</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-zh-hant.html</id>
     <updated>2026-12-24T09:19:43Z</updated>
     <summary>從原始資料到報告、圖表與程式，Start Project 不是上傳就開跑：先看計畫、點頭才動手。這張交接卡講清能進什麼、交回什麼、額度與保留怎麼算。</summary>
-  </entry>
-  <entry>
-    <title>Не загружайте данные раньше, чем прочитаете план</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ru.html</id>
-    <updated>2026-12-24T09:19:43Z</updated>
-    <summary>От исходных файлов до отчёта, графиков и кода: Start Project начинается только после подтверждения плана. Что можно загрузить, что приходит обратно и как считаются кредиты.</summary>
-  </entry>
-  <entry>
-    <title>Antes de enviar os arquivos, leia o plano</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pt.html</id>
-    <updated>2026-12-24T09:19:43Z</updated>
-    <summary>Dos arquivos brutos ao relatório, gráficos e código: o Start Project só começa depois que você aprova o plano. Veja o que entra, o que volta e como funcionam os créditos.</summary>
-  </entry>
-  <entry>
-    <title>Zanim wrzucisz dane, przeczytaj plan</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pl.html</id>
-    <updated>2026-12-24T09:19:43Z</updated>
-    <summary>Od plików źródłowych po raport, wykresy i kod: Start Project rusza dopiero po zatwierdzeniu planu. Co można wgrać, co wraca i jak liczone są kredyty.</summary>
-  </entry>
-  <entry>
-    <title>자료를 올리기 전에 계획부터 확인하세요</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ko.html</id>
-    <updated>2026-12-24T09:19:43Z</updated>
-    <summary>자료에서 보고서·그림·코드까지, Start Project는 올리자마자 시작하지 않습니다. 계획을 확인한 뒤 시작하는 방식과 입력·산출물·크레딧 범위를 정리합니다.</summary>
-  </entry>
-  <entry>
-    <title>Prima di caricare i file, leggi il piano</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-it.html</id>
-    <updated>2026-12-24T09:19:43Z</updated>
-    <summary>Dai file grezzi a relazione, grafici e codice: Start Project parte solo dopo la conferma del piano. Cosa si carica, cosa si riceve e come funzionano i crediti.</summary>
-  </entry>
-  <entry>
-    <title>標紅那幾段，別整篇重寫</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hant.html</id>
-    <updated>2026-12-24T07:31:07Z</updated>
-    <summary>報告只圈出幾段，就把整篇重潤一遍，最容易把數字、公式、表號和引用改壞。這份速查卡講清先鎖什麼、按哪四步改，以及額度和邊界。</summary>
   </entry>
 </feed>
