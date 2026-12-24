@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards, trouble-shooting cards and one-click thesis path cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards, trouble-shooting cards, one-click thesis path cards and de-AI boundary cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -149,6 +149,15 @@
 - [資料から一稿まで、始める前に知っておきたい六つの段階](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ja.html): ワンクリックで論文に至る道のりを、資料の投入から計画の承認、報告書・図・コードの受け取りまで具体的に整理したカードです。
 - [자료를 올려 초고까지, 누르기 전에 볼 여섯 단계](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ko.html): 한 번에 논문을 뽑는 경로를 자료 제출에서 계획 승인, 보고서·그림·코드 수령까지 짚어 주는 카드입니다. 검출 결과 약속은 없습니다.
 - [从一堆资料到一版成稿，点下去之前先看这六步](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-zh-hans.html): 一键出论文到底一键在哪：先交资料再确认计划，随后拿到报告、图与代码；额度、保留与不承诺的范围逐条写清。
+
+## De-AI boundary cards — stock phrases, rhythm and data
+
+- [KI-Ton senken: Floskeln, Rhythmus und die Grenze der Daten](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-de.html): Vom eigenen Entwurf ausgehend: was sich ändert (Floskeln, Schablonen, leere Übergänge, angehäufte Adjektive) und was bleibt (Daten, Argumente, Formeln, Abbildungsnummern, Zitate, Format).
+- [Qué cambia al bajar el tono de IA: frases hechas, ritmo y datos](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-es.html): Desde tu propio borrador: qué se reescribe (frases hechas, plantillas, transiciones vacías, adjetivos apilados) y qué no se toca (datos, tesis, fórmulas, figuras, citas y formato).
+- [Baisser le ton IA : formules, rythme et frontière des données](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-fr.html): À partir de votre propre brouillon : ce qui se réécrit (formules toutes faites, modèles, transitions vides, adjectifs empilés) et ce qui ne bouge pas (données, thèse, formules, figures, citations, mise en page).
+- [AI 味を落とす前に、動かさない線を引く](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-ja.html): 自分の原稿から出発して、定型句・テンプレ・空のつなぎ・形容詞の積み上げと、データ・論点・数式・図表番号・引用・書式の境界を整理したカード。
+- [降 AI 味到底改什么：别动数据，先动套话](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-zh-hans.html): 从自己手里的稿子出发，逐项划清降 AI 味改什么、不动什么：套话与节奏可以收，数据、论点、公式、图表编号、引用与原格式留住。
+- [降 AI 味改什麼：套話動，數據別動](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-zh-hant.html): 從自己手上的文稿出發，逐項劃清哪些套話、模板句與節奏會調整，哪些數據、論點、公式、圖表編號、引用與原格式必須保留。
 
 ## Other notes
 

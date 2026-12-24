@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-24T17:23:20Z</updated>
+  <updated>2026-12-24T17:43:06Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>降 AI 味改什麼：套話動，數據別動</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-zh-hant.html</id>
+    <updated>2026-12-24T17:43:06Z</updated>
+    <summary>從自己手上的文稿出發，逐項劃清哪些套話、模板句與節奏會調整，哪些數據、論點、公式、圖表編號、引用與原格式必須保留。</summary>
+  </entry>
+  <entry>
+    <title>降 AI 味到底改什么：别动数据，先动套话</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-zh-hans.html</id>
+    <updated>2026-12-24T17:43:06Z</updated>
+    <summary>从自己手里的稿子出发，逐项划清降 AI 味改什么、不动什么：套话与节奏可以收，数据、论点、公式、图表编号、引用与原格式留住。</summary>
+  </entry>
+  <entry>
+    <title>AI 味を落とす前に、動かさない線を引く</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-ja.html</id>
+    <updated>2026-12-24T17:43:06Z</updated>
+    <summary>自分の原稿から出発して、定型句・テンプレ・空のつなぎ・形容詞の積み上げと、データ・論点・数式・図表番号・引用・書式の境界を整理したカード。</summary>
+  </entry>
+  <entry>
+    <title>Baisser le ton IA : formules, rythme et frontière des données</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-fr.html</id>
+    <updated>2026-12-24T17:43:06Z</updated>
+    <summary>À partir de votre propre brouillon : ce qui se réécrit (formules toutes faites, modèles, transitions vides, adjectifs empilés) et ce qui ne bouge pas (données, thèse, formules, figures, citations, mise en page).</summary>
+  </entry>
+  <entry>
+    <title>Qué cambia al bajar el tono de IA: frases hechas, ritmo y datos</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-es.html</id>
+    <updated>2026-12-24T17:43:06Z</updated>
+    <summary>Desde tu propio borrador: qué se reescribe (frases hechas, plantillas, transiciones vacías, adjetivos apilados) y qué no se toca (datos, tesis, fórmulas, figuras, citas y formato).</summary>
+  </entry>
+  <entry>
+    <title>KI-Ton senken: Floskeln, Rhythmus und die Grenze der Daten</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-de.html</id>
+    <updated>2026-12-24T17:43:06Z</updated>
+    <summary>Vom eigenen Entwurf ausgehend: was sich ändert (Floskeln, Schablonen, leere Übergänge, angehäufte Adjektive) und was bleibt (Daten, Argumente, Formeln, Abbildungsnummern, Zitate, Format).</summary>
+  </entry>
   <entry>
     <title>从一堆资料到一版成稿，点下去之前先看这六步</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-zh-hans.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-zh-hant.html</id>
     <updated>2026-12-24T09:29:52Z</updated>
     <summary>定稿之前花十分鐘過一遍數字、圖表編號、引用和原檔格式，比交完再回爐省事。這張自檢卡也講清額度、檔案保留與哪些問題改語氣補不回來。</summary>
-  </entry>
-  <entry>
-    <title>Перед отправкой — десять минут на проверку</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-ru.html</id>
-    <updated>2026-12-24T09:29:52Z</updated>
-    <summary>Чек-лист перед сдачей готового текста: цифры, номера рисунков и таблиц, ссылки и редактируемый формат, а также кредиты и срок хранения файлов.</summary>
-  </entry>
-  <entry>
-    <title>Antes de enviar: dez minutos de conferência</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-pt.html</id>
-    <updated>2026-12-24T09:29:52Z</updated>
-    <summary>Lista de checagem do rascunho pronto: números, figuras e tabelas, citações, arquivo editável, créditos e prazo de guarda dos arquivos.</summary>
-  </entry>
-  <entry>
-    <title>Przed wysłaniem: dziesięć minut na sprawdzenie</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-pl.html</id>
-    <updated>2026-12-24T09:29:52Z</updated>
-    <summary>Lista kontrolna przed oddaniem gotowego tekstu: liczby, numery rysunków i tabel, przypisy, edytowalny plik oraz kredyty i czas przechowywania.</summary>
-  </entry>
-  <entry>
-    <title>제출 버튼을 누르기 전, 십 분만 더</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-ko.html</id>
-    <updated>2026-12-24T09:29:52Z</updated>
-    <summary>완성된 원고를 넘기기 전 숫자, 그림·표 번호, 인용, 원본 파일 형식을 한 번 더 확인하는 체크리스트. 크레딧과 보관 기간, 다시 고칠 수 없는 문제도 정리합니다.</summary>
-  </entry>
-  <entry>
-    <title>Prima di inviare: dieci minuti di controllo</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-it.html</id>
-    <updated>2026-12-24T09:29:52Z</updated>
-    <summary>Checklist prima della consegna: numeri, figure e tabelle, citazioni, file modificabile, crediti e tempi di conservazione dei file.</summary>
-  </entry>
-  <entry>
-    <title>資料丟進去之前，先把計畫看一遍</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-zh-hant.html</id>
-    <updated>2026-12-24T09:19:43Z</updated>
-    <summary>從原始資料到報告、圖表與程式，Start Project 不是上傳就開跑：先看計畫、點頭才動手。這張交接卡講清能進什麼、交回什麼、額度與保留怎麼算。</summary>
   </entry>
 </feed>
