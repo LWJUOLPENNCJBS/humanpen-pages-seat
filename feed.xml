@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-21T19:14:25Z</updated>
+  <updated>2026-12-24T07:31:07Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>標紅那幾段，別整篇重寫</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hant.html</id>
+    <updated>2026-12-24T07:31:07Z</updated>
+    <summary>報告只圈出幾段，就把整篇重潤一遍，最容易把數字、公式、表號和引用改壞。這份速查卡講清先鎖什麼、按哪四步改，以及額度和邊界。</summary>
+  </entry>
+  <entry>
+    <title>标红那几段，别整篇重写</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hans.html</id>
+    <updated>2026-12-24T07:31:07Z</updated>
+    <summary>报告只圈出几段，就把整篇重润一遍，最容易把数字、公式、表号和引用改坏。这份速查卡讲清先锁什么、按哪四步改，以及额度和边界。</summary>
+  </entry>
+  <entry>
+    <title>赤くなった数段落だけ、書き直す</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-ja.html</id>
+    <updated>2026-12-24T07:31:07Z</updated>
+    <summary>報告で数箇所だけ指摘されたのに全文を書き直すと、数字・数式・図表番号・引用が崩れます。先に何を固定し、どの四歩で進めるかをまとめた早見表です。</summary>
+  </entry>
+  <entry>
+    <title>Ne réécrivez pas tout pour quelques paragraphes signalés</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-fr.html</id>
+    <updated>2026-12-24T07:31:07Z</updated>
+    <summary>Quand le rapport ne signale que quelques passages, réécrire tout le document risque de décaler chiffres, formules, numéros de tableaux et références. Cette fiche fixe ce qu&#x27;il faut protéger et les quatre étapes.</summary>
+  </entry>
+  <entry>
+    <title>No reescribas todo por unos párrafos marcados</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-es.html</id>
+    <updated>2026-12-24T07:31:07Z</updated>
+    <summary>Cuando el informe solo marca unos párrafos, reescribir el documento entero suele romper cifras, fórmulas, números de tablas y citas. Esta guía rapida fija que proteger y en que cuatro pasos actuar.</summary>
+  </entry>
+  <entry>
+    <title>Nur die markierten Absätze überarbeiten, nicht das ganze Papier</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-de.html</id>
+    <updated>2026-12-24T07:31:07Z</updated>
+    <summary>Wenn der Bericht nur einige Stellen markiert, bricht eine vollständige Neufassung leicht Zahlen, Formeln, Abbildungsnummern und Zitate. Diese Kurzanleitung legt fest, was zu schützen ist und wie vier Schritte ablaufen.</summary>
+  </entry>
   <entry>
     <title>APA 7 與 Chicago 作者-年份對照：同一筆文獻的兩種寫法</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-de.html</id>
     <updated>2026-12-21T19:02:21Z</updated>
     <summary>Die sechs Begriffe aus Prüfungsordnungen und Zitierrichtlinien kurz erklärt, mit Fundstelle und häufigstem Fehler.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen 點數與限制：各工具接受什麼、每 1,000 詞多少點數</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-zh-hant.html</id>
-    <updated>2026-12-21T18:47:22Z</updated>
-    <summary>每 1,000 詞消耗多少點數、接受哪些檔案格式、檔案保留幾天，以及上傳前該知道的限制。</summary>
-  </entry>
-  <entry>
-    <title>HumanPen 积分与限制：各工具接受什么、每 1,000 词多少积分</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-zh-hans.html</id>
-    <updated>2026-12-21T18:47:22Z</updated>
-    <summary>每 1,000 词消耗多少积分、接受哪些文件格式、文件保留几天，以及上传前该知道的限制。</summary>
-  </entry>
-  <entry>
-    <title>HumanPen のクレジットと上限：各ツールが受け付ける形式と 1,000 語あたりのコスト</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-ja.html</id>
-    <updated>2026-12-21T18:47:22Z</updated>
-    <summary>1,000 語あたりのクレジット数、受け付けるファイル形式、保存期間、アップロード前に知っておきたい上限。</summary>
-  </entry>
-  <entry>
-    <title>Crédits et limites de HumanPen : ce qu&#x27;accepte chaque outil et ce qu&#x27;il coûte pour 1 000 mots</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-fr.html</id>
-    <updated>2026-12-21T18:47:22Z</updated>
-    <summary>Combien de crédits coûte chaque outil pour 1 000 mots, quels formats il accepte et quelles limites connaître avant d&#x27;envoyer le fichier.</summary>
-  </entry>
-  <entry>
-    <title>Créditos y límites de HumanPen: qué acepta cada herramienta y cuánto cuesta por 1.000 palabras</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r28-es.html</id>
-    <updated>2026-12-21T18:47:22Z</updated>
-    <summary>Cuántos créditos cuesta cada herramienta por 1.000 palabras, qué formatos acepta y qué límites conviene conocer antes de subir el archivo.</summary>
-  </entry>
-  <entry>
-    <title>Кредиты и лимиты HumanPen: что принимает каждый инструмент и сколько стоит 1 000 слов</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r26-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/limits-r26-ru.html</id>
-    <updated>2026-12-21T18:40:17Z</updated>
-    <summary>Кредиты за 1 000 слов, поддерживаемые форматы, срок хранения файлов и лимиты, о которых стоит знать до отправки работы.</summary>
   </entry>
 </feed>

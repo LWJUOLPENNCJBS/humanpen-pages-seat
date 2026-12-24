@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary and two-style comparison cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards and flagged-passages playbooks. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -104,6 +104,15 @@
 - [APA 7 と SIST 02 の参考文献：同じ文献を二つの様式で書く](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-ja.html): 五つの項目と四種類の文献のプレースホルダー例で、APA 7 と SIST 02 の並べ方・句読点・著者名の違いを対照する。
 - [GB/T 7714 与 APA 7 对照：同一批文献，两种写法差在哪](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-zh-hans.html): 用五处规则和四类文献的占位示例对照 GB/T 7714 与 APA 7：排序方式、正文标注、作者写法分别差在哪里，以及何时需要转换。
 - [APA 7 與 Chicago 作者-年份對照：同一筆文獻的兩種寫法](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-zh-hant.html): 用五個欄位與四類文獻的佔位示例，對照 APA 7 與 Chicago（作者-年份）在正文標註、作者寫法與文獻表排序上的差異。
+
+## Flagged-passages playbooks — fix only the passages a report marks
+
+- [Nur die markierten Absätze überarbeiten, nicht das ganze Papier](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-de.html): Wenn der Bericht nur einige Stellen markiert, bricht eine vollständige Neufassung leicht Zahlen, Formeln, Abbildungsnummern und Zitate. Diese Kurzanleitung legt fest, was zu schützen ist und wie vier Schritte ablaufen.
+- [No reescribas todo por unos párrafos marcados](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-es.html): Cuando el informe solo marca unos párrafos, reescribir el documento entero suele romper cifras, fórmulas, números de tablas y citas. Esta guía rapida fija que proteger y en que cuatro pasos actuar.
+- [Ne réécrivez pas tout pour quelques paragraphes signalés](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-fr.html): Quand le rapport ne signale que quelques passages, réécrire tout le document risque de décaler chiffres, formules, numéros de tableaux et références. Cette fiche fixe ce qu'il faut protéger et les quatre étapes.
+- [赤くなった数段落だけ、書き直す](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-ja.html): 報告で数箇所だけ指摘されたのに全文を書き直すと、数字・数式・図表番号・引用が崩れます。先に何を固定し、どの四歩で進めるかをまとめた早見表です。
+- [标红那几段，别整篇重写](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hans.html): 报告只圈出几段，就把整篇重润一遍，最容易把数字、公式、表号和引用改坏。这份速查卡讲清先锁什么、按哪四步改，以及额度和边界。
+- [標紅那幾段，別整篇重寫](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hant.html): 報告只圈出幾段，就把整篇重潤一遍，最容易把數字、公式、表號和引用改壞。這份速查卡講清先鎖什麼、按哪四步改，以及額度和邊界。
 
 ## Other notes
 
