@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks and project handoff cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards and pre-submission check cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -122,6 +122,15 @@
 - [Antes de enviar os arquivos, leia o plano](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pt.html): Dos arquivos brutos ao relatório, gráficos e código: o Start Project só começa depois que você aprova o plano. Veja o que entra, o que volta e como funcionam os créditos.
 - [Не загружайте данные раньше, чем прочитаете план](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ru.html): От исходных файлов до отчёта, графиков и кода: Start Project начинается только после подтверждения плана. Что можно загрузить, что приходит обратно и как считаются кредиты.
 - [資料丟進去之前，先把計畫看一遍](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-zh-hant.html): 從原始資料到報告、圖表與程式，Start Project 不是上傳就開跑：先看計畫、點頭才動手。這張交接卡講清能進什麼、交回什麼、額度與保留怎麼算。
+
+## Pre-submission check cards — final ten-minute verification
+
+- [Prima di inviare: dieci minuti di controllo](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-it.html): Checklist prima della consegna: numeri, figure e tabelle, citazioni, file modificabile, crediti e tempi di conservazione dei file.
+- [제출 버튼을 누르기 전, 십 분만 더](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-ko.html): 완성된 원고를 넘기기 전 숫자, 그림·표 번호, 인용, 원본 파일 형식을 한 번 더 확인하는 체크리스트. 크레딧과 보관 기간, 다시 고칠 수 없는 문제도 정리합니다.
+- [Przed wysłaniem: dziesięć minut na sprawdzenie](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-pl.html): Lista kontrolna przed oddaniem gotowego tekstu: liczby, numery rysunków i tabel, przypisy, edytowalny plik oraz kredyty i czas przechowywania.
+- [Antes de enviar: dez minutos de conferência](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-pt.html): Lista de checagem do rascunho pronto: números, figuras e tabelas, citações, arquivo editável, créditos e prazo de guarda dos arquivos.
+- [Перед отправкой — десять минут на проверку](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-ru.html): Чек-лист перед сдачей готового текста: цифры, номера рисунков и таблиц, ссылки и редактируемый формат, а также кредиты и срок хранения файлов.
+- [交稿前十分鐘，別急著點送出](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-zh-hant.html): 定稿之前花十分鐘過一遍數字、圖表編號、引用和原檔格式，比交完再回爐省事。這張自檢卡也講清額度、檔案保留與哪些問題改語氣補不回來。
 
 ## Other notes
 

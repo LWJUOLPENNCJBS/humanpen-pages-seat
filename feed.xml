@@ -5,48 +5,90 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-24T09:19:36Z</updated>
+  <updated>2026-12-24T09:29:52Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>交稿前十分鐘，別急著點送出</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-zh-hant.html</id>
+    <updated>2026-12-24T09:29:52Z</updated>
+    <summary>定稿之前花十分鐘過一遍數字、圖表編號、引用和原檔格式，比交完再回爐省事。這張自檢卡也講清額度、檔案保留與哪些問題改語氣補不回來。</summary>
+  </entry>
+  <entry>
+    <title>Перед отправкой — десять минут на проверку</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-ru.html</id>
+    <updated>2026-12-24T09:29:52Z</updated>
+    <summary>Чек-лист перед сдачей готового текста: цифры, номера рисунков и таблиц, ссылки и редактируемый формат, а также кредиты и срок хранения файлов.</summary>
+  </entry>
+  <entry>
+    <title>Antes de enviar: dez minutos de conferência</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-pt.html</id>
+    <updated>2026-12-24T09:29:52Z</updated>
+    <summary>Lista de checagem do rascunho pronto: números, figuras e tabelas, citações, arquivo editável, créditos e prazo de guarda dos arquivos.</summary>
+  </entry>
+  <entry>
+    <title>Przed wysłaniem: dziesięć minut na sprawdzenie</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-pl.html</id>
+    <updated>2026-12-24T09:29:52Z</updated>
+    <summary>Lista kontrolna przed oddaniem gotowego tekstu: liczby, numery rysunków i tabel, przypisy, edytowalny plik oraz kredyty i czas przechowywania.</summary>
+  </entry>
+  <entry>
+    <title>제출 버튼을 누르기 전, 십 분만 더</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-ko.html</id>
+    <updated>2026-12-24T09:29:52Z</updated>
+    <summary>완성된 원고를 넘기기 전 숫자, 그림·표 번호, 인용, 원본 파일 형식을 한 번 더 확인하는 체크리스트. 크레딧과 보관 기간, 다시 고칠 수 없는 문제도 정리합니다.</summary>
+  </entry>
+  <entry>
+    <title>Prima di inviare: dieci minuti di controllo</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submit-check-r33-it.html</id>
+    <updated>2026-12-24T09:29:52Z</updated>
+    <summary>Checklist prima della consegna: numeri, figure e tabelle, citazioni, file modificabile, crediti e tempi di conservazione dei file.</summary>
+  </entry>
   <entry>
     <title>資料丟進去之前，先把計畫看一遍</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-zh-hant.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-zh-hant.html</id>
-    <updated>2026-12-24T09:19:36Z</updated>
+    <updated>2026-12-24T09:19:43Z</updated>
     <summary>從原始資料到報告、圖表與程式，Start Project 不是上傳就開跑：先看計畫、點頭才動手。這張交接卡講清能進什麼、交回什麼、額度與保留怎麼算。</summary>
   </entry>
   <entry>
     <title>Не загружайте данные раньше, чем прочитаете план</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ru.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ru.html</id>
-    <updated>2026-12-24T09:19:36Z</updated>
+    <updated>2026-12-24T09:19:43Z</updated>
     <summary>От исходных файлов до отчёта, графиков и кода: Start Project начинается только после подтверждения плана. Что можно загрузить, что приходит обратно и как считаются кредиты.</summary>
   </entry>
   <entry>
     <title>Antes de enviar os arquivos, leia o plano</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pt.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pt.html</id>
-    <updated>2026-12-24T09:19:36Z</updated>
+    <updated>2026-12-24T09:19:43Z</updated>
     <summary>Dos arquivos brutos ao relatório, gráficos e código: o Start Project só começa depois que você aprova o plano. Veja o que entra, o que volta e como funcionam os créditos.</summary>
   </entry>
   <entry>
     <title>Zanim wrzucisz dane, przeczytaj plan</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pl.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pl.html</id>
-    <updated>2026-12-24T09:19:36Z</updated>
+    <updated>2026-12-24T09:19:43Z</updated>
     <summary>Od plików źródłowych po raport, wykresy i kod: Start Project rusza dopiero po zatwierdzeniu planu. Co można wgrać, co wraca i jak liczone są kredyty.</summary>
   </entry>
   <entry>
     <title>자료를 올리기 전에 계획부터 확인하세요</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ko.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ko.html</id>
-    <updated>2026-12-24T09:19:36Z</updated>
+    <updated>2026-12-24T09:19:43Z</updated>
     <summary>자료에서 보고서·그림·코드까지, Start Project는 올리자마자 시작하지 않습니다. 계획을 확인한 뒤 시작하는 방식과 입력·산출물·크레딧 범위를 정리합니다.</summary>
   </entry>
   <entry>
     <title>Prima di caricare i file, leggi il piano</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-it.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-it.html</id>
-    <updated>2026-12-24T09:19:36Z</updated>
+    <updated>2026-12-24T09:19:43Z</updated>
     <summary>Dai file grezzi a relazione, grafici e codice: Start Project parte solo dopo la conferma del piano. Cosa si carica, cosa si riceve e come funzionano i crediti.</summary>
   </entry>
   <entry>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-index.html</id>
     <updated>2026-12-21T19:04:45Z</updated>
     <summary>Start from the file you already have: what HumanPen can and cannot do with DOCX, PPTX, XLSX, PDF, EPUB and TXT, in six languages.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen per filformat: vad DOCX, PPTX, XLSX, PDF, EPUB och TXT kan göra</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-sv.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-sv.html</id>
-    <updated>2026-12-21T19:04:45Z</updated>
-    <summary>Oavsett vilket format du har — här står vad HumanPen kan göra med det och i vilken form du får tillbaka det.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen etter filformat: hva DOCX, PPTX, XLSX, PDF, EPUB og TXT kan</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-no.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-no.html</id>
-    <updated>2026-12-21T19:04:45Z</updated>
-    <summary>Uansett hvilket format du har — her står det hva HumanPen kan gjøre med det, og i hvilken form du får det tilbake.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen per bestandsformaat: wat DOCX, PPTX, XLSX, PDF, EPUB en TXT kunnen</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-nl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-nl.html</id>
-    <updated>2026-12-21T19:04:45Z</updated>
-    <summary>Welk formaat je ook hebt, hier staat wat HumanPen ermee kan en in welke vorm je het terugkrijgt.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen tiedostomuodoittain: mitä DOCX, PPTX, XLSX, PDF, EPUB ja TXT voivat tehdä</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-fi.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-fi.html</id>
-    <updated>2026-12-21T19:04:45Z</updated>
-    <summary>Mitä tiedostomuotoa sinulla onkaan — tässä kerrotaan, mitä HumanPen voi tehdä sillä ja missä muodossa saat sen takaisin.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen efter filtype: hvad DOCX, PPTX, XLSX, PDF, EPUB og TXT kan</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-da.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-da.html</id>
-    <updated>2026-12-21T19:04:45Z</updated>
-    <summary>Uanset hvilket format du har — her står der, hvad HumanPen kan gøre med det, og i hvilken form du får det tilbage.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen podle formátu souboru: co umí DOCX, PPTX, XLSX, PDF, EPUB a TXT</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-cs.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-cs.html</id>
-    <updated>2026-12-21T19:04:45Z</updated>
-    <summary>Ať máte jakýkoli formát — tady je uvedeno, co s ním HumanPen může udělat a v jaké podobě jej dostanete zpět.</summary>
   </entry>
 </feed>
