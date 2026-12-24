@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-24T09:41:35Z</updated>
+  <updated>2026-12-24T09:51:21Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>先看清它不接哪些活</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-zh-hant.html</id>
+    <updated>2026-12-24T09:51:21Z</updated>
+    <summary>GPU 訓練、Wind 與 CNKI 直連、PDF 句子改寫、檢測分數承諾，這些都在範圍之外。花點數之前先看清楚邊界。</summary>
+  </entry>
+  <entry>
+    <title>Сначала посмотрите, чего он не делает</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ru.html</id>
+    <updated>2026-12-24T09:51:21Z</updated>
+    <summary>Обучение на GPU, прямой доступ к Wind и CNKI, правка PDF и обещания баллов по детектору: честный список границ перед bắt đầu.</summary>
+  </entry>
+  <entry>
+    <title>Primeiro veja o que ele não faz</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pt.html</id>
+    <updated>2026-12-24T09:51:21Z</updated>
+    <summary>Treinamento em GPU, acesso direto a Wind e CNKI, revisão de PDF e promessa de pontuação em detector: os limites reais antes de começar.</summary>
+  </entry>
+  <entry>
+    <title>Najpierw sprawdź, czego nie robi</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pl.html</id>
+    <updated>2026-12-24T09:51:21Z</updated>
+    <summary>Trening na GPU, bezpośredni dostęp do Wind i CNKI, poprawianie PDF i obietnice wyniku detektora — uczciwa lista granic przed startem.</summary>
+  </entry>
+  <entry>
+    <title>먼저 안 하는 일부터 확인하세요</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ko.html</id>
+    <updated>2026-12-24T09:51:21Z</updated>
+    <summary>GPU 학습, Wind·CNKI 직결, PDF 문장 교정, 검출 점수 약속까지. 시작 전에 명확히 지원하지 않는 범위를 짚어 주는 카드입니다.</summary>
+  </entry>
+  <entry>
+    <title>Prima guarda cosa non fa</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-it.html</id>
+    <updated>2026-12-24T09:51:21Z</updated>
+    <summary>Addestramento su GPU, accesso diretto a Wind e CNKI, revisione del PDF e promesse sui punteggi dei detector: i limiti reali prima di iniziare.</summary>
+  </entry>
   <entry>
     <title>卡住先別急著重跑</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hant.html</id>
     <updated>2026-12-24T07:31:07Z</updated>
     <summary>報告只圈出幾段，就把整篇重潤一遍，最容易把數字、公式、表號和引用改壞。這份速查卡講清先鎖什麼、按哪四步改，以及額度和邊界。</summary>
-  </entry>
-  <entry>
-    <title>标红那几段，别整篇重写</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hans.html</id>
-    <updated>2026-12-24T07:31:07Z</updated>
-    <summary>报告只圈出几段，就把整篇重润一遍，最容易把数字、公式、表号和引用改坏。这份速查卡讲清先锁什么、按哪四步改，以及额度和边界。</summary>
-  </entry>
-  <entry>
-    <title>赤くなった数段落だけ、書き直す</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-ja.html</id>
-    <updated>2026-12-24T07:31:07Z</updated>
-    <summary>報告で数箇所だけ指摘されたのに全文を書き直すと、数字・数式・図表番号・引用が崩れます。先に何を固定し、どの四歩で進めるかをまとめた早見表です。</summary>
-  </entry>
-  <entry>
-    <title>Ne réécrivez pas tout pour quelques paragraphes signalés</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-fr.html</id>
-    <updated>2026-12-24T07:31:07Z</updated>
-    <summary>Quand le rapport ne signale que quelques passages, réécrire tout le document risque de décaler chiffres, formules, numéros de tableaux et références. Cette fiche fixe ce qu&#x27;il faut protéger et les quatre étapes.</summary>
-  </entry>
-  <entry>
-    <title>No reescribas todo por unos párrafos marcados</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-es.html</id>
-    <updated>2026-12-24T07:31:07Z</updated>
-    <summary>Cuando el informe solo marca unos párrafos, reescribir el documento entero suele romper cifras, fórmulas, números de tablas y citas. Esta guía rapida fija que proteger y en que cuatro pasos actuar.</summary>
-  </entry>
-  <entry>
-    <title>Nur die markierten Absätze überarbeiten, nicht das ganze Papier</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-de.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-de.html</id>
-    <updated>2026-12-24T07:31:07Z</updated>
-    <summary>Wenn der Bericht nur einige Stellen markiert, bricht eine vollständige Neufassung leicht Zahlen, Formeln, Abbildungsnummern und Zitate. Diese Kurzanleitung legt fest, was zu schützen ist und wie vier Schritte ablaufen.</summary>
-  </entry>
-  <entry>
-    <title>APA 7 與 Chicago 作者-年份對照：同一筆文獻的兩種寫法</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-style-comparison-2026-zh-hant.html</id>
-    <updated>2026-12-21T19:14:25Z</updated>
-    <summary>用五個欄位與四類文獻的佔位示例，對照 APA 7 與 Chicago（作者-年份）在正文標註、作者寫法與文獻表排序上的差異。</summary>
   </entry>
 </feed>

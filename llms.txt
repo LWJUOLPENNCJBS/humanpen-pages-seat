@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards and trouble-shooting cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards, trouble-shooting cards and scope-boundary cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -140,6 +140,15 @@
 - [止まったら、まず再実行しない](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-ja.html): アップロードが進まない、残高が更新されない、書式が崩れる、再度フラグが残る。慌てて再実行する前に、症状ごとに確認する場所をまとめました。
 - [卡住了，先别急着重跑](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hans.html): 上传没反应、余额没更新、格式没保住、改完还被标红，先按卡点对照一遍再决定要不要重来。失败的任务不扣点数，文件保留 7 天。
 - [卡住先別急著重跑](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hant.html): 上傳沒反應、餘額沒更新、格式沒保住、改完還被標紅，先按卡點對照一遍再決定要不要重來。失敗的任務不扣點數，檔案保留 7 天。
+
+## Scope-boundary cards — what the tool explicitly does not do
+
+- [Prima guarda cosa non fa](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-it.html): Addestramento su GPU, accesso diretto a Wind e CNKI, revisione del PDF e promesse sui punteggi dei detector: i limiti reali prima di iniziare.
+- [먼저 안 하는 일부터 확인하세요](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ko.html): GPU 학습, Wind·CNKI 직결, PDF 문장 교정, 검출 점수 약속까지. 시작 전에 명확히 지원하지 않는 범위를 짚어 주는 카드입니다.
+- [Najpierw sprawdź, czego nie robi](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pl.html): Trening na GPU, bezpośredni dostęp do Wind i CNKI, poprawianie PDF i obietnice wyniku detektora — uczciwa lista granic przed startem.
+- [Primeiro veja o que ele não faz](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pt.html): Treinamento em GPU, acesso direto a Wind e CNKI, revisão de PDF e promessa de pontuação em detector: os limites reais antes de começar.
+- [Сначала посмотрите, чего он не делает](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ru.html): Обучение на GPU, прямой доступ к Wind и CNKI, правка PDF и обещания баллов по детектору: честный список границ перед bắt đầu.
+- [先看清它不接哪些活](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-zh-hant.html): GPU 訓練、Wind 與 CNKI 直連、PDF 句子改寫、檢測分數承諾，這些都在範圍之外。花點數之前先看清楚邊界。
 
 ## Other notes
 
