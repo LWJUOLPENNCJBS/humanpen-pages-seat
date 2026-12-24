@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-24T07:31:07Z</updated>
+  <updated>2026-12-24T09:19:36Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>資料丟進去之前，先把計畫看一遍</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-zh-hant.html</id>
+    <updated>2026-12-24T09:19:36Z</updated>
+    <summary>從原始資料到報告、圖表與程式，Start Project 不是上傳就開跑：先看計畫、點頭才動手。這張交接卡講清能進什麼、交回什麼、額度與保留怎麼算。</summary>
+  </entry>
+  <entry>
+    <title>Не загружайте данные раньше, чем прочитаете план</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ru.html</id>
+    <updated>2026-12-24T09:19:36Z</updated>
+    <summary>От исходных файлов до отчёта, графиков и кода: Start Project начинается только после подтверждения плана. Что можно загрузить, что приходит обратно и как считаются кредиты.</summary>
+  </entry>
+  <entry>
+    <title>Antes de enviar os arquivos, leia o plano</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pt.html</id>
+    <updated>2026-12-24T09:19:36Z</updated>
+    <summary>Dos arquivos brutos ao relatório, gráficos e código: o Start Project só começa depois que você aprova o plano. Veja o que entra, o que volta e como funcionam os créditos.</summary>
+  </entry>
+  <entry>
+    <title>Zanim wrzucisz dane, przeczytaj plan</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pl.html</id>
+    <updated>2026-12-24T09:19:36Z</updated>
+    <summary>Od plików źródłowych po raport, wykresy i kod: Start Project rusza dopiero po zatwierdzeniu planu. Co można wgrać, co wraca i jak liczone są kredyty.</summary>
+  </entry>
+  <entry>
+    <title>자료를 올리기 전에 계획부터 확인하세요</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ko.html</id>
+    <updated>2026-12-24T09:19:36Z</updated>
+    <summary>자료에서 보고서·그림·코드까지, Start Project는 올리자마자 시작하지 않습니다. 계획을 확인한 뒤 시작하는 방식과 입력·산출물·크레딧 범위를 정리합니다.</summary>
+  </entry>
+  <entry>
+    <title>Prima di caricare i file, leggi il piano</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-it.html</id>
+    <updated>2026-12-24T09:19:36Z</updated>
+    <summary>Dai file grezzi a relazione, grafici e codice: Start Project parte solo dopo la conferma del piano. Cosa si carica, cosa si riceve e come funzionano i crediti.</summary>
+  </entry>
   <entry>
     <title>標紅那幾段，別整篇重寫</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/format-nav-r29-cs.html</id>
     <updated>2026-12-21T19:04:45Z</updated>
     <summary>Ať máte jakýkoli formát — tady je uvedeno, co s ním HumanPen může udělat a v jaké podobě jej dostanete zpět.</summary>
-  </entry>
-  <entry>
-    <title>Форматы цитирования в шести терминах: ссылка в тексте, список литературы, автор-год, числовой, сноски и стиль</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-ru.html</id>
-    <updated>2026-12-21T19:02:21Z</updated>
-    <summary>Шесть терминов из вузовских положений о цитировании — коротко, с местом встречи и типичной ошибкой.</summary>
-  </entry>
-  <entry>
-    <title>Formatos de citação em seis termos: citação no texto, lista de referências, autor-data, numérico, notas e estilo</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-pt.html</id>
-    <updated>2026-12-21T19:02:21Z</updated>
-    <summary>Os seis termos que aparecem nos manuais de formatação acadêmica, explicados sem jargão, e como descobrir qual sistema o seu programa exige.</summary>
-  </entry>
-  <entry>
-    <title>Formaty cytowania w sześciu terminach: przypis w tekście, bibliografia, autor-data, system numeryczny, przypisy i styl</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-pl.html</id>
-    <updated>2026-12-21T19:02:21Z</updated>
-    <summary>Sześć terminów z regulaminów prac dyplomowych i wytycznych czasopism — krótko, z miejscem występowania i najczęstszym błędem.</summary>
-  </entry>
-  <entry>
-    <title>인용 형식 여섯 가지 용어: 본문 인용, 참고문헌 목록, 저자-연도, 숫자 방식, 각주, 인용 스타일</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-ko.html</id>
-    <updated>2026-12-21T19:02:21Z</updated>
-    <summary>학위논문 규정에 자주 나오는 인용 용어 여섯 가지를 짧게 풀고, 우리 학과가 어떤 방식을 요구하는지 확인하는 방법.</summary>
-  </entry>
-  <entry>
-    <title>I formati di citazione in sei termini: citazione nel testo, bibliografia, autore-data, numerico, note e stile</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-it.html</id>
-    <updated>2026-12-21T19:02:21Z</updated>
-    <summary>I sei termini che compaiono nei regolamenti di tesi e nelle norme delle riviste, spiegati in breve, e come capire quale sistema chiede il proprio corso.</summary>
-  </entry>
-  <entry>
-    <title>Zitierformate in sechs Begriffen: Kurzbeleg, Literaturverzeichnis, Autor-Jahr, numerisch, Fußnoten, Zitierstil</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-de.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-format-glossary-2026-de.html</id>
-    <updated>2026-12-21T19:02:21Z</updated>
-    <summary>Die sechs Begriffe aus Prüfungsordnungen und Zitierrichtlinien kurz erklärt, mit Fundstelle und häufigstem Fehler.</summary>
   </entry>
 </feed>

@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards and flagged-passages playbooks. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks and project handoff cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -113,6 +113,15 @@
 - [赤くなった数段落だけ、書き直す](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-ja.html): 報告で数箇所だけ指摘されたのに全文を書き直すと、数字・数式・図表番号・引用が崩れます。先に何を固定し、どの四歩で進めるかをまとめた早見表です。
 - [标红那几段，别整篇重写](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hans.html): 报告只圈出几段，就把整篇重润一遍，最容易把数字、公式、表号和引用改坏。这份速查卡讲清先锁什么、按哪四步改，以及额度和边界。
 - [標紅那幾段，別整篇重寫](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-zh-hant.html): 報告只圈出幾段，就把整篇重潤一遍，最容易把數字、公式、表號和引用改壞。這份速查卡講清先鎖什麼、按哪四步改，以及額度和邊界。
+
+## Project handoff cards — from data and papers to report, figures and code
+
+- [Prima di caricare i file, leggi il piano](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-it.html): Dai file grezzi a relazione, grafici e codice: Start Project parte solo dopo la conferma del piano. Cosa si carica, cosa si riceve e come funzionano i crediti.
+- [자료를 올리기 전에 계획부터 확인하세요](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ko.html): 자료에서 보고서·그림·코드까지, Start Project는 올리자마자 시작하지 않습니다. 계획을 확인한 뒤 시작하는 방식과 입력·산출물·크레딧 범위를 정리합니다.
+- [Zanim wrzucisz dane, przeczytaj plan](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pl.html): Od plików źródłowych po raport, wykresy i kod: Start Project rusza dopiero po zatwierdzeniu planu. Co można wgrać, co wraca i jak liczone są kredyty.
+- [Antes de enviar os arquivos, leia o plano](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-pt.html): Dos arquivos brutos ao relatório, gráficos e código: o Start Project só começa depois que você aprova o plano. Veja o que entra, o que volta e como funcionam os créditos.
+- [Не загружайте данные раньше, чем прочитаете план](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-ru.html): От исходных файлов до отчёта, графиков и кода: Start Project начинается только после подтверждения плана. Что можно загрузить, что приходит обратно и как считаются кредиты.
+- [資料丟進去之前，先把計畫看一遍](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/project-handoff-r32-zh-hant.html): 從原始資料到報告、圖表與程式，Start Project 不是上傳就開跑：先看計畫、點頭才動手。這張交接卡講清能進什麼、交回什麼、額度與保留怎麼算。
 
 ## Other notes
 
