@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T17:23:49Z</updated>
+  <updated>2026-12-25T18:18:46Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>雙盲送審前的匿名化與投稿包交付卡：從帶作者資訊的稿件到匿名審稿版加單獨標題頁</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-zh-hant.html</id>
+    <updated>2026-12-25T18:18:46Z</updated>
+    <summary>從仍帶作者姓名、單位、致謝與基金的稿件出發：把匿名審稿版與標題頁分開，逐個檔案清掉識別線索並保持編號不斷。不承諾通過任何檢測或分數。</summary>
+  </entry>
+  <entry>
+    <title>双盲送审前的匿名化与投稿包交付卡：从带作者信息的稿件到匿名审稿版加单独标题页</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-zh-hans.html</id>
+    <updated>2026-12-25T18:18:46Z</updated>
+    <summary>从仍带作者姓名、单位、致谢与基金的稿件出发：把匿名审稿版与标题页分开，逐个文件清掉识别线索并保持编号不断。不承诺通过任何检测或分数。</summary>
+  </entry>
+  <entry>
+    <title>Карта обезличивания и подачи комплекта для двойного слепого рецензирования: от рукописи с именами авторов к анонимной версии и отдельному титульному листу</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-ru.html</id>
+    <updated>2026-12-25T18:18:46Z</updated>
+    <summary>Исходим из рукописи, где остались имена авторов, аффилиации, благодарности и гранты: разделите анонимную версию и титульный лист, проверьте каждый файл на опознавательные следы и сохраните нумерацию. Без обещания прохождения проверок или балла.</summary>
+  </entry>
+  <entry>
+    <title>Karta anonimizacji i pakietu wysyłkowego do podwójnie zaślepionej recenzji: od rękopisu z danymi autorów do wersji anonimowej i osobnej strony tytułowej</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-pl.html</id>
+    <updated>2026-12-25T18:18:46Z</updated>
+    <summary>Wychodząc od rękopisu, w którym zostały nazwiska autorów, afiliacje, podziękowania i finansowanie: rozdziel wersję anonimową i stronę tytułową, sprawdź każdy plik pod kątem śladów identyfikujących i zachowaj numerację. Bez obietnicy akceptacji ani wyniku.</summary>
+  </entry>
+  <entry>
+    <title>이중맹검 투고 전 익명화와 투고 패키지 카드: 저자 정보가 남은 원고에서 익명 심사본과 별도 제목 페이지로</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-ko.html</id>
+    <updated>2026-12-25T18:18:46Z</updated>
+    <summary>저자 이름, 소속, 감사의 글, 연구비가 그대로 남은 원고에서 시작해 익명 심사본과 제목 페이지를 나누고, 파일마다 식별 정보를 걷어내며 번호 매김을 유지합니다. 어떤 검사나 점수의 통과도 보장하지 않습니다.</summary>
+  </entry>
+  <entry>
+    <title>Ficha de anonimización y paquete de envío para revisión doble ciega: de un manuscrito con nombres de autor a la versión anónima más una portada aparte</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/blind-review-r59-es.html</id>
+    <updated>2026-12-25T18:18:46Z</updated>
+    <summary>Partiendo de un manuscrito que aún lleva nombres de autor, afiliaciones, agradecimientos y financiación: separe la versión anónima de la portada, revise cada archivo en busca de rastros identificativos y mantenga la numeración. Sin promesa de aprobación ni puntuación.</summary>
+  </entry>
   <entry>
     <title>正文與補充材料拆分卡：從一份過載稿件出發，先分清主文與附件再交付</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-zh-hans.html</id>
     <updated>2026-12-25T14:20:44Z</updated>
     <summary>从读者手里的两种以上语言版本出发，先固定术语、作者顺序、基金与伦理声明及文件格式，再分流文件层入口。不承诺通过检测或分数。</summary>
-  </entry>
-  <entry>
-    <title>Cartão de consistência para material de submissão multilíngue: título, resumo, palavras-chave e carta de apresentação</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-pt.html</id>
-    <updated>2026-12-25T14:20:44Z</updated>
-    <summary>A partir de duas ou mais versões em idiomas diferentes, fixe primeiro termos, ordem de autoria, declarações de financiamento e ética e formatos de arquivo. Sem promessa de aprovação nem pontuação.</summary>
-  </entry>
-  <entry>
-    <title>多言語投稿材料一貫性チェックカード：タイトル・要旨・キーワード・投稿状の切り替え前</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-ja.html</id>
-    <updated>2026-12-25T14:20:44Z</updated>
-    <summary>二つ以上の言語版から出発し、用語、著者順序、資金・倫理声明、ファイル形式を先に固定してからファイル層へ振り分けます。検出通過や点数は約束しません。</summary>
-  </entry>
-  <entry>
-    <title>Scheda di coerenza per materiali di sottomissione multilingua: titolo, abstract, parole chiave e lettera di accompagnamento</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-it.html</id>
-    <updated>2026-12-25T14:20:44Z</updated>
-    <summary>Partendo da due o più versioni linguistiche, fissare prima termini, ordine degli autori, dichiarazioni di finanziamento ed etica e formati di file. Nessuna promessa su rilevamento o punteggio.</summary>
-  </entry>
-  <entry>
-    <title>Fiche de cohérence pour un dossier de soumission multilingue : titre, résumé, mots-clés et lettre d&#x27;accompagnement</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-fr.html</id>
-    <updated>2026-12-25T14:20:44Z</updated>
-    <summary>À partir de deux versions ou plus, fixez d&#x27;abord la terminologie, l&#x27;ordre des auteurs, les déclarations de financement et d&#x27;éthique ainsi que les formats. Sans promesse de validation ni de score.</summary>
-  </entry>
-  <entry>
-    <title>Konsistenzkarte für mehrsprachige Einreichungsunterlagen: Titel, Abstract, Schlagwörter und Anschreiben</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-de.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-de.html</id>
-    <updated>2026-12-25T14:20:44Z</updated>
-    <summary>Ausgehend von zwei oder mehr Sprachfassungen zuerst Fachbegriffe, Autorenreihenfolge, Funding- und Ethikerklärungen sowie Dateiformate festlegen. Keine Zusage zu Detektion oder Punktzahl.</summary>
-  </entry>
-  <entry>
-    <title>從資料表到可提交圖表：圖與表製作前核對卡</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-zh-hant.html</id>
-    <updated>2026-12-25T13:21:32Z</updated>
-    <summary>從讀者手裡的原始資料表與投稿規格出發，先固定變數口徑、單位、圖表編號與交付格式，再將圖注語言、引用樣式與篇幅等工作分流到文件層入口。不承諾通過檢測或分數。</summary>
   </entry>
 </feed>
