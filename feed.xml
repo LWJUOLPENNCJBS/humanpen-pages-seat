@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T13:21:32Z</updated>
+  <updated>2026-12-25T14:20:44Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>多语种投稿材料一致性核对卡：标题、摘要、关键词与投稿信切换前先锁口径</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-zh-hans.html</id>
+    <updated>2026-12-25T14:20:44Z</updated>
+    <summary>从读者手里的两种以上语言版本出发，先固定术语、作者顺序、基金与伦理声明及文件格式，再分流文件层入口。不承诺通过检测或分数。</summary>
+  </entry>
+  <entry>
+    <title>Cartão de consistência para material de submissão multilíngue: título, resumo, palavras-chave e carta de apresentação</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-pt.html</id>
+    <updated>2026-12-25T14:20:44Z</updated>
+    <summary>A partir de duas ou mais versões em idiomas diferentes, fixe primeiro termos, ordem de autoria, declarações de financiamento e ética e formatos de arquivo. Sem promessa de aprovação nem pontuação.</summary>
+  </entry>
+  <entry>
+    <title>多言語投稿材料一貫性チェックカード：タイトル・要旨・キーワード・投稿状の切り替え前</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-ja.html</id>
+    <updated>2026-12-25T14:20:44Z</updated>
+    <summary>二つ以上の言語版から出発し、用語、著者順序、資金・倫理声明、ファイル形式を先に固定してからファイル層へ振り分けます。検出通過や点数は約束しません。</summary>
+  </entry>
+  <entry>
+    <title>Scheda di coerenza per materiali di sottomissione multilingua: titolo, abstract, parole chiave e lettera di accompagnamento</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-it.html</id>
+    <updated>2026-12-25T14:20:44Z</updated>
+    <summary>Partendo da due o più versioni linguistiche, fissare prima termini, ordine degli autori, dichiarazioni di finanziamento ed etica e formati di file. Nessuna promessa su rilevamento o punteggio.</summary>
+  </entry>
+  <entry>
+    <title>Fiche de cohérence pour un dossier de soumission multilingue : titre, résumé, mots-clés et lettre d&#x27;accompagnement</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-fr.html</id>
+    <updated>2026-12-25T14:20:44Z</updated>
+    <summary>À partir de deux versions ou plus, fixez d&#x27;abord la terminologie, l&#x27;ordre des auteurs, les déclarations de financement et d&#x27;éthique ainsi que les formats. Sans promesse de validation ni de score.</summary>
+  </entry>
+  <entry>
+    <title>Konsistenzkarte für mehrsprachige Einreichungsunterlagen: Titel, Abstract, Schlagwörter und Anschreiben</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-de.html</id>
+    <updated>2026-12-25T14:20:44Z</updated>
+    <summary>Ausgehend von zwei oder mehr Sprachfassungen zuerst Fachbegriffe, Autorenreihenfolge, Funding- und Ethikerklärungen sowie Dateiformate festlegen. Keine Zusage zu Detektion oder Punktzahl.</summary>
+  </entry>
   <entry>
     <title>從資料表到可提交圖表：圖與表製作前核對卡</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-zh-hans.html</id>
     <updated>2026-12-25T08:21:48Z</updated>
     <summary>从手里的终稿文件夹出发，逐项对齐数字口径、图表编号、引用样式与术语语言，再按差异选 Condense、Citation Fix、Translate、humanize 或 Start Project；不保证过检或分数。</summary>
-  </entry>
-  <entry>
-    <title>최종 제출 패키지 교차 파일 일치 카드: 본문·슬라이드·데이터 표를 맞춘 뒤 제출</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-ko.html</id>
-    <updated>2026-12-25T08:21:48Z</updated>
-    <summary>손에 있는 제출 폴더에서 숫자와 단위, 그림 번호, 인용 양식, 용어와 언어 버전을 대조하고 차이 유형별로 Condense·Citation Fix·Translate·humanize·Start Project를 고릅니다. 통과나 점수를 약속하지 않습니다.</summary>
-  </entry>
-  <entry>
-    <title>最終提出パックの跨ファイル一致カード：本文・スライド・表を揃えてから出す</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-ja.html</id>
-    <updated>2026-12-25T08:21:48Z</updated>
-    <summary>手元の提出フォルダから、数字と単位、図表番号、引用様式、用語と言語の四軸を照合し、差分に応じて Condense、Citation Fix、Translate、humanize、Start Project を選ぶ。検出通過や点数は約束しません。</summary>
-  </entry>
-  <entry>
-    <title>Fiche de cohérence du dossier final : aligner texte, diapositives et tableaux avant dépôt</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-fr.html</id>
-    <updated>2026-12-25T08:21:48Z</updated>
-    <summary>À partir du dossier que vous avez déjà : alignez chiffres et unités, numérotation des figures, style de citation et terminologie, puis choisissez l&#x27;entrée selon chaque écart. Aucune promesse de validation ni de score.</summary>
-  </entry>
-  <entry>
-    <title>Tarjeta de coherencia del paquete final: alinea texto, diapositivas y tablas antes de entregar</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-es.html</id>
-    <updated>2026-12-25T08:21:48Z</updated>
-    <summary>Desde la carpeta de entrega del lector: alinea cifras y unidades, numeración de figuras, estilo de citas y terminología, y elige la entrada según cada diferencia. Sin promesas de aprobación ni puntuación.</summary>
-  </entry>
-  <entry>
-    <title>Konsistenzkarte für das finale Abgabepaket: Text, Folien und Tabellen vor der Abgabe abgleichen</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-de.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-de.html</id>
-    <updated>2026-12-25T08:21:48Z</updated>
-    <summary>Aus dem vorhandenen Abgabeordner: Zahlen und Einheiten, Abbildungsnummern, Zitierstil und Terminologie abgleichen und je nach Abweichung Condense, Citation Fix, Translate, humanize oder Start Project wählen. Keine Zusage zu Prüfung oder Punktzahl.</summary>
-  </entry>
-  <entry>
-    <title>被拒後轉投另一家期刊：同一份稿子怎麼改版</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-zh-hant.html</id>
-    <updated>2026-12-25T06:24:29Z</updated>
-    <summary>從拒稿信與新刊作者須知出發：先查字數上限、引用樣式與語言要求，再決定哪些交給 Condense、Citation Fix、Translate 或 humanize。不承諾錄用或分數。</summary>
   </entry>
 </feed>
