@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T16:21:31Z</updated>
+  <updated>2026-12-25T17:23:49Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>正文與補充材料拆分卡：從一份過載稿件出發，先分清主文與附件再交付</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-zh-hant.html</id>
+    <updated>2026-12-25T17:23:49Z</updated>
+    <summary>從混有正文、長表格、程式清單與圖檔的單一檔案出發，拆分主文與標示清楚的補充材料，並維持交叉引用與編號一致。不承諾通過任何檢測或分數。</summary>
+  </entry>
+  <entry>
+    <title>Карта разделения основного текста и дополнительных материалов: от одного объёмного файла к понятному комплекту</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ru.html</id>
+    <updated>2026-12-25T17:23:49Z</updated>
+    <summary>Исходим из одного перегруженного файла с текстом, длинными таблицами, листингами и рисунками: разделите основной текст и приложения, сохранив ссылки и нумерацию. Без обещания прохождения проверок или балла.</summary>
+  </entry>
+  <entry>
+    <title>Ficha de separação do texto principal e do material suplementar: de um arquivo sobrecarregado a um conjunto legível</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-pt.html</id>
+    <updated>2026-12-25T17:23:49Z</updated>
+    <summary>Partindo de um único arquivo com texto, tabelas longas, listagens e figuras, separe o texto principal e os anexos mantendo referências e numeração. Sem promessa de aprovação nem pontuação.</summary>
+  </entry>
+  <entry>
+    <title>Karta podziału tekstu głównego i materiałów dodatkowych: od jednego przeładowanego pliku do czytelnego zestawu</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-pl.html</id>
+    <updated>2026-12-25T17:23:49Z</updated>
+    <summary>Wychodząc od jednego pliku z tekstem, długimi tabelami, listingami i rysunkami, rozdziel tekst główny i załączniki, zachowując odwołania i numerację. Bez obietnicy akceptacji ani wyniku.</summary>
+  </entry>
+  <entry>
+    <title>本文と補足資料の分離カード：肥大した一つの原稿から、読みやすい提出セットへ</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ja.html</id>
+    <updated>2026-12-25T17:23:49Z</updated>
+    <summary>本文・長い表・コード一覧・図が混在する一つのファイルから、本文と補足資料を分け、参照と番号を揃える手順。検出通過やスコアを保証しません。</summary>
+  </entry>
+  <entry>
+    <title>Ficha de separación del texto principal y el material suplementario: de un archivo voluminoso a un conjunto legible</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-es.html</id>
+    <updated>2026-12-25T17:23:49Z</updated>
+    <summary>Partiendo de un único archivo con texto, tablas largas, listados y figuras, separe el texto principal y los anexos manteniendo referencias y numeración. Sin promesa de aprobación ni puntuación.</summary>
+  </entry>
   <entry>
     <title>交付檔案選定與版本留痕卡：從資料夾裡的多份草稿出發，先定唯一版本再交出</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-zh-hant.html</id>
     <updated>2026-12-25T13:21:32Z</updated>
     <summary>從讀者手裡的原始資料表與投稿規格出發，先固定變數口徑、單位、圖表編號與交付格式，再將圖注語言、引用樣式與篇幅等工作分流到文件層入口。不承諾通過檢測或分數。</summary>
-  </entry>
-  <entry>
-    <title>От таблицы данных к готовым к отправке рисункам: карточка проверки перед подготовкой графиков</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-ru.html</id>
-    <updated>2026-12-25T13:21:32Z</updated>
-    <summary>Исходя из таблицы данных и требований журнала, зафиксируйте переменные, единицы, нумерацию и формат до подготовки рисунков. Без обещаний прохождения проверки или баллов.</summary>
-  </entry>
-  <entry>
-    <title>Od arkusza danych do tabel i rysunków gotowych do wysyłki: karta kontrolna przed przygotowaniem wykresów</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-pl.html</id>
-    <updated>2026-12-25T13:21:32Z</updated>
-    <summary>Z arkusza danych i wymagań czasopisma ustal zmienne, jednostki, numerację i format przed przygotowaniem rysunków. Bez obietnicy przejścia detekcji ani oceny.</summary>
-  </entry>
-  <entry>
-    <title>데이터 표에서 제출용 도표로: 그림과 표 제작 전 점검 카드</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-ko.html</id>
-    <updated>2026-12-25T13:21:32Z</updated>
-    <summary>원본 데이터 표와 투고 규정에서 출발해 변수, 단위, 번호와 형식을 먼저 고정한 뒤 파일 계층 작업을 분류합니다. 검출 통과나 점수를 약속하지 않습니다.</summary>
-  </entry>
-  <entry>
-    <title>De la feuille de données aux tableaux et figures prêts à déposer : fiche de vérification avant production</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-fr.html</id>
-    <updated>2026-12-25T13:21:32Z</updated>
-    <summary>À partir de la feuille de données et des normes de la revue, fixez variables, unités, numérotation et format avant de produire les figures. Sans promesse de validation ni de score.</summary>
-  </entry>
-  <entry>
-    <title>De la tabla de datos a las figuras listas para enviar: tarjeta de verificación antes de elaborar cuadros y gráficos</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-es.html</id>
-    <updated>2026-12-25T13:21:32Z</updated>
-    <summary>A partir de la hoja de datos y las normas de la revista, fije variables, unidades, numeración y formato antes de producir figuras; separe las decisiones del autor de las tareas de capa de archivo. Sin promesa de aprobación ni puntuación.</summary>
-  </entry>
-  <entry>
-    <title>合著稿件合并前统一卡：把各章分散文件整理成同一套口径</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-zh-hans.html</id>
-    <updated>2026-12-25T12:23:48Z</updated>
-    <summary>从多位作者交来的分节文件出发，先固定章节清单、术语与变量命名、引文样式、语言版本、格式与责任分工，再决定哪些文件层任务可以交由 HumanPen 处理。不承诺过检或分数。</summary>
   </entry>
 </feed>

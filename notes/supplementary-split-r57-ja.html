@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本文と補足資料の分離カード：肥大した一つの原稿から、読みやすい提出セットへ</title>
+<meta name="description" content="本文・長い表・コード一覧・図が混在する一つのファイルから、本文と補足資料を分け、参照と番号を揃える手順。検出通過やスコアを保証しません。">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ja.html">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="ru" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ru.html">
+<link rel="alternate" hreflang="es" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-es.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-zh-hant.html">
+<link rel="alternate" hreflang="pl" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-pl.html">
+<link rel="alternate" hreflang="pt-BR" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-pt.html">
+<link rel="alternate" hreflang="ja" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ja.html">
+<link rel="alternate" hreflang="x-default" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/index.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="本文と補足資料の分離カード：肥大した一つの原稿から、読みやすい提出セットへ">
+<meta property="og:description" content="本文・長い表・コード一覧・図が混在する一つのファイルから、本文と補足資料を分け、参照と番号を揃える手順。検出通過やスコアを保証しません。">
+<meta property="og:url" content="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ja.html">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ja.html#article", "headline": "本文と補足資料の分離カード：肥大した一つの原稿から、読みやすい提出セットへ", "description": "本文・長い表・コード一覧・図が混在する一つのファイルから、本文と補足資料を分け、参照と番号を揃える手順。検出通過やスコアを保証しません。", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "ja", "author": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "publisher": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "mainEntityOfPage": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ja.html"}</script>
+<style>
+:root{--fg:#14181f;--mut:#5b6472;--line:#e3e7ee;--bg:#fff;--accent:#0b5fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+ "PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Malgun Gothic",sans-serif}
+.wrap{max-width:800px;margin:0 auto;padding:28px 20px 72px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;
+ border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:32px;font-size:14px;flex-wrap:wrap}
+.top a{color:var(--fg);text-decoration:none;font-weight:600}
+.top .nav a{color:var(--mut);font-weight:400;margin-left:14px}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:0 0 18px}
+h2{font-size:21px;margin:38px 0 12px;padding-top:6px}
+h3{font-size:17px;margin:26px 0 8px}
+p{margin:0 0 16px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f6f8fb;font-weight:600}
+code{background:#f3f5f9;padding:1px 5px;border-radius:4px;font-size:13.5px}
+a{color:var(--accent)}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+.cta{margin:36px 0;padding:20px 22px;border:1px solid var(--line);border-radius:10px;background:#fafbfd}
+.cta a{font-weight:700;text-decoration:none}
+.cards{list-style:none;padding:0;margin:22px 0}
+.cards li{padding:14px 0;border-bottom:1px solid var(--line)}
+.cards a{font-weight:600;text-decoration:none;font-size:17px}
+.cards span{display:block;color:var(--mut);font-size:14.5px;margin-top:4px}
+.langs{margin-top:30px;font-size:14px;color:var(--mut);line-height:2}
+.langs a{margin-right:12px;white-space:nowrap}
+.foot{margin-top:40px;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="https://humanpen.net/">HumanPen</a>
+<div class="nav"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/languages.html">Languages</a><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/task-guides-index.html">Task guides</a><a href="https://humanpen.net/developers">Developer API</a></div></div>
+<main>
+<h1>本文と補足資料の分離カード：肥大した一つの原稿から、読みやすい提出セットへ</h1>
+<h2>まず本文と補足資料を分け、その後にファイル一式を整える</h2>
+<p>草稿は本文、長い表、コード一覧、生データの抜粋、追加図版を一つのファイルに蓄積しがちです。そのままでは読みにくく、査読者も根拠を見つけにくくなります。提出前に、本文と明示された補足資料へ分け、表・図・相互参照の番号を一つに揃え、何を本文に残すべきかを投稿先の規定で確認します。HumanPen のテキスト層に関する公開表現は「de-AI-tone technology keeps the data real and the arguments tight while dropping stock phrases」であり、データと論点は保たれ、定型表現とリズムが対象です。検出通過やスコアは保証せず、提出セットの構成を作者の判断に代えて決めることはありません。数字は 2026年12月26日 に公開ページから読み取りました。比較テストは実施していません。</p>
+<h2>分離前に整える三つの準備</h2>
+<ul><li>一つのファイルにある本文、表、コード一覧、データ説明、図版、許諾書を列挙し、分離後にどちらへ属するかを各項目に明示します。</li><li>投稿先やアーカイブが本文の分量、補足資料の形式、ファイル名、相互参照について明記している要件を写し、書かれていない点は作者が編集部に確認します。</li><li>本文に残すべき内容、データの真実性、匿名化、倫理と権利、著者順序と同意など作者だけが確認できる判断と、ファイル層の整理とを先に分けます。</li></ul>
+<h2>分離時の六つの確認と対応する入口</h2>
+<table><thead><tr><th>確認項目</th><th>作者が確認する内容</th><th>ファイル層で使える入口</th></tr></thead><tbody>
+<tr><td>本文に残す範囲</td><td>投稿規程により本文に残すべき章や論点は作者が確認する</td><td>Start Project は Excel、CSV、Word、PDF、zip を受け付け、アップロード上限は 5 GB；先に計画を確認してから開始し、課題ファイルは 7 日間保存される</td></tr>
+<tr><td>長い表とデータの抜粋</td><td>データの真実性、匿名化、投稿規定への適合は作者が確認する</td><td>Start Project は確認済みの計画に沿って一式を処理する；規定への適合は作者が最終確認する</td></tr>
+<tr><td>追加図版と利用許諾</td><td>図とデータの対応、解像度、第三者素材の権利は作者が確認する</td><td>Start Project は計画に沿って図版ファイルを整理する；規定が 300 dpi を求める場合は作者が提出前に確認する</td></tr>
+<tr><td>参考文献一覧と補足資料への参照</td><td>出典の実在、著者、年、DOI と、補足資料への参照番号の正確さは作者が確認する</td><td>Citation Fix は 1000 語あたり 5 クレジット、.docx を返し、12 種類の引用様式に対応；形式を揃えるだけで出典は検証しない</td></tr>
+<tr><td>別言語の要旨と図のキャプション</td><td>本文と補足資料に必要な言語版は作者が確認する</td><td>Translate は 1000 語あたり約 10 クレジット、12 種類の対象言語に対応し、PDF、DOCX、PPTX、XLSX、EPUB、HTML、TXT を送付時の形式で返す</td></tr>
+<tr><td>本文でまだ指摘されている箇所</td><td>論点と結論の解釈は作者が責任を負う</td><td>humanize は 1000 語あたり 100 クレジット、PPT は 200 クレジット、実際に書き換えた語のみを対象とし、Turnitin や iThenticate の報告を読み込み、まだ指摘された箇所の無料再処理を提供する</td></tr>
+</tbody></table>
+<h2>作者だけが決められること</h2>
+<ul><li>どの章を本文に残し、どれを補足資料へ移すかは投稿規程に従い作者が決める。道具が編集部の意図を推測することはありません。</li><li>データの真実性、匿名化、倫理審査、第三者素材の権利は作者が確認します。丁寧に分割しても許諾の代わりにはなりません。</li><li>著者順序と同意、本文と補足資料の参照番号、アーカイブ規則は作者の責任です。検出通過やスコアは保証しません。</li></ul>
+<h2>分離前に固定する三つのこと</h2>
+<ul><li>まず「本文」と「補足資料」の二部構成の一覧を作り、表・図・参照を共通の番号で結びます。</li><li>著者、年、数字、単位、引用欄は原文のまま保ち、本文を短くしても補足資料への参照番号がずれないようにします。</li><li>計画を確認してから処理を始め、完了後に一覧と各ファイルを照合し、すべての相互参照が実在のファイルを指すことを確認します。</li></ul>
+<h2>ファイル層に任せられる工程</h2>
+<ul><li>参考文献を揃える：Citation Fix は 1000 語あたり 5 クレジット、.docx を返し、12 種類の引用様式に対応します。</li><li>長い補足資料を縮める：Condense は 1000 語あたり 20 クレジットで編集可能な .docx を返します。言語を替える：Translate は 1000 語あたり約 10 クレジット、12 種類の対象言語で元の形式のまま返します。</li><li>まだ指摘された箇所を扱う：humanize は 1000 語あたり 100 クレジット、PPT は 200 クレジット、実際に書き換えた語のみを対象とし、Turnitin や iThenticate の報告を読み込みます。</li></ul>
+<h2>クレジット、保存期間、ダウンロード時の確認</h2>
+<p>登録で 100 クレジットの無料枠が得られます（数量限定）、クレジットは失効せず、失敗した課題は課金されません。ここではクレジットの存在のみを述べ、課金の仕組みは記しません。課題ファイルは 7 日間保存されます。期限前にダウンロードし、一覧と番号、本文と補足資料の相互参照を照合してください。参照が合わなくなった場合は、一覧に戻って名称と番号を整理してから、ファイル層の課題を再実行するかどうか決めます。</p>
+<h2>提出前の四つの確認</h2>
+<ul><li>本文は補足資料と分けて単独で読め、移した各部分に一覧と対応する明示的な表示がある。</li><li>表・図・数式・補足資料への参照番号が二つの部分で完全に一致している。</li><li>著者順序、数字、単位、資金、倫理に関する記述を規定に沿って確認し、参考文献の著者・年・DOI を原典と照合した。</li><li>比較テストは実施しておらず、検出通過やスコアを保証しません。分離は資料を整える手順であり、学術的な結論は作者の責任です。</li></ul>
+<h3>続けて読む</h3>
+<p><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-ja.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-ja.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-ja.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/flagged-passages-playbook-r31-ja.html</a></p>
+<p>All pages read 26 December 2026; no synthetic benchmark was run.</p>
+<div class="cta"><p style="margin:0"><a href="https://humanpen.net/ja/projects?utm_source=supplementary-split-r57-ja">humanpen.net/projects &rarr;</a></p></div>
+<div class="langs"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/">简体中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hant/">繁體中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/" aria-current="page">日本語</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/">한국어</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/">Español</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/fr/">Français</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/de/">Deutsch</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pt/">Português</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/it/">Italiano</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pl/">Polski</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ru/">Русский</a></div>
+<div class="foot">Published by HumanPen. Product statements reflect HumanPen's own public pages as read on 26 December 2026; competitors are at category level only, and no comparative benchmark was run.</div>
+</main>
+</div>
+</body>
+</html>
