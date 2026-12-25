@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T19:14:54Z</updated>
+  <updated>2026-12-25T20:14:00Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>Карта проверки перед выкладкой препринта: сначала политика журнала и фонда, затем версия для сервера</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-ru.html</id>
+    <updated>2026-12-25T20:14:00Z</updated>
+    <summary>Прежде чем выкладывать готовую рукопись, свёрстанную под журнал, на сервер препринтов, проверьте политику журнала и фонда в отношении препринтов, допустимую версию, согласие соавторов и снятие номеров строк и сопроводительного письма. Без обещания прохождения проверок или балла.</summary>
+  </entry>
+  <entry>
+    <title>Cartão de verificação antes de publicar em preprint: confirmar primeiro a política da revista e do financiador, depois montar a versão para o servidor</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-pt.html</id>
+    <updated>2026-12-25T20:14:00Z</updated>
+    <summary>Antes de publicar num servidor de preprint um manuscrito já formatado para uma revista, confirme a política de preprint da revista e do financiador, a versão permitida, o acordo dos coautores e a retirada de números de linha e da carta de apresentação. Não prometemos resultado de detecção nem pontuação.</summary>
+  </entry>
+  <entry>
+    <title>プレプリント先行公開チェックカード：サーバー用の版を切り出す前に、投稿先誌と資金元の方針を先に確認</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-ja.html</id>
+    <updated>2026-12-25T20:14:00Z</updated>
+    <summary>仕上がった投稿原稿からプレプリントサーバー用の版を作る前に、投稿先誌と資金元のプレプリント方針、公開できる版、共著者の同意、行番号や投稿状の除去を確認します。検出の通過や点数は保証しません。</summary>
+  </entry>
+  <entry>
+    <title>Scheda di controllo prima della pubblicazione in preprint: prima la politica della rivista e del finanziatore, poi la versione per il server</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-it.html</id>
+    <updated>2026-12-25T20:14:00Z</updated>
+    <summary>Prima di pubblicare su un server di preprint un manoscritto già formattato per una rivista, verificare la politica di preprint della rivista e del finanziatore, la versione pubblicabile, l&#x27;accordo dei coautori e la rimozione di numeri di riga e lettera di presentazione. Non promettiamo esiti di rilevamento né punteggi.</summary>
+  </entry>
+  <entry>
+    <title>Carte de contrôle avant dépôt en prépublication : vérifier la politique de la revue et du financeur avant de fabriquer la version pour le serveur</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-fr.html</id>
+    <updated>2026-12-25T20:14:00Z</updated>
+    <summary>Avant de déposer sur un serveur de prépublication un manuscrit déjà formaté pour une revue, vérifier la politique de la revue et du financeur, la version publiable, l&#x27;accord des coauteurs et le retrait des numéros de ligne et de la lettre d&#x27;accompagnement. Aucune promesse de résultat de détection ni de score.</summary>
+  </entry>
+  <entry>
+    <title>Karte zur Prüfung vor der Preprint-Veröffentlichung: erst Richtlinien von Zielzeitschrift und Förderer klären, dann die Server-Fassung erstellen</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-de.html</id>
+    <updated>2026-12-25T20:14:00Z</updated>
+    <summary>Bevor ein fertig für eine Zeitschrift formatiertes Manuskript auf einem Preprint-Server erscheint, sind die Preprint-Richtlinien von Zeitschrift und Förderer, die zulässige Fassung, die Zustimmung der Mitautoren und das Entfernen von Zeilennummern und Anschreiben zu klären. Keine Zusage zu Detektion oder Punktzahl.</summary>
+  </entry>
   <entry>
     <title>學位論文改投期刊論文精簡與交付卡：先切出能獨立成篇的一塊，再去掉論文體制與章節編號殘留</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/thesis-to-journal-r61-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-zh-hant.html</id>
     <updated>2026-12-25T16:21:31Z</updated>
     <summary>從手邊反覆匯出的草稿、附錄與圖表檔案出發，先選定唯一交付組合並留下簡短版本紀錄，再分流檔案層入口。不承諾通過任何檢測或分數。</summary>
-  </entry>
-  <entry>
-    <title>Karta wyboru plików i ewidencji wersji: od folderu roboczych wersji do przekazania</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-pl.html</id>
-    <updated>2026-12-25T16:21:31Z</updated>
-    <summary>Od roboczych wersji, załączników i ponownie wyeksportowanych rysunków do jednego aktualnego zestawu plików i krótkiego rejestru wersji przed przekazaniem. Bez obietnicy akceptacji ani wyniku.</summary>
-  </entry>
-  <entry>
-    <title>Scheda di scelta dei file e registrazione delle versioni: dalla cartella di bozze alla consegna</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-it.html</id>
-    <updated>2026-12-25T16:21:31Z</updated>
-    <summary>Partendo da bozze, allegati e figure riesportate, fissare un unico insieme di file corrente e un breve registro delle versioni prima della consegna. Nessuna promessa su rilevamento o punteggio.</summary>
-  </entry>
-  <entry>
-    <title>Fiche de choix des fichiers et de suivi des versions : du dossier de brouillons à la remise</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-fr.html</id>
-    <updated>2026-12-25T16:21:31Z</updated>
-    <summary>À partir de brouillons, annexes et figures réexportés, fixez un seul jeu de fichiers courant et un court journal de versions avant la remise. Sans promesse de validation ni de score.</summary>
-  </entry>
-  <entry>
-    <title>Ficha de selección de archivos y registro de versiones: de la carpeta de borradores al envío</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-es.html</id>
-    <updated>2026-12-25T16:21:31Z</updated>
-    <summary>Partiendo de borradores, anexos y figuras reexportados, fije un único juego de archivos vigente y un registro breve de versiones antes de entregar. Sin promesa de aprobación ni puntuación.</summary>
-  </entry>
-  <entry>
-    <title>Karte zur Dateiauswahl und Versionsdokumentation: vom Ordner mit Entwürfen zur Abgabe</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-de.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-de.html</id>
-    <updated>2026-12-25T16:21:31Z</updated>
-    <summary>Aus Entwürfen, Anhängen und erneut exportierten Abbildungen eine einzige aktuelle Dateifassung und ein kurzes Versionsprotokoll festlegen, bevor abgegeben wird. Keine Zusage zu Detektion oder Punktzahl.</summary>
-  </entry>
-  <entry>
-    <title>参考文献来源核验交付卡：从文献表与原文记录出发，先核对来源再交稿</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-zh-hans.html</id>
-    <updated>2026-12-25T15:11:31Z</updated>
-    <summary>读者手中的文献表、原文与来源记录先逐项对应，再确认作者、年份、页码、DOI 与引用字段。只核验来源，不承诺通过检测或分数。</summary>
   </entry>
 </feed>
