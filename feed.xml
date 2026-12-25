@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T08:21:48Z</updated>
+  <updated>2026-12-25T10:22:10Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>Карточка матрицы доказательств: от стопки PDF к проверяемой таблице</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-ru.html</id>
+    <updated>2026-12-25T10:22:10Z</updated>
+    <summary>До написания обзора превратите каждую статью в строку с выборкой, методом, переменными, результатами, ограничениями и местом в источнике. Автор решает релевантность и интерпретацию; HumanPen работает с файлом. Без обещаний прохождения проверок или баллов.</summary>
+  </entry>
+  <entry>
+    <title>Cartão de matriz de evidências: da pilha de PDFs a uma tabela verificável</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pt.html</id>
+    <updated>2026-12-25T10:22:10Z</updated>
+    <summary>Antes de escrever a revisão, transforme cada artigo em uma linha com amostra, método, variáveis, achados, limites e localização. O autor decide relevância e interpretação; o HumanPen atua no arquivo. Sem promessa de aprovação nem pontuação.</summary>
+  </entry>
+  <entry>
+    <title>Karta macierzy dowodów: od stosu PDF do sprawdzalnej tabeli</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pl.html</id>
+    <updated>2026-12-25T10:22:10Z</updated>
+    <summary>Zanim napiszesz przegląd, zamień każdy artykuł w wiersz z próbą, metodą, zmiennymi, wynikami, ograniczeniami i miejscem w źródle. Autor decyduje o trafności i interpretacji; HumanPen pracuje na pliku. Bez obietnic przejścia detekcji ani ocen.</summary>
+  </entry>
+  <entry>
+    <title>Scheda per costruire una matrice delle evidenze: dalla pila di PDF a una tabella verificabile</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-it.html</id>
+    <updated>2026-12-25T10:22:10Z</updated>
+    <summary>Prima di scrivere la revisione, trasforma ogni articolo in una riga con campione, metodo, variabili, risultati, limiti e collocazione. L&#x27;autore decide rilevanza e interpretazione; HumanPen lavora sul file. Senza promesse di approvazione né punteggio.</summary>
+  </entry>
+  <entry>
+    <title>Fiche pour bâtir une matrice d&#x27;évidences : du tas de PDF à une table vérifiable</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-fr.html</id>
+    <updated>2026-12-25T10:22:10Z</updated>
+    <summary>Avant de rédiger la revue, transformez chaque article en une ligne avec échantillon, méthode, variables, résultats, limites et localisation. L&#x27;auteur décide de la pertinence et de l&#x27;interprétation ; HumanPen travaille sur le fichier. Sans promesse de validation ni de score.</summary>
+  </entry>
+  <entry>
+    <title>Tarjeta para construir una matriz de evidencias: de la pila de PDF a una tabla comprobable</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-es.html</id>
+    <updated>2026-12-25T10:22:10Z</updated>
+    <summary>Antes de redactar la revisión, convierte cada artículo en una fila con muestra, método, variables, hallazgos, límites y ubicación. El autor decide relevancia e interpretación; HumanPen trabaja sobre el archivo. Sin promesas de aprobación ni puntuación.</summary>
+  </entry>
   <entry>
     <title>终稿交付包跨文件一致性卡：正文、幻灯片与数据表对齐后再交</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-zh-hans.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-sv.html</id>
     <updated>2026-12-25T05:22:13Z</updated>
     <summary>En första gång utan överraskningar: välj uppgift först, bifoga filen, bekräfta planen, låt arbetet starta och granska sedan det första utkastet.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen første gang: rekkefølgen fra opplasting til første utkast</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-no.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-no.html</id>
-    <updated>2026-12-25T05:22:13Z</updated>
-    <summary>En første gang uten overraskelser: velg oppgaven først, legg ved filen, bekreft planen, la arbeidet starte og kontroller deretter det første utkastet.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen de eerste keer: de volgorde van upload naar je eerste concept</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-nl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-nl.html</id>
-    <updated>2026-12-25T05:22:13Z</updated>
-    <summary>Een eerste keer zonder verrassingen: kies eerst de taak, voeg je bestand toe, bevestig het plan, laat het werk starten en controleer daarna het eerste concept.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen ensimmäisellä kerralla: järjestys tiedostosta ensimmäiseen luonnokseen</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-fi.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-fi.html</id>
-    <updated>2026-12-25T05:22:13Z</updated>
-    <summary>Ensimmäinen kerta ilman yllätyksiä: valitse tehtävä, liitä tiedosto, hyväksy suunnitelma, käynnistä työ ja tarkista sitten ensimmäinen luonnos.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen første gang: rækkefølgen fra upload til første udkast</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-da.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-da.html</id>
-    <updated>2026-12-25T05:22:13Z</updated>
-    <summary>En første gang uden overraskelser: vælg opgaven først, vedhæft filen, bekræft planen, lad arbejdet starte og kontroller derefter det første udkast.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen poprvé: pořadí od nahrání souboru k prvnímu konceptu</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-cs.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-cs.html</id>
-    <updated>2026-12-25T05:22:13Z</updated>
-    <summary>První použití bez překvapení: nejdřív vyberte úkol, přidejte soubor, potvrďte plán, nechte práci spustit a pak zkontrolujte první koncept.</summary>
-  </entry>
-  <entry>
-    <title>降 AI 味改什麼：套話動，數據別動</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/deai-boundary-r37-zh-hant.html</id>
-    <updated>2026-12-24T17:43:06Z</updated>
-    <summary>從自己手上的文稿出發，逐項劃清哪些套話、模板句與節奏會調整，哪些數據、論點、公式、圖表編號、引用與原格式必須保留。</summary>
   </entry>
 </feed>
