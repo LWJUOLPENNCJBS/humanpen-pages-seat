@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T14:20:44Z</updated>
+  <updated>2026-12-25T15:11:31Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>参考文献来源核验交付卡：从文献表与原文记录出发，先核对来源再交稿</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-zh-hans.html</id>
+    <updated>2026-12-25T15:11:31Z</updated>
+    <summary>读者手中的文献表、原文与来源记录先逐项对应，再确认作者、年份、页码、DOI 与引用字段。只核验来源，不承诺通过检测或分数。</summary>
+  </entry>
+  <entry>
+    <title>Cartão de verificação de fontes antes da entrega: referências, citações e documentos originais</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-pt.html</id>
+    <updated>2026-12-25T15:11:31Z</updated>
+    <summary>A partir das referências e dos documentos originais, verifique autores, ano, página, DOI e campos das citações. Sem promessa de aprovação nem pontuação.</summary>
+  </entry>
+  <entry>
+    <title>参考文献の出典確認カード：文献一覧と原文記録から、提出前に来源を確かめる</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-ja.html</id>
+    <updated>2026-12-25T15:11:31Z</updated>
+    <summary>文献一覧、本文の引用、原文の記録を一行ずつ対応させ、著者・年・ページ・DOI と引用項目を確認。検出通過や点数は約束しません。</summary>
+  </entry>
+  <entry>
+    <title>Scheda di verifica delle fonti prima della consegna: bibliografia, citazioni e documenti originali</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-it.html</id>
+    <updated>2026-12-25T15:11:31Z</updated>
+    <summary>Partendo dalla bibliografia e dai documenti originali, verificare autori, anno, pagina, DOI e campi delle citazioni. Nessuna promessa su rilevamento o punteggio.</summary>
+  </entry>
+  <entry>
+    <title>Fiche de vérification des sources avant remise : références, citations et documents originaux</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-fr.html</id>
+    <updated>2026-12-25T15:11:31Z</updated>
+    <summary>À partir des références et des documents originaux, vérifier auteurs, année, page, DOI et champs de citation. Sans promesse de validation ni de score.</summary>
+  </entry>
+  <entry>
+    <title>Quellenprüfung vor der Abgabe: Literaturverzeichnis, Textnachweise und Originalbelege abgleichen</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-de.html</id>
+    <updated>2026-12-25T15:11:31Z</updated>
+    <summary>Vom Literaturverzeichnis und den Originalbelegen ausgehend Autor, Jahr, Seite und DOI sowie die Belegfelder prüfen. Keine Zusage zu Detektion oder Punktzahl.</summary>
+  </entry>
   <entry>
     <title>多语种投稿材料一致性核对卡：标题、摘要、关键词与投稿信切换前先锁口径</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/crosslang-consistency-r51-zh-hans.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-ru.html</id>
     <updated>2026-12-25T10:24:33Z</updated>
     <summary>До написания обзора превратите каждую статью в строку с выборкой, методом, переменными, результатами, ограничениями и местом в источнике. Автор решает релевантность и интерпретацию; HumanPen работает с файлом. Без обещаний прохождения проверок или баллов.</summary>
-  </entry>
-  <entry>
-    <title>Cartão de matriz de evidências: da pilha de PDFs a uma tabela verificável</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pt.html</id>
-    <updated>2026-12-25T10:24:33Z</updated>
-    <summary>Antes de escrever a revisão, transforme cada artigo em uma linha com amostra, método, variáveis, achados, limites e localização. O autor decide relevância e interpretação; o HumanPen atua no arquivo. Sem promessa de aprovação nem pontuação.</summary>
-  </entry>
-  <entry>
-    <title>Karta macierzy dowodów: od stosu PDF do sprawdzalnej tabeli</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pl.html</id>
-    <updated>2026-12-25T10:24:33Z</updated>
-    <summary>Zanim napiszesz przegląd, zamień każdy artykuł w wiersz z próbą, metodą, zmiennymi, wynikami, ograniczeniami i miejscem w źródle. Autor decyduje o trafności i interpretacji; HumanPen pracuje na pliku. Bez obietnic przejścia detekcji ani ocen.</summary>
-  </entry>
-  <entry>
-    <title>Scheda per costruire una matrice delle evidenze: dalla pila di PDF a una tabella verificabile</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-it.html</id>
-    <updated>2026-12-25T10:24:33Z</updated>
-    <summary>Prima di scrivere la revisione, trasforma ogni articolo in una riga con campione, metodo, variabili, risultati, limiti e collocazione. L&#x27;autore decide rilevanza e interpretazione; HumanPen lavora sul file. Senza promesse di approvazione né punteggio.</summary>
-  </entry>
-  <entry>
-    <title>Fiche pour bâtir une matrice d&#x27;évidences : du tas de PDF à une table vérifiable</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-fr.html</id>
-    <updated>2026-12-25T10:24:33Z</updated>
-    <summary>Avant de rédiger la revue, transformez chaque article en une ligne avec échantillon, méthode, variables, résultats, limites et localisation. L&#x27;auteur décide de la pertinence et de l&#x27;interprétation ; HumanPen travaille sur le fichier. Sans promesse de validation ni de score.</summary>
-  </entry>
-  <entry>
-    <title>Tarjeta para construir una matriz de evidencias: de la pila de PDF a una tabla comprobable</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-es.html</id>
-    <updated>2026-12-25T10:24:33Z</updated>
-    <summary>Antes de redactar la revisión, convierte cada artículo en una fila con muestra, método, variables, hallazgos, límites y ubicación. El autor decide relevancia e interpretación; HumanPen trabaja sobre el archivo. Sin promesas de aprobación ni puntuación.</summary>
-  </entry>
-  <entry>
-    <title>终稿交付包跨文件一致性卡：正文、幻灯片与数据表对齐后再交</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/delivery-consistency-r43-zh-hans.html</id>
-    <updated>2026-12-25T08:21:48Z</updated>
-    <summary>从手里的终稿文件夹出发，逐项对齐数字口径、图表编号、引用样式与术语语言，再按差异选 Condense、Citation Fix、Translate、humanize 或 Start Project；不保证过检或分数。</summary>
   </entry>
 </feed>
