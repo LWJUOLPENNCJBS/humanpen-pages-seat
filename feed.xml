@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T15:11:31Z</updated>
+  <updated>2026-12-25T16:21:31Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>交付檔案選定與版本留痕卡：從資料夾裡的多份草稿出發，先定唯一版本再交出</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-zh-hant.html</id>
+    <updated>2026-12-25T16:21:31Z</updated>
+    <summary>從手邊反覆匯出的草稿、附錄與圖表檔案出發，先選定唯一交付組合並留下簡短版本紀錄，再分流檔案層入口。不承諾通過任何檢測或分數。</summary>
+  </entry>
+  <entry>
+    <title>Karta wyboru plików i ewidencji wersji: od folderu roboczych wersji do przekazania</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-pl.html</id>
+    <updated>2026-12-25T16:21:31Z</updated>
+    <summary>Od roboczych wersji, załączników i ponownie wyeksportowanych rysunków do jednego aktualnego zestawu plików i krótkiego rejestru wersji przed przekazaniem. Bez obietnicy akceptacji ani wyniku.</summary>
+  </entry>
+  <entry>
+    <title>Scheda di scelta dei file e registrazione delle versioni: dalla cartella di bozze alla consegna</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-it.html</id>
+    <updated>2026-12-25T16:21:31Z</updated>
+    <summary>Partendo da bozze, allegati e figure riesportate, fissare un unico insieme di file corrente e un breve registro delle versioni prima della consegna. Nessuna promessa su rilevamento o punteggio.</summary>
+  </entry>
+  <entry>
+    <title>Fiche de choix des fichiers et de suivi des versions : du dossier de brouillons à la remise</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-fr.html</id>
+    <updated>2026-12-25T16:21:31Z</updated>
+    <summary>À partir de brouillons, annexes et figures réexportés, fixez un seul jeu de fichiers courant et un court journal de versions avant la remise. Sans promesse de validation ni de score.</summary>
+  </entry>
+  <entry>
+    <title>Ficha de selección de archivos y registro de versiones: de la carpeta de borradores al envío</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-es.html</id>
+    <updated>2026-12-25T16:21:31Z</updated>
+    <summary>Partiendo de borradores, anexos y figuras reexportados, fije un único juego de archivos vigente y un registro breve de versiones antes de entregar. Sin promesa de aprobación ni puntuación.</summary>
+  </entry>
+  <entry>
+    <title>Karte zur Dateiauswahl und Versionsdokumentation: vom Ordner mit Entwürfen zur Abgabe</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-de.html</id>
+    <updated>2026-12-25T16:21:31Z</updated>
+    <summary>Aus Entwürfen, Anhängen und erneut exportierten Abbildungen eine einzige aktuelle Dateifassung und ein kurzes Versionsprotokoll festlegen, bevor abgegeben wird. Keine Zusage zu Detektion oder Punktzahl.</summary>
+  </entry>
   <entry>
     <title>参考文献来源核验交付卡：从文献表与原文记录出发，先核对来源再交稿</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-source-audit-r53-zh-hans.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-zh-hans.html</id>
     <updated>2026-12-25T12:23:48Z</updated>
     <summary>从多位作者交来的分节文件出发，先固定章节清单、术语与变量命名、引文样式、语言版本、格式与责任分工，再决定哪些文件层任务可以交由 HumanPen 处理。不承诺过检或分数。</summary>
-  </entry>
-  <entry>
-    <title>Cartão de uniformização antes de mesclar um artigo coautorado: dos arquivos por capítulo a uma única norma</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-pt.html</id>
-    <updated>2026-12-25T12:23:48Z</updated>
-    <summary>A partir dos arquivos enviados por cada coautor, fixe lista de capítulos, termos e variáveis, estilo de citação, idioma, formato e responsabilidades antes de juntar o texto. Sem promessa de aprovação nem pontuação.</summary>
-  </entry>
-  <entry>
-    <title>공동 저작 원고 병합 전 통일 카드: 장별 파일을 한 기준으로 맞추기</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-ko.html</id>
-    <updated>2026-12-25T12:23:48Z</updated>
-    <summary>공동 저자에게 받은 장별 파일, 인용 양식, 언어 버전, 용어 차이를 병합 전에 정리합니다. 저자가 판단할 일과 파일 계층에 맡길 일을 나누며 검출 통과나 점수를 약속하지 않습니다.</summary>
-  </entry>
-  <entry>
-    <title>共著原稿の統合前チェックカード：章ごとのファイルを同じ基準に揃える</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-ja.html</id>
-    <updated>2026-12-25T12:23:48Z</updated>
-    <summary>共著者から届いた章別ファイル、引用様式、言語版、用語の違いを統合前に一覧化し、作者が決める判断とファイル層に任せられる作業を分けます。検出通過やスコアは約束しません。</summary>
-  </entry>
-  <entry>
-    <title>Scheda di uniformazione prima di unire un manoscritto coautorato: dai file per capitolo a un solo standard</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-it.html</id>
-    <updated>2026-12-25T12:23:48Z</updated>
-    <summary>Dai file inviati dai coautori, fissa elenco dei capitoli, termini e variabili, stile di citazione, lingua, formato e responsabilità prima di unire il testo. Nessuna promessa di superamento o punteggio.</summary>
-  </entry>
-  <entry>
-    <title>Karte zur Angleichung vor dem Zusammenführen eines Koautorenmanuskripts: von Kapiteldateien zu einer gemeinsamen Norm</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-de.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-de.html</id>
-    <updated>2026-12-25T12:23:48Z</updated>
-    <summary>Aus den Kapiteldateien mehrerer Koautoren zuerst Kapitelliste, Begriffe und Variablen, Zitierstil, Sprachfassung, Format und Zuständigkeiten festlegen. Keine Zusage für Erkennung oder Punktzahl.</summary>
-  </entry>
-  <entry>
-    <title>Карточка матрицы доказательств: от стопки PDF к проверяемой таблице</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-ru.html</id>
-    <updated>2026-12-25T10:24:33Z</updated>
-    <summary>До написания обзора превратите каждую статью в строку с выборкой, методом, переменными, результатами, ограничениями и местом в источнике. Автор решает релевантность и интерпретацию; HumanPen работает с файлом. Без обещаний прохождения проверок или баллов.</summary>
   </entry>
 </feed>
