@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T05:22:13Z</updated>
+  <updated>2026-12-25T05:29:16Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>审稿意见一长串，先分三条路再动手</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-zh-hans.html</id>
+    <updated>2026-12-25T05:29:16Z</updated>
+    <summary>从审稿意见本身出发：哪些必须补实验、哪些只是引用与篇幅、哪些只改被点名的段落。先锁数据与论点，再选工具，不承诺过检或分数。</summary>
+  </entry>
+  <entry>
+    <title>Много замечаний рецензентов? Разложите их по трём путям</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-ru.html</id>
+    <updated>2026-12-25T05:29:16Z</updated>
+    <summary>От отзыва рецензентов: отделить данные и эксперименты от ссылок и объёма и от правки только отмеченных абзацев. Без обещаний принятия или баллов.</summary>
+  </entry>
+  <entry>
+    <title>Relatório de revisão longo? Separe em três caminhos</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-pt.html</id>
+    <updated>2026-12-25T05:29:16Z</updated>
+    <summary>A partir do parecer dos revisores: separar o que exige novos dados, o que é formato e citações, e o que muda só nos trechos apontados. Sem promessa de aprovação ou nota.</summary>
+  </entry>
+  <entry>
+    <title>Dużo uwag recenzentów? Rozdziel je na trzy drogi</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-pl.html</id>
+    <updated>2026-12-25T05:29:16Z</updated>
+    <summary>Od raportu recenzenta: oddzielić eksperymenty i dane od cytowań i objętości oraz od zmiany tylko wskazanych akapitów. Bez obietnicy przyjęcia ani wyniku.</summary>
+  </entry>
+  <entry>
+    <title>査読コメントが増えたら、まず三つの道に分ける</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-ja.html</id>
+    <updated>2026-12-25T05:29:16Z</updated>
+    <summary>査読結果から出発して、実験補足・引用と分量・指摘された段落の三道に仕分ける方法。データと論点は動かさず、検出判定やスコアは約束しません。</summary>
+  </entry>
+  <entry>
+    <title>Tante note dei revisori? Dividile in tre strade</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-it.html</id>
+    <updated>2026-12-25T05:29:16Z</updated>
+    <summary>Dal referto dei revisori: separare ciò che richiede nuovi dati, ciò che riguarda citazioni e formato e ciò che cambia solo nei paragrafi segnalati. Nessuna promessa di esito o punteggio.</summary>
+  </entry>
   <entry>
     <title>HumanPen första gången: ordningen från uppladdning till första utkast</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-sv.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-zh-hant.html</id>
     <updated>2026-12-24T09:51:21Z</updated>
     <summary>GPU 訓練、Wind 與 CNKI 直連、PDF 句子改寫、檢測分數承諾，這些都在範圍之外。花點數之前先看清楚邊界。</summary>
-  </entry>
-  <entry>
-    <title>Сначала посмотрите, чего он не делает</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ru.html</id>
-    <updated>2026-12-24T09:51:21Z</updated>
-    <summary>Обучение на GPU, прямой доступ к Wind и CNKI, правка PDF и обещания баллов по детектору: честный список границ перед bắt đầu.</summary>
-  </entry>
-  <entry>
-    <title>Primeiro veja o que ele não faz</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pt.html</id>
-    <updated>2026-12-24T09:51:21Z</updated>
-    <summary>Treinamento em GPU, acesso direto a Wind e CNKI, revisão de PDF e promessa de pontuação em detector: os limites reais antes de começar.</summary>
-  </entry>
-  <entry>
-    <title>Najpierw sprawdź, czego nie robi</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-pl.html</id>
-    <updated>2026-12-24T09:51:21Z</updated>
-    <summary>Trening na GPU, bezpośredni dostęp do Wind i CNKI, poprawianie PDF i obietnice wyniku detektora — uczciwa lista granic przed startem.</summary>
-  </entry>
-  <entry>
-    <title>먼저 안 하는 일부터 확인하세요</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-ko.html</id>
-    <updated>2026-12-24T09:51:21Z</updated>
-    <summary>GPU 학습, Wind·CNKI 직결, PDF 문장 교정, 검출 점수 약속까지. 시작 전에 명확히 지원하지 않는 범위를 짚어 주는 카드입니다.</summary>
-  </entry>
-  <entry>
-    <title>Prima guarda cosa non fa</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-it.html</id>
-    <updated>2026-12-24T09:51:21Z</updated>
-    <summary>Addestramento su GPU, accesso diretto a Wind e CNKI, revisione del PDF e promesse sui punteggi dei detector: i limiti reali prima di iniziare.</summary>
-  </entry>
-  <entry>
-    <title>卡住先別急著重跑</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/troubleshoot-r34-zh-hant.html</id>
-    <updated>2026-12-24T09:41:35Z</updated>
-    <summary>上傳沒反應、餘額沒更新、格式沒保住、改完還被標紅，先按卡點對照一遍再決定要不要重來。失敗的任務不扣點數，檔案保留 7 天。</summary>
   </entry>
 </feed>
