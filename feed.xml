@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T20:14:00Z</updated>
+  <updated>2026-12-25T21:36:38Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>期刊錄用後的校樣核對與返修卡：先鎖定改動範圍、權限與截止日，再把編輯查詢分流給作者確認、排版修復和文字層</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-zh-hant.html</id>
+    <updated>2026-12-25T21:36:38Z</updated>
+    <summary>期刊錄用後收到校樣 PDF/HTML 與編輯查詢：先鎖定校樣範圍、可改權限、截止日和編號、圖表、參考文獻、作者與基金的一致性，再將實質性修改、排版修復與僅供確認的問題分流。不承諾錄用、通過檢測或分數。</summary>
+  </entry>
+  <entry>
+    <title>期刊录用后的校样核对与返修卡：先锁定改动范围、权限与截止日，再把编辑查询分流给作者确认、排版修复和文字层</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-zh-hans.html</id>
+    <updated>2026-12-25T21:36:38Z</updated>
+    <summary>期刊录用后收到校样 PDF/HTML 与编辑查询：先锁定校样范围、可改权限、截止日和编号、图表、参考文献、作者与基金的一致性，再将实质性修改、排版修复与仅供确认的问题分流。不承诺录用、通过检测或分数。</summary>
+  </entry>
+  <entry>
+    <title>Карта возврата журнальной корректуры: сначала зафиксировать права автора и перечень вопросов, затем отделить правки аргумента от исправления вёрстки</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-ru.html</id>
+    <updated>2026-12-25T21:36:38Z</updated>
+    <summary>Из принятой рукописи и корректуры издателя: зафиксируйте срок, допустимые изменения и вопросы редакции, сохраните нумерацию и источники, а решение по аргументам, данным и согласиям оставьте автору. Без обещания прохождения проверок.</summary>
+  </entry>
+  <entry>
+    <title>Karta zwrotu korekt czasopisma: najpierw ustal decyzje autora i pytania redakcji, potem oddziel zmiany argumentu od poprawek składu</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-pl.html</id>
+    <updated>2026-12-25T21:36:38Z</updated>
+    <summary>Z przyjętego manuskryptu i korekt: ustal termin, dopuszczalne zmiany i pytania, zachowaj numerację oraz źródła, a decyzje o argumentach, danych i permisach zostaw autorowi. Bez obietnicy zdania kontroli.</summary>
+  </entry>
+  <entry>
+    <title>학술지 게재 후 교정지 점검과 수정 카드: 먼저 수정 범위, 권한, 마감일을 고정하고 편집자 질의를 저자 결정, 조판 수정, 확인 전용으로 나눕니다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-ko.html</id>
+    <updated>2026-12-25T21:36:38Z</updated>
+    <summary>학술지 게재 후 교정지 PDF/HTML과 편집자 질의를 받으면 먼저 교정 범위, 허용 수정 권한, 마감일과 번호·그림·표·참고문헌·저자·연구비의 일관성을 고정한 뒤 실질 수정, 조판 수정, 확인만 필요한 질문으로 나눕니다. 게재나 검사 통과, 점수를 보장하지 않습니다.</summary>
+  </entry>
+  <entry>
+    <title>Ficha de devolución de pruebas de revista: fije primero las decisiones del autor y las consultas, luego separe cambios de argumento de corrección de composición</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-es.html</id>
+    <updated>2026-12-25T21:36:38Z</updated>
+    <summary>De un manuscrito aceptado y sus pruebas: fije plazo, cambios permitidos y consultas, conserve numeración y fuentes, y deje en el autor las decisiones sobre argumentos, datos y permisos. Sin promesa de aprobación.</summary>
+  </entry>
   <entry>
     <title>Карта проверки перед выкладкой препринта: сначала политика журнала и фонда, затем версия для сервера</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-first-r63-ru.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-zh-hant.html</id>
     <updated>2026-12-25T17:23:49Z</updated>
     <summary>從混有正文、長表格、程式清單與圖檔的單一檔案出發，拆分主文與標示清楚的補充材料，並維持交叉引用與編號一致。不承諾通過任何檢測或分數。</summary>
-  </entry>
-  <entry>
-    <title>Карта разделения основного текста и дополнительных материалов: от одного объёмного файла к понятному комплекту</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ru.html</id>
-    <updated>2026-12-25T17:23:49Z</updated>
-    <summary>Исходим из одного перегруженного файла с текстом, длинными таблицами, листингами и рисунками: разделите основной текст и приложения, сохранив ссылки и нумерацию. Без обещания прохождения проверок или балла.</summary>
-  </entry>
-  <entry>
-    <title>Ficha de separação do texto principal e do material suplementar: de um arquivo sobrecarregado a um conjunto legível</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-pt.html</id>
-    <updated>2026-12-25T17:23:49Z</updated>
-    <summary>Partindo de um único arquivo com texto, tabelas longas, listagens e figuras, separe o texto principal e os anexos mantendo referências e numeração. Sem promessa de aprovação nem pontuação.</summary>
-  </entry>
-  <entry>
-    <title>Karta podziału tekstu głównego i materiałów dodatkowych: od jednego przeładowanego pliku do czytelnego zestawu</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-pl.html</id>
-    <updated>2026-12-25T17:23:49Z</updated>
-    <summary>Wychodząc od jednego pliku z tekstem, długimi tabelami, listingami i rysunkami, rozdziel tekst główny i załączniki, zachowując odwołania i numerację. Bez obietnicy akceptacji ani wyniku.</summary>
-  </entry>
-  <entry>
-    <title>本文と補足資料の分離カード：肥大した一つの原稿から、読みやすい提出セットへ</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-ja.html</id>
-    <updated>2026-12-25T17:23:49Z</updated>
-    <summary>本文・長い表・コード一覧・図が混在する一つのファイルから、本文と補足資料を分け、参照と番号を揃える手順。検出通過やスコアを保証しません。</summary>
-  </entry>
-  <entry>
-    <title>Ficha de separación del texto principal y el material suplementario: de un archivo voluminoso a un conjunto legible</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/supplementary-split-r57-es.html</id>
-    <updated>2026-12-25T17:23:49Z</updated>
-    <summary>Partiendo de un único archivo con texto, tablas largas, listados y figuras, separe el texto principal y los anexos manteniendo referencias y numeración. Sin promesa de aprobación ni puntuación.</summary>
-  </entry>
-  <entry>
-    <title>交付檔案選定與版本留痕卡：從資料夾裡的多份草稿出發，先定唯一版本再交出</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/version-handoff-r55-zh-hant.html</id>
-    <updated>2026-12-25T16:21:31Z</updated>
-    <summary>從手邊反覆匯出的草稿、附錄與圖表檔案出發，先選定唯一交付組合並留下簡短版本紀錄，再分流檔案層入口。不承諾通過任何檢測或分數。</summary>
   </entry>
 </feed>
