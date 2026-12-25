@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards, trouble-shooting cards, one-click thesis path cards, de-AI boundary cards, reviewer-response triage cards, resubmission-reformat cards, delivery-consistency cards, evidence-matrix build cards and co-author merge harmonization cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards, trouble-shooting cards, one-click thesis path cards, de-AI boundary cards, reviewer-response triage cards, resubmission-reformat cards, delivery-consistency cards, evidence-matrix build cards, co-author merge harmonization cards and figure-and-table preparation cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -212,6 +212,15 @@
 - [공동 저작 원고 병합 전 통일 카드: 장별 파일을 한 기준으로 맞추기](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-ko.html): 공동 저자에게 받은 장별 파일, 인용 양식, 언어 버전, 용어 차이를 병합 전에 정리합니다. 저자가 판단할 일과 파일 계층에 맡길 일을 나누며 검출 통과나 점수를 약속하지 않습니다.
 - [Cartão de uniformização antes de mesclar um artigo coautorado: dos arquivos por capítulo a uma única norma](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-pt.html): A partir dos arquivos enviados por cada coautor, fixe lista de capítulos, termos e variáveis, estilo de citação, idioma, formato e responsabilidades antes de juntar o texto. Sem promessa de aprovação nem pontuação.
 - [合著稿件合并前统一卡：把各章分散文件整理成同一套口径](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-zh-hans.html): 从多位作者交来的分节文件出发，先固定章节清单、术语与变量命名、引文样式、语言版本、格式与责任分工，再决定哪些文件层任务可以交由 HumanPen 处理。不承诺过检或分数。
+
+## Figure-and-table preparation cards — from a data sheet to submission-ready figures
+
+- [De la tabla de datos a las figuras listas para enviar: tarjeta de verificación antes de elaborar cuadros y gráficos](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-es.html): A partir de la hoja de datos y las normas de la revista, fije variables, unidades, numeración y formato antes de producir figuras; separe las decisiones del autor de las tareas de capa de archivo. Sin promesa de aprobación ni puntuación.
+- [De la feuille de données aux tableaux et figures prêts à déposer : fiche de vérification avant production](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-fr.html): À partir de la feuille de données et des normes de la revue, fixez variables, unités, numérotation et format avant de produire les figures. Sans promesse de validation ni de score.
+- [데이터 표에서 제출용 도표로: 그림과 표 제작 전 점검 카드](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-ko.html): 원본 데이터 표와 투고 규정에서 출발해 변수, 단위, 번호와 형식을 먼저 고정한 뒤 파일 계층 작업을 분류합니다. 검출 통과나 점수를 약속하지 않습니다.
+- [Od arkusza danych do tabel i rysunków gotowych do wysyłki: karta kontrolna przed przygotowaniem wykresów](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-pl.html): Z arkusza danych i wymagań czasopisma ustal zmienne, jednostki, numerację i format przed przygotowaniem rysunków. Bez obietnicy przejścia detekcji ani oceny.
+- [От таблицы данных к готовым к отправке рисункам: карточка проверки перед подготовкой графиков](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-ru.html): Исходя из таблицы данных и требований журнала, зафиксируйте переменные, единицы, нумерацию и формат до подготовки рисунков. Без обещаний прохождения проверки или баллов.
+- [從資料表到可提交圖表：圖與表製作前核對卡](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-zh-hant.html): 從讀者手裡的原始資料表與投稿規格出發，先固定變數口徑、單位、圖表編號與交付格式，再將圖注語言、引用樣式與篇幅等工作分流到文件層入口。不承諾通過檢測或分數。
 
 ## Other notes
 

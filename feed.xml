@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T12:23:48Z</updated>
+  <updated>2026-12-25T13:21:32Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>從資料表到可提交圖表：圖與表製作前核對卡</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-zh-hant.html</id>
+    <updated>2026-12-25T13:21:32Z</updated>
+    <summary>從讀者手裡的原始資料表與投稿規格出發，先固定變數口徑、單位、圖表編號與交付格式，再將圖注語言、引用樣式與篇幅等工作分流到文件層入口。不承諾通過檢測或分數。</summary>
+  </entry>
+  <entry>
+    <title>От таблицы данных к готовым к отправке рисункам: карточка проверки перед подготовкой графиков</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-ru.html</id>
+    <updated>2026-12-25T13:21:32Z</updated>
+    <summary>Исходя из таблицы данных и требований журнала, зафиксируйте переменные, единицы, нумерацию и формат до подготовки рисунков. Без обещаний прохождения проверки или баллов.</summary>
+  </entry>
+  <entry>
+    <title>Od arkusza danych do tabel i rysunków gotowych do wysyłki: karta kontrolna przed przygotowaniem wykresów</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-pl.html</id>
+    <updated>2026-12-25T13:21:32Z</updated>
+    <summary>Z arkusza danych i wymagań czasopisma ustal zmienne, jednostki, numerację i format przed przygotowaniem rysunków. Bez obietnicy przejścia detekcji ani oceny.</summary>
+  </entry>
+  <entry>
+    <title>데이터 표에서 제출용 도표로: 그림과 표 제작 전 점검 카드</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-ko.html</id>
+    <updated>2026-12-25T13:21:32Z</updated>
+    <summary>원본 데이터 표와 투고 규정에서 출발해 변수, 단위, 번호와 형식을 먼저 고정한 뒤 파일 계층 작업을 분류합니다. 검출 통과나 점수를 약속하지 않습니다.</summary>
+  </entry>
+  <entry>
+    <title>De la feuille de données aux tableaux et figures prêts à déposer : fiche de vérification avant production</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-fr.html</id>
+    <updated>2026-12-25T13:21:32Z</updated>
+    <summary>À partir de la feuille de données et des normes de la revue, fixez variables, unités, numérotation et format avant de produire les figures. Sans promesse de validation ni de score.</summary>
+  </entry>
+  <entry>
+    <title>De la tabla de datos a las figuras listas para enviar: tarjeta de verificación antes de elaborar cuadros y gráficos</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-prep-r49-es.html</id>
+    <updated>2026-12-25T13:21:32Z</updated>
+    <summary>A partir de la hoja de datos y las normas de la revista, fije variables, unidades, numeración y formato antes de producir figuras; separe las decisiones del autor de las tareas de capa de archivo. Sin promesa de aprobación ni puntuación.</summary>
+  </entry>
   <entry>
     <title>合著稿件合并前统一卡：把各章分散文件整理成同一套口径</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-zh-hans.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-zh-hant.html</id>
     <updated>2026-12-25T06:24:29Z</updated>
     <summary>從拒稿信與新刊作者須知出發：先查字數上限、引用樣式與語言要求，再決定哪些交給 Condense、Citation Fix、Translate 或 humanize。不承諾錄用或分數。</summary>
-  </entry>
-  <entry>
-    <title>Отказ в журнале? Как переоформить ту же статью под следующий</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-ru.html</id>
-    <updated>2026-12-25T06:24:29Z</updated>
-    <summary>От письма с отказом и правил нового журнала: проверить лимит слов, стиль ссылок и язык, прежде чем решать, что отдать Condense, Citation Fix, Translate или humanize. Без обещаний принятия и баллов.</summary>
-  </entry>
-  <entry>
-    <title>Recusado em uma revista? Como readequar o mesmo artigo para a próxima</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-pt.html</id>
-    <updated>2026-12-25T06:24:29Z</updated>
-    <summary>A partir da carta de recusa e das normas da nova revista: conferir limite de palavras, estilo de citação e idioma antes de decidir o que vai para Condense, Citation Fix, Translate ou humanize. Sem promessa de aceite ou nota.</summary>
-  </entry>
-  <entry>
-    <title>Odrzucony? Jak przystosować ten sam artykuł do następnego czasopisma</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-pl.html</id>
-    <updated>2026-12-25T06:24:29Z</updated>
-    <summary>Od listu z odrzuceniem i wytycznych nowego czasopisma: sprawdzić limit słów, styl cytowań i język, zanim zdecydujesz, co oddać Condense, Citation Fix, Translate czy humanize. Bez obietnicy przyjęcia i wyniku.</summary>
-  </entry>
-  <entry>
-    <title>탈락 뒤 다른 저널로 재투고: 같은 원고를 어떻게 다시 맞출까</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-ko.html</id>
-    <updated>2026-12-25T06:24:29Z</updated>
-    <summary>거절 편지와 새 저널의 투고 규정에서 출발해 분량 상한, 인용 양식, 언어 요건을 먼저 확인하고 Condense·Citation Fix·Translate·humanize 중 어디로 맡길지 정리합니다. 합격이나 점수는 약속하지 않습니다.</summary>
-  </entry>
-  <entry>
-    <title>Respinto da una rivista? Come riadattare lo stesso articolo alla prossima</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-it.html</id>
-    <updated>2026-12-25T06:24:29Z</updated>
-    <summary>Dalla lettera di rifiuto e dalle norme della nuova rivista: controllare limite di parole, stile delle citazioni e lingua prima di decidere cosa affidare a Condense, Citation Fix, Translate o humanize. Nessuna promessa di accettazione o punteggio.</summary>
-  </entry>
-  <entry>
-    <title>审稿意见一长串，先分三条路再动手</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-zh-hans.html</id>
-    <updated>2026-12-25T05:29:16Z</updated>
-    <summary>从审稿意见本身出发：哪些必须补实验、哪些只是引用与篇幅、哪些只改被点名的段落。先锁数据与论点，再选工具，不承诺过检或分数。</summary>
   </entry>
 </feed>
