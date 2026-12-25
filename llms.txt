@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards, trouble-shooting cards, one-click thesis path cards, de-AI boundary cards and reviewer-response triage cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards, trouble-shooting cards, one-click thesis path cards, de-AI boundary cards, reviewer-response triage cards and resubmission-reformat cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -176,6 +176,15 @@
 - [Relatório de revisão longo? Separe em três caminhos](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-pt.html): A partir do parecer dos revisores: separar o que exige novos dados, o que é formato e citações, e o que muda só nos trechos apontados. Sem promessa de aprovação ou nota.
 - [Много замечаний рецензентов? Разложите их по трём путям](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-ru.html): От отзыва рецензентов: отделить данные и эксперименты от ссылок и объёма и от правки только отмеченных абзацев. Без обещаний принятия или баллов.
 - [审稿意见一长串，先分三条路再动手](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-zh-hans.html): 从审稿意见本身出发：哪些必须补实验、哪些只是引用与篇幅、哪些只改被点名的段落。先锁数据与论点，再选工具，不承诺过检或分数。
+
+## Resubmission-reformat cards — match the same paper to the next journal
+
+- [Respinto da una rivista? Come riadattare lo stesso articolo alla prossima](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-it.html): Dalla lettera di rifiuto e dalle norme della nuova rivista: controllare limite di parole, stile delle citazioni e lingua prima di decidere cosa affidare a Condense, Citation Fix, Translate o humanize. Nessuna promessa di accettazione o punteggio.
+- [탈락 뒤 다른 저널로 재투고: 같은 원고를 어떻게 다시 맞출까](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-ko.html): 거절 편지와 새 저널의 투고 규정에서 출발해 분량 상한, 인용 양식, 언어 요건을 먼저 확인하고 Condense·Citation Fix·Translate·humanize 중 어디로 맡길지 정리합니다. 합격이나 점수는 약속하지 않습니다.
+- [Odrzucony? Jak przystosować ten sam artykuł do następnego czasopisma](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-pl.html): Od listu z odrzuceniem i wytycznych nowego czasopisma: sprawdzić limit słów, styl cytowań i język, zanim zdecydujesz, co oddać Condense, Citation Fix, Translate czy humanize. Bez obietnicy przyjęcia i wyniku.
+- [Recusado em uma revista? Como readequar o mesmo artigo para a próxima](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-pt.html): A partir da carta de recusa e das normas da nova revista: conferir limite de palavras, estilo de citação e idioma antes de decidir o que vai para Condense, Citation Fix, Translate ou humanize. Sem promessa de aceite ou nota.
+- [Отказ в журнале? Как переоформить ту же статью под следующий](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-ru.html): От письма с отказом и правил нового журнала: проверить лимит слов, стиль ссылок и язык, прежде чем решать, что отдать Condense, Citation Fix, Translate или humanize. Без обещаний принятия и баллов.
+- [被拒後轉投另一家期刊：同一份稿子怎麼改版](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-zh-hant.html): 從拒稿信與新刊作者須知出發：先查字數上限、引用樣式與語言要求，再決定哪些交給 Condense、Citation Fix、Translate 或 humanize。不承諾錄用或分數。
 
 ## Other notes
 

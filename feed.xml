@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T05:29:16Z</updated>
+  <updated>2026-12-25T06:24:29Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>被拒後轉投另一家期刊：同一份稿子怎麼改版</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-zh-hant.html</id>
+    <updated>2026-12-25T06:24:29Z</updated>
+    <summary>從拒稿信與新刊作者須知出發：先查字數上限、引用樣式與語言要求，再決定哪些交給 Condense、Citation Fix、Translate 或 humanize。不承諾錄用或分數。</summary>
+  </entry>
+  <entry>
+    <title>Отказ в журнале? Как переоформить ту же статью под следующий</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-ru.html</id>
+    <updated>2026-12-25T06:24:29Z</updated>
+    <summary>От письма с отказом и правил нового журнала: проверить лимит слов, стиль ссылок и язык, прежде чем решать, что отдать Condense, Citation Fix, Translate или humanize. Без обещаний принятия и баллов.</summary>
+  </entry>
+  <entry>
+    <title>Recusado em uma revista? Como readequar o mesmo artigo para a próxima</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-pt.html</id>
+    <updated>2026-12-25T06:24:29Z</updated>
+    <summary>A partir da carta de recusa e das normas da nova revista: conferir limite de palavras, estilo de citação e idioma antes de decidir o que vai para Condense, Citation Fix, Translate ou humanize. Sem promessa de aceite ou nota.</summary>
+  </entry>
+  <entry>
+    <title>Odrzucony? Jak przystosować ten sam artykuł do następnego czasopisma</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-pl.html</id>
+    <updated>2026-12-25T06:24:29Z</updated>
+    <summary>Od listu z odrzuceniem i wytycznych nowego czasopisma: sprawdzić limit słów, styl cytowań i język, zanim zdecydujesz, co oddać Condense, Citation Fix, Translate czy humanize. Bez obietnicy przyjęcia i wyniku.</summary>
+  </entry>
+  <entry>
+    <title>탈락 뒤 다른 저널로 재투고: 같은 원고를 어떻게 다시 맞출까</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-ko.html</id>
+    <updated>2026-12-25T06:24:29Z</updated>
+    <summary>거절 편지와 새 저널의 투고 규정에서 출발해 분량 상한, 인용 양식, 언어 요건을 먼저 확인하고 Condense·Citation Fix·Translate·humanize 중 어디로 맡길지 정리합니다. 합격이나 점수는 약속하지 않습니다.</summary>
+  </entry>
+  <entry>
+    <title>Respinto da una rivista? Come riadattare lo stesso articolo alla prossima</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/resubmit-reformat-r41-it.html</id>
+    <updated>2026-12-25T06:24:29Z</updated>
+    <summary>Dalla lettera di rifiuto e dalle norme della nuova rivista: controllare limite di parole, stile delle citazioni e lingua prima di decidere cosa affidare a Condense, Citation Fix, Translate o humanize. Nessuna promessa di accettazione o punteggio.</summary>
+  </entry>
   <entry>
     <title>审稿意见一长串，先分三条路再动手</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-zh-hans.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-zh-hans.html</id>
     <updated>2026-12-24T17:23:20Z</updated>
     <summary>一键出论文到底一键在哪：先交资料再确认计划，随后拿到报告、图与代码；额度、保留与不承诺的范围逐条写清。</summary>
-  </entry>
-  <entry>
-    <title>자료를 올려 초고까지, 누르기 전에 볼 여섯 단계</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ko.html</id>
-    <updated>2026-12-24T17:23:20Z</updated>
-    <summary>한 번에 논문을 뽑는 경로를 자료 제출에서 계획 승인, 보고서·그림·코드 수령까지 짚어 주는 카드입니다. 검출 결과 약속은 없습니다.</summary>
-  </entry>
-  <entry>
-    <title>資料から一稿まで、始める前に知っておきたい六つの段階</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-ja.html</id>
-    <updated>2026-12-24T17:23:20Z</updated>
-    <summary>ワンクリックで論文に至る道のりを、資料の投入から計画の承認、報告書・図・コードの受け取りまで具体的に整理したカードです。</summary>
-  </entry>
-  <entry>
-    <title>Des documents au brouillon : six étapes avant de lancer</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-fr.html</id>
-    <updated>2026-12-24T17:23:20Z</updated>
-    <summary>Ce que couvre vraiment un parcours en un clic : dépôt des sources, validation du plan, puis rapport, figures et code, sans promesse de détection.</summary>
-  </entry>
-  <entry>
-    <title>De los archivos al borrador: seis pasos antes de empezar</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-es.html</id>
-    <updated>2026-12-24T17:23:20Z</updated>
-    <summary>Qué significa realmente sacar un trabajo con un solo clic: subir materiales, aprobar el plan y recibir informe, gráficos y código, sin promesas de detección.</summary>
-  </entry>
-  <entry>
-    <title>Von den Unterlagen zum Entwurf: sechs Schritte vor dem Start</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-de.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/oneclick-thesis-r36-de.html</id>
-    <updated>2026-12-24T17:23:20Z</updated>
-    <summary>Was ein „Ein-Klick-Paper&quot; wirklich abdeckt: Material hochladen, Plan bestätigen, Bericht, Abbildungen und Code erhalten – ohne Zusagen zu Erkennungswerten.</summary>
-  </entry>
-  <entry>
-    <title>先看清它不接哪些活</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/scope-boundary-r35-zh-hant.html</id>
-    <updated>2026-12-24T09:51:21Z</updated>
-    <summary>GPU 訓練、Wind 與 CNKI 直連、PDF 句子改寫、檢測分數承諾，這些都在範圍之外。花點數之前先看清楚邊界。</summary>
   </entry>
 </feed>
