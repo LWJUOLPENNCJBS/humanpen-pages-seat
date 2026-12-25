@@ -5,48 +5,90 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-25T10:22:10Z</updated>
+  <updated>2026-12-25T12:23:48Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>合著稿件合并前统一卡：把各章分散文件整理成同一套口径</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-zh-hans.html</id>
+    <updated>2026-12-25T12:23:48Z</updated>
+    <summary>从多位作者交来的分节文件出发，先固定章节清单、术语与变量命名、引文样式、语言版本、格式与责任分工，再决定哪些文件层任务可以交由 HumanPen 处理。不承诺过检或分数。</summary>
+  </entry>
+  <entry>
+    <title>Cartão de uniformização antes de mesclar um artigo coautorado: dos arquivos por capítulo a uma única norma</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-pt.html</id>
+    <updated>2026-12-25T12:23:48Z</updated>
+    <summary>A partir dos arquivos enviados por cada coautor, fixe lista de capítulos, termos e variáveis, estilo de citação, idioma, formato e responsabilidades antes de juntar o texto. Sem promessa de aprovação nem pontuação.</summary>
+  </entry>
+  <entry>
+    <title>공동 저작 원고 병합 전 통일 카드: 장별 파일을 한 기준으로 맞추기</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-ko.html</id>
+    <updated>2026-12-25T12:23:48Z</updated>
+    <summary>공동 저자에게 받은 장별 파일, 인용 양식, 언어 버전, 용어 차이를 병합 전에 정리합니다. 저자가 판단할 일과 파일 계층에 맡길 일을 나누며 검출 통과나 점수를 약속하지 않습니다.</summary>
+  </entry>
+  <entry>
+    <title>共著原稿の統合前チェックカード：章ごとのファイルを同じ基準に揃える</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-ja.html</id>
+    <updated>2026-12-25T12:23:48Z</updated>
+    <summary>共著者から届いた章別ファイル、引用様式、言語版、用語の違いを統合前に一覧化し、作者が決める判断とファイル層に任せられる作業を分けます。検出通過やスコアは約束しません。</summary>
+  </entry>
+  <entry>
+    <title>Scheda di uniformazione prima di unire un manoscritto coautorato: dai file per capitolo a un solo standard</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-it.html</id>
+    <updated>2026-12-25T12:23:48Z</updated>
+    <summary>Dai file inviati dai coautori, fissa elenco dei capitoli, termini e variabili, stile di citazione, lingua, formato e responsabilità prima di unire il testo. Nessuna promessa di superamento o punteggio.</summary>
+  </entry>
+  <entry>
+    <title>Karte zur Angleichung vor dem Zusammenführen eines Koautorenmanuskripts: von Kapiteldateien zu einer gemeinsamen Norm</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-de.html</id>
+    <updated>2026-12-25T12:23:48Z</updated>
+    <summary>Aus den Kapiteldateien mehrerer Koautoren zuerst Kapitelliste, Begriffe und Variablen, Zitierstil, Sprachfassung, Format und Zuständigkeiten festlegen. Keine Zusage für Erkennung oder Punktzahl.</summary>
+  </entry>
   <entry>
     <title>Карточка матрицы доказательств: от стопки PDF к проверяемой таблице</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-ru.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-ru.html</id>
-    <updated>2026-12-25T10:22:10Z</updated>
+    <updated>2026-12-25T10:24:33Z</updated>
     <summary>До написания обзора превратите каждую статью в строку с выборкой, методом, переменными, результатами, ограничениями и местом в источнике. Автор решает релевантность и интерпретацию; HumanPen работает с файлом. Без обещаний прохождения проверок или баллов.</summary>
   </entry>
   <entry>
     <title>Cartão de matriz de evidências: da pilha de PDFs a uma tabela verificável</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pt.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pt.html</id>
-    <updated>2026-12-25T10:22:10Z</updated>
+    <updated>2026-12-25T10:24:33Z</updated>
     <summary>Antes de escrever a revisão, transforme cada artigo em uma linha com amostra, método, variáveis, achados, limites e localização. O autor decide relevância e interpretação; o HumanPen atua no arquivo. Sem promessa de aprovação nem pontuação.</summary>
   </entry>
   <entry>
     <title>Karta macierzy dowodów: od stosu PDF do sprawdzalnej tabeli</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pl.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pl.html</id>
-    <updated>2026-12-25T10:22:10Z</updated>
+    <updated>2026-12-25T10:24:33Z</updated>
     <summary>Zanim napiszesz przegląd, zamień każdy artykuł w wiersz z próbą, metodą, zmiennymi, wynikami, ograniczeniami i miejscem w źródle. Autor decyduje o trafności i interpretacji; HumanPen pracuje na pliku. Bez obietnic przejścia detekcji ani ocen.</summary>
   </entry>
   <entry>
     <title>Scheda per costruire una matrice delle evidenze: dalla pila di PDF a una tabella verificabile</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-it.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-it.html</id>
-    <updated>2026-12-25T10:22:10Z</updated>
+    <updated>2026-12-25T10:24:33Z</updated>
     <summary>Prima di scrivere la revisione, trasforma ogni articolo in una riga con campione, metodo, variabili, risultati, limiti e collocazione. L&#x27;autore decide rilevanza e interpretazione; HumanPen lavora sul file. Senza promesse di approvazione né punteggio.</summary>
   </entry>
   <entry>
     <title>Fiche pour bâtir une matrice d&#x27;évidences : du tas de PDF à une table vérifiable</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-fr.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-fr.html</id>
-    <updated>2026-12-25T10:22:10Z</updated>
+    <updated>2026-12-25T10:24:33Z</updated>
     <summary>Avant de rédiger la revue, transformez chaque article en une ligne avec échantillon, méthode, variables, résultats, limites et localisation. L&#x27;auteur décide de la pertinence et de l&#x27;interprétation ; HumanPen travaille sur le fichier. Sans promesse de validation ni de score.</summary>
   </entry>
   <entry>
     <title>Tarjeta para construir una matriz de evidencias: de la pila de PDF a una tabla comprobable</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-es.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-es.html</id>
-    <updated>2026-12-25T10:22:10Z</updated>
+    <updated>2026-12-25T10:24:33Z</updated>
     <summary>Antes de redactar la revisión, convierte cada artículo en una fila con muestra, método, variables, hallazgos, límites y ubicación. El autor decide relevancia e interpretación; HumanPen trabaja sobre el archivo. Sin promesas de aprobación ni puntuación.</summary>
   </entry>
   <entry>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-zh-hans.html</id>
     <updated>2026-12-25T05:29:16Z</updated>
     <summary>从审稿意见本身出发：哪些必须补实验、哪些只是引用与篇幅、哪些只改被点名的段落。先锁数据与论点，再选工具，不承诺过检或分数。</summary>
-  </entry>
-  <entry>
-    <title>Много замечаний рецензентов? Разложите их по трём путям</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-ru.html</id>
-    <updated>2026-12-25T05:29:16Z</updated>
-    <summary>От отзыва рецензентов: отделить данные и эксперименты от ссылок и объёма и от правки только отмеченных абзацев. Без обещаний принятия или баллов.</summary>
-  </entry>
-  <entry>
-    <title>Relatório de revisão longo? Separe em três caminhos</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-pt.html</id>
-    <updated>2026-12-25T05:29:16Z</updated>
-    <summary>A partir do parecer dos revisores: separar o que exige novos dados, o que é formato e citações, e o que muda só nos trechos apontados. Sem promessa de aprovação ou nota.</summary>
-  </entry>
-  <entry>
-    <title>Dużo uwag recenzentów? Rozdziel je na trzy drogi</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-pl.html</id>
-    <updated>2026-12-25T05:29:16Z</updated>
-    <summary>Od raportu recenzenta: oddzielić eksperymenty i dane od cytowań i objętości oraz od zmiany tylko wskazanych akapitów. Bez obietnicy przyjęcia ani wyniku.</summary>
-  </entry>
-  <entry>
-    <title>査読コメントが増えたら、まず三つの道に分ける</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-ja.html</id>
-    <updated>2026-12-25T05:29:16Z</updated>
-    <summary>査読結果から出発して、実験補足・引用と分量・指摘された段落の三道に仕分ける方法。データと論点は動かさず、検出判定やスコアは約束しません。</summary>
-  </entry>
-  <entry>
-    <title>Tante note dei revisori? Dividile in tre strade</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/revision-triage-r39-it.html</id>
-    <updated>2026-12-25T05:29:16Z</updated>
-    <summary>Dal referto dei revisori: separare ciò che richiede nuovi dati, ciò che riguarda citazioni e formato e ciò che cambia solo nei paragrafi segnalati. Nessuna promessa di esito o punteggio.</summary>
-  </entry>
-  <entry>
-    <title>HumanPen första gången: ordningen från uppladdning till första utkast</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-sv.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/first-paper-r38-sv.html</id>
-    <updated>2026-12-25T05:22:13Z</updated>
-    <summary>En första gång utan överraskningar: välj uppgift först, bifoga filen, bekräfta planen, låt arbetet starta och granska sedan det första utkastet.</summary>
   </entry>
 </feed>

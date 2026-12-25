@@ -1,6 +1,6 @@
 # HumanPen pages
 
-> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards, trouble-shooting cards, one-click thesis path cards, de-AI boundary cards, reviewer-response triage cards, resubmission-reformat cards, delivery-consistency cards and evidence-matrix build cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
+> HumanPen works on whole documents and returns the same editable file. These are the independent pages we publish: task guides, language roundups, alternative pages, function-level comparisons, scene briefs, credits-and-limits references, a citation-format glossary, two-style comparison cards, flagged-passages playbooks, project handoff cards, pre-submission check cards, trouble-shooting cards, one-click thesis path cards, de-AI boundary cards, reviewer-response triage cards, resubmission-reformat cards, delivery-consistency cards, evidence-matrix build cards and co-author merge harmonization cards. Every product statement is from humanpen.net as read on the date printed on each page; no synthetic benchmark was run.
 
 ## Task guides — one concrete job per page
 
@@ -203,6 +203,15 @@
 - [Karta macierzy dowodów: od stosu PDF do sprawdzalnej tabeli](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pl.html): Zanim napiszesz przegląd, zamień każdy artykuł w wiersz z próbą, metodą, zmiennymi, wynikami, ograniczeniami i miejscem w źródle. Autor decyduje o trafności i interpretacji; HumanPen pracuje na pliku. Bez obietnic przejścia detekcji ani ocen.
 - [Cartão de matriz de evidências: da pilha de PDFs a uma tabela verificável](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-pt.html): Antes de escrever a revisão, transforme cada artigo em uma linha com amostra, método, variáveis, achados, limites e localização. O autor decide relevância e interpretação; o HumanPen atua no arquivo. Sem promessa de aprovação nem pontuação.
 - [Карточка матрицы доказательств: от стопки PDF к проверяемой таблице](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/evidence-matrix-r45-ru.html): До написания обзора превратите каждую статью в строку с выборкой, методом, переменными, результатами, ограничениями и местом в источнике. Автор решает релевантность и интерпретацию; HumanPen работает с файлом. Без обещаний прохождения проверок или баллов.
+
+## Co-author merge harmonization cards — align chapters, terms, citations and language before merging
+
+- [Karte zur Angleichung vor dem Zusammenführen eines Koautorenmanuskripts: von Kapiteldateien zu einer gemeinsamen Norm](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-de.html): Aus den Kapiteldateien mehrerer Koautoren zuerst Kapitelliste, Begriffe und Variablen, Zitierstil, Sprachfassung, Format und Zuständigkeiten festlegen. Keine Zusage für Erkennung oder Punktzahl.
+- [Scheda di uniformazione prima di unire un manoscritto coautorato: dai file per capitolo a un solo standard](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-it.html): Dai file inviati dai coautori, fissa elenco dei capitoli, termini e variabili, stile di citazione, lingua, formato e responsabilità prima di unire il testo. Nessuna promessa di superamento o punteggio.
+- [共著原稿の統合前チェックカード：章ごとのファイルを同じ基準に揃える](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-ja.html): 共著者から届いた章別ファイル、引用様式、言語版、用語の違いを統合前に一覧化し、作者が決める判断とファイル層に任せられる作業を分けます。検出通過やスコアは約束しません。
+- [공동 저작 원고 병합 전 통일 카드: 장별 파일을 한 기준으로 맞추기](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-ko.html): 공동 저자에게 받은 장별 파일, 인용 양식, 언어 버전, 용어 차이를 병합 전에 정리합니다. 저자가 판단할 일과 파일 계층에 맡길 일을 나누며 검출 통과나 점수를 약속하지 않습니다.
+- [Cartão de uniformização antes de mesclar um artigo coautorado: dos arquivos por capítulo a uma única norma](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-pt.html): A partir dos arquivos enviados por cada coautor, fixe lista de capítulos, termos e variáveis, estilo de citação, idioma, formato e responsabilidades antes de juntar o texto. Sem promessa de aprovação nem pontuação.
+- [合著稿件合并前统一卡：把各章分散文件整理成同一套口径](https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/coauthor-merge-r47-zh-hans.html): 从多位作者交来的分节文件出发，先固定章节清单、术语与变量命名、引文样式、语言版本、格式与责任分工，再决定哪些文件层任务可以交由 HumanPen 处理。不承诺过检或分数。
 
 ## Other notes
 
