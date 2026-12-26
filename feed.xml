@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-26T11:20:55Z</updated>
+  <updated>2026-12-26T12:19:05Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>全文译稿逐段回译抽检卡：交给同事或审校前，按段落编号在原文与译稿之间双向追溯</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-zh-hans.html</id>
+    <updated>2026-12-26T12:19:05Z</updated>
+    <summary>手里已有原文与译成另一种语言的全文稿，译稿按原格式返回时，最容易漏掉的不是文采，而是段落错位、数值单位漂移、术语前后不一、引文标记改样、图表题缺项与版式丢失。本卡只教建立逐段抽检台账，把每个疑点连回冻结的原始记录，按段落编号、数值与单位、术语与缩写、引文标记与文献表、标题与图表题、版式与编码逐项核对，并在原始文件与译稿之间双向追溯；不处理双语摘要与关键词对齐、跨语种投稿材料声明一致性，也不替代正文引文与参考文献对账。</summary>
+  </entry>
+  <entry>
+    <title>Amostragem de retradução parágrafo a parágrafo de uma tradução completa: rastreabilidade bidirecional</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-pt.html</id>
+    <updated>2026-12-26T12:19:05Z</updated>
+    <summary>Com o original e uma tradução completa, devolvida no mesmo formato, o que costuma escapar é o deslocamento de parágrafos, a troca de números e unidades, os termos inconsistentes e as marcas de citação alteradas. Este cartão levanta um registro de amostragem parágrafo a parágrafo e rastreia nos dois sentidos entre original e tradução.</summary>
+  </entry>
+  <entry>
+    <title>전문 번역본 단락별 역번역 점검 카드: 동료나 교정자에게 건네기 전에 원문과 번역본을 단락 번호로 양방향 추적하기</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-ko.html</id>
+    <updated>2026-12-26T12:19:05Z</updated>
+    <summary>원문과 다른 언어의 전문 번역본이 손에 있고 원래 형식 그대로 반환된 경우, 놓치기 쉬운 것은 문장력이 아니라 단락 어긋남, 숫자와 단위의 변경, 용어와 약어의 불일치, 인용 표지의 변형, 제목과 도표 제목의 누락, 판형 손실입니다. 이 카드는 단락 번호, 숫자와 단위, 용어와 약어, 인용 표지와 참고문헌, 제목과 도표 제목, 판형과 인코딩을 항목으로 하는 점검 대장과 원문·번역본 양방향 추적 절차만 다룹니다.</summary>
+  </entry>
+  <entry>
+    <title>全文訳稿の段落別逆訳点検カード：同僚や校正者へ渡す前に原文と訳稿を段落番号で双方向にたどる</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-ja.html</id>
+    <updated>2026-12-26T12:19:05Z</updated>
+    <summary>原文と他言語への全文訳稿が手元にあり、訳稿が元の書式のまま返ってきた場面で、抜けやすいのは表現ではなく、段落のずれ、数値と単位の食い違い、用語と略語の不統一、引用標識の変化、見出し・図表題の欠落、版式の崩れです。このカードは原文と訳稿の両方を記録上固定してから段落番号、数値と単位、用語と略語、引用標識と参考文献表、見出しと図表題、版式と符号の観点で段落別点検台帳を作り、原文と訳稿の間を双方向に遡る手順だけを扱います。</summary>
+  </entry>
+  <entry>
+    <title>Échantillonnage par paragraphe d&#x27;une traduction intégrale : retraduction et traçabilité</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-fr.html</id>
+    <updated>2026-12-26T12:19:05Z</updated>
+    <summary>Avec l&#x27;original et une traduction complète renvoyée dans le même format, ce qui manque souvent est le décalage des paragraphes, la dérive des chiffres et unités, les termes inconstants et les marques altérées. Cette fiche lève un registre paragraphe par paragraphe et remonte dans les deux sens entre original et traduction.</summary>
+  </entry>
+  <entry>
+    <title>Auditoría párrafo a párrafo de una traducción completa: retraducción y trazabilidad</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-es.html</id>
+    <updated>2026-12-26T12:19:05Z</updated>
+    <summary>Con el original y una traducción completa, devuelta en el mismo formato, lo que suele fallar es el desplazamiento de párrafos, la deriva de cifras y unidades, los términos inconsistentes y las marcas de cita alteradas. Esta tarjeta levanta un registro de muestreo párrafo a párrafo y rastrea en ambos sentidos entre original y traducción.</summary>
+  </entry>
   <entry>
     <title>期刊返修回覆信與修訂稿逐條對帳卡：從編輯決定信、審稿意見到回覆與修訂稿</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/response-letter-r89-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-zh-hant.html</id>
     <updated>2026-12-26T07:51:15Z</updated>
     <summary>投稿前的引文問題，常常不是不會排格式，而是正文說的和文末列的對不上。本卡從作者手上的文稿出發：先抽出正文引用與參考文獻表，再逐條配對，區分格式錯誤、缺失條目、來源不明、二手引用以及 DOI 與頁碼不符；每一類都寫清在文稿裡怎麼認、回到哪裡核對、改完留下什麼紀錄。它把「對完的」和「待核的」分開寫，不把排版整齊當成核實完成，也不替作者判斷引用是否恰當；工具只做檔案層面的整理，不承諾通過檢測或錄用，也不替作者向編輯部說明文獻來歷。對帳結束後，留下的是可複查的修改依據，而不是一句「已經檢查」。</summary>
-  </entry>
-  <entry>
-    <title>投稿前引文对账卡：从作者手里的稿件出发，把正文引用与参考文献表逐条对上，分清缺条、错格式、来源不明、转引与 DOI 页码问题</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-zh-hans.html</id>
-    <updated>2026-12-26T07:51:15Z</updated>
-    <summary>投稿前的引文问题，常常不是不会排格式，而是正文说的和文末列的对不上。本卡从作者手里的稿件出发：先抽出正文引用与参考文献表，再逐条配对，区分格式错误、缺失条目、来源不明、二手引用以及 DOI 与页码不符；每一类都写清在稿件里怎么认、回到哪里核对、改完留下什么记录。它把“对完的”和“待核的”分开写，不把排版整齐当成核实完成，也不替作者判断引用是否恰当；工具只做文件层面的整理，不承诺通过检测或录用，也不替作者向编辑部说明文献来历。对账结束后，留下的是可复查的修改依据，而不是一句“已经检查”。</summary>
-  </entry>
-  <entry>
-    <title>Карта сверки цитат и списка литературы перед подачей: от рукописи к каждой позиции</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-ru.html</id>
-    <updated>2026-12-26T07:51:15Z</updated>
-    <summary>Перед подачей текст и список литературы должны совпадать. Эта карта идёт от рукописи, соединяет цитаты со списком и различает ошибку оформления, отсутствующую позицию, неизвестное происхождение, цитату из вторых рук и проблему с DOI или страницами.</summary>
-  </entry>
-  <entry>
-    <title>Karta uzgadniania cytowań i bibliografii przed wysłaniem: od rękopisu do pozycji</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-pl.html</id>
-    <updated>2026-12-26T07:51:15Z</updated>
-    <summary>Przed wysłaniem tekst i bibliografia muszą się zgadzać. Ta karta wychodzi od rękopisu, łączy cytowania z listą i wyróżnia błąd formatu, brak pozycji, nieznane pochodzenie, cytowanie z drugiej ręki oraz problem z DOI lub stronami. Nie zastępuje lektury oryginału.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の引用照合カード：手元の原稿から本文引用と参考文献表を突き合わせ、欠落・書式・出典不明・孫引き・DOIのずれを分ける</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-ja.html</id>
-    <updated>2026-12-26T07:51:15Z</updated>
-    <summary>投稿前の引用問題は、書式を整える前に、本文で述べたことと文末の文献が対応しているかを見るのが先です。このカードは、著者の手元の原稿から本文引用と参考文献表を抜き出し、一項目ずつ突き合わせて、書式の誤り、欠落項目、出典不明、孫引き、DOIやページの不一致に分けます。原稿のどこで見分け、どの原典ページに戻って確かめ、直したあと何を記録するかをまとめました。書式を整えたことを確認済みと取り違えず、引用が主張を支えているかも著者が原典で確かめるためのカードです。</summary>
-  </entry>
-  <entry>
-    <title>Tarjeta de conciliación de citas y referencias antes de enviar: del manuscrito a la lista, entrada por entrada</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-es.html</id>
-    <updated>2026-12-26T07:51:15Z</updated>
-    <summary>Antes de enviar, el texto y la lista de referencias deben coincidir. Esta tarjeta parte del manuscrito que tienes en la mano, separa citas del cuerpo y lista, las empareja y distingue formato, entradas faltantes, procedencia desconocida, citas de segunda mano y problemas de DOI o páginas. No sustituye la lectura del original ni promete superar controles.</summary>
-  </entry>
-  <entry>
-    <title>倫理審批、知情同意與試驗註冊聲明核對卡：先按研究類型列全聲明，再逐份對上批件編號</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ethics-statements-r81-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ethics-statements-r81-zh-hant.html</id>
-    <updated>2026-12-26T06:34:41Z</updated>
-    <summary>投稿系統裡的倫理聲明不止一句「已獲批准」。先按研究類型列出需要的聲明（倫理審查、知情同意、臨床試驗註冊、動物倫理、樣本來源），再逐份找到批件原件與編號，最後把聲明句與正文、投稿系統三處對齊。工具不替作者申請審批，也不承諾錄用或通過評審。</summary>
   </entry>
 </feed>
