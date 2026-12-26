@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-26T17:12:53Z</updated>
+  <updated>2026-12-26T18:17:07Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前修訂痕跡、批註與定稿狀態核對卡：先凍結檔案版本與修訂狀態，再逐處核對修訂、批註與定稿差異</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-zh-hant.html</id>
+    <updated>2026-12-26T18:17:07Z</updated>
+    <summary>同一份稿件在作者電腦裡常有三個樣子：顯示所有修訂的版本、接受部分改動後的版本、以及匯出給編輯部的定稿；批註可能還掛在已被刪掉的句子上，文件屬性裡也可能留著上一臺電腦的使用者名稱。本卡從作者手裡的稿件目前檔案與目標期刊的公開須知出發，先凍結檔案版本、修訂追蹤狀態與批註數量，再逐處核對每一處插入刪除、每條批註、文件屬性與定稿匯出檔，把差異歸為未處理修訂、錯位批註、隱藏個人資訊、失效交叉參照、雙版本不一致、轉投殘留六類，登記後只由作者決定接受、拒絕或清掉哪一處。</summary>
+  </entry>
+  <entry>
+    <title>投稿前修订痕迹、批注与定稿状态核对卡：先冻结文件版本与修订状态，再逐处核对修订、批注与定稿差异</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-zh-hans.html</id>
+    <updated>2026-12-26T18:17:07Z</updated>
+    <summary>同一份稿件在作者电脑里常有三个样子：显示所有修订的版本、接受部分改动后的版本、以及导出给编辑部的定稿；批注可能还挂在已被删掉的句子上，文档属性里也可能留着上一台电脑的用户名。本卡从作者手里的稿件当前文件与目标期刊的公开须知出发，先冻结文件版本、修订追踪状态与批注数量，再逐处核对每一处插入删除、每条批注、文档属性与定稿导出件，把差异归为未处理修订、错位批注、隐藏个人信息、失效交叉引用、双版本不一致、转投残留六类，登记后只由作者决定接受、拒绝或清掉哪一处。</summary>
+  </entry>
+  <entry>
+    <title>Карта сверки следов исправлений, примечаний и состояния чистовой версии перед отправкой: сначала зафиксировать версию файла и состояние правок, затем по месту сверить исправления, примечания и расхождения с чистовой версией</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-ru.html</id>
+    <updated>2026-12-26T18:17:07Z</updated>
+    <summary>Один и тот же текст у автора часто существует в трёх видах: версия со всеми показанными исправлениями, версия с частью принятых правок и чистовик, выгруженный для редакции; примечания могут висеть на уже удалённой фразе, а в свойствах файла остаётся имя прежнего пользователя. Карта начинается с текущего файла автора и открытых правил целевого журнала: фиксируются версия файла, режим отслеживания правок и число примечаний, затем по месту сверяются каждая вставка, удаление, изменение формата, каждое примечание, свойства файла и выгруженный чистовик. Расхождения делятся на шесть классов: непринятые правки, примечания без места, скрытые личные данные, устаревшие перекрёстные ссылки, расхождение двух версий, остатки после перехода. Что принять, отклонить или удалить, решает автор.</summary>
+  </entry>
+  <entry>
+    <title>Karta uzgodnienia śladów zmian, komentarzy i stanu wersji czystej przed zgłoszeniem: najpierw utrwalić wersję pliku i stan zmian śledzonych, potem po kolei sprawdzić zmiany, komentarze i różnice wobec wersji czystej</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-pl.html</id>
+    <updated>2026-12-26T18:17:07Z</updated>
+    <summary>Ten sam maszynopis bywa u autora w trzech postaciach: wersja ze wszystkimi pokazanymi zmianami, wersja z częścią przyjętych poprawek oraz czysta kopia wyeksportowana dla redakcji; komentarz może wisieć przy już usuniętym zdaniu, a w właściwościach pliku zostaje nazwa poprzedniego użytkownika. Karta wychodzi od bieżącego pliku autora i jawnych zasad czasopisma docelowego: utrwala wersję pliku, tryb śledzenia zmian i liczbę komentarzy, a następnie po kolei porównuje każdy wstawiony i usunięty fragment, zmianę formatowania, każdy komentarz, właściwości pliku i wyeksportowaną czystą kopię. Różnice dzieli na sześć klas: nieprzyjęte poprawki, komentarze bez miejsca, ukryte dane osobowe, nieaktualne odsyłacze, rozbieżność dwóch wersji, pozostałości po przejściu. Co przyjąć, odrzucić lub usunąć, decyduje autor.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 변경 내용 추적·메모·최종본 상태 점검 카드: 먼저 파일 판본과 추적 상태를 확정하고 변경, 메모, 최종본 차이를 한 곳씩 대조한다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-ko.html</id>
+    <updated>2026-12-26T18:17:07Z</updated>
+    <summary>같은 원고라도 저자 컴퓨터에는 모든 변경을 표시한 판본, 일부 변경만 받아들인 판본, 편집부에 내보낸 최종본 세 가지가 나란히 남습니다. 메모가 이미 지운 문장에 붙어 있거나 문서 속성에 이전 사용자 이름이 남기도 합니다. 이 카드는 저자가 가진 현재 파일과 투고 학술지의 공개 규정에서 출발해 파일 판본, 변경 추적 상태, 메모 수를 확정한 뒤 삽입·삭제·서식 변경, 각 메모, 문서 속성, 내보낸 최종본을 한 곳씩 대조합니다. 차이는 처리하지 않은 변경, 자리를 잃은 메모, 숨은 개인 정보, 끊긴 상호 참조, 두 판본 불일치, 옮긴 뒤 잔존 여섯 종류로 나누며 어디를 받아들이거나 거부하거나 지울지는 저자가 정합니다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の変更履歴・コメント・最終稿状態チェックカード：まずファイルの版と変更追跡の状態を確定し、変更箇所、コメント、最終稿との差を一箇所ずつ照合する</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/clean-copy-r103-ja.html</id>
+    <updated>2026-12-26T18:17:07Z</updated>
+    <summary>同じ原稿でも、著者の手元には変更履歴を表示した版、一部の変更だけ受け入れた版、編集部へ書き出した最終稿の三つが並びます。コメントが削除済みの文に残っていたり、文書プロパティに以前のユーザー名が残っていたりします。本カードは著者の現在のファイルと投稿先の公開規程から出発し、ファイルの版、変更追跡の状態、コメント数を確定してから、挿入・削除・書式変更、各コメント、文書プロパティ、書き出した最終稿を一箇所ずつ照合します。差は未処理の変更、位置がずれたコメント、隠れた個人情報、無効な相互参照、二つの版の不一致、転投後の残り、の六類に分け、どこを受け入れるか、拒否するか、消すかは著者が決めます。</summary>
+  </entry>
   <entry>
     <title>投稿前圖表編號與正文提及核對卡：先凍結圖表清單，再逐處核對編號順序、正文提及與圖註表註</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figtable-crossref-r101-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/journal-scope-fit-r95-zh-hant.html</id>
     <updated>2026-12-26T14:25:45Z</updated>
     <summary>稿件被退回時，常見原因不在文字品質，而在主題超出刊物範圍、稿件類型與欄目不符，或篇幅、圖表與聲明要求沒對上。本卡從作者手裡的期刊宗旨、作者須知與近期目錄出發，先唯讀留存公開依據，再在主題與讀者、研究設計與方法、稿件類型與結構、篇幅與圖表門檻、資料與倫理政策、語言與檔案格式六處逐項比對，把差距分為範圍不符、類型不符、門檻不符、政策缺口、可調整表述、需換刊六類，最後按類處置並留痕。</summary>
-  </entry>
-  <entry>
-    <title>投稿前期刊范围与稿件类型匹配核对卡：先冻结公开须知，再逐项比对差距</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/journal-scope-fit-r95-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/journal-scope-fit-r95-zh-hans.html</id>
-    <updated>2026-12-26T14:25:45Z</updated>
-    <summary>投稿被退回时，常见原因不在文字质量，而在主题超出刊物范围、稿件类型与栏目不符，或篇幅、图表与声明要求没对上。本卡从作者手里的期刊宗旨、作者须知与近期目录出发，先只读留存公开依据，再在主题与读者、研究设计与方法、稿件类型与结构、篇幅与图表门槛、数据与伦理政策、语言与文件格式六处逐项比对，把差距分为范围不符、类型不符、门槛不符、政策缺口、可调整表述、需换刊六类，最后按类处置并留痕。</summary>
-  </entry>
-  <entry>
-    <title>Карта проверки соответствия охвату журнала и типу статьи до отправки: сначала зафиксировать открытые правила, затем разобрать расхождения по пунктам</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/journal-scope-fit-r95-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/journal-scope-fit-r95-ru.html</id>
-    <updated>2026-12-26T14:25:45Z</updated>
-    <summary>Возврат рукописи чаще связан не с качеством текста, а с тем, что тема выходит за охват журнала, тип статьи не соответствует разделу или не соблюдены требования к объёму, рисункам и заявлениям. Карта начинается с открытого описания охвата, правил для авторов и содержимого последних номеров, фиксирует эти источники только для чтения и затем сверяет шесть позиций: тему и читателя, дизайн исследования и методы, тип и структуру статьи, лимиты объёма и рисунков, политику данных и этики, язык и файлы отправки. Расхождения делятся на шесть классов: несоответствие темы, несоответствие типа, несоблюдение порогов, пробел в политике, правка формулировок, смена журнала.</summary>
-  </entry>
-  <entry>
-    <title>Karta dopasowania zakresu czasopisma i typu artykułu przed zgłoszeniem: najpierw utrwalić publiczne wytyczne, potem porównać różnice punkt po punkcie</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/journal-scope-fit-r95-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/journal-scope-fit-r95-pl.html</id>
-    <updated>2026-12-26T14:25:45Z</updated>
-    <summary>Odrzucenie zgłoszenia najczęściej wynika nie z jakości tekstu, lecz z tematu wykraczającego poza zakres czasopisma, typu artykułu niezgodnego z działem albo niespełnionych wymagań dotyczących objętości, rycin i oświadczeń. Karta wychodzi od publicznego opisu zakresu, wytycznych dla autorów i spisu treści ostatnich numerów, zapisuje te źródła jako kopie tylko do odczytu, a następnie porównuje sześć obszarów: temat i odbiorcę, projekt badania i metody, typ i strukturę artykułu, limity objętości i rycin, politykę danych i etyki oraz język i pliki zgłoszenia. Różnice dzieli na sześć klas: niezgodność tematu, niezgodność typu, niespełnienie progów, lukę w polityce, korektę sformułowań i zmianę czasopisma.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 학술지 범위와 원고 유형 적합성 대조 카드: 공개 규정을 고정한 뒤 항목별로 차이를 분류한다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/journal-scope-fit-r95-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/journal-scope-fit-r95-ko.html</id>
-    <updated>2026-12-26T14:25:45Z</updated>
-    <summary>투고가 형식 반려되거나 데스크 거절될 때 원인은 문장력이 아니라 주제가 학술지 범위를 벗어났거나, 원고 유형이 게재란과 맞지 않거나, 분량·도표·선언 요건을 충족하지 못한 경우가 많습니다. 이 카드는 저자가 가진 학술지 범위 안내, 투고 규정, 최근 호 목차에서 출발해 공개 근거를 읽기 전용으로 고정한 뒤, 주제와 독자, 연구 설계와 방법, 원고 유형과 구성, 분량과 도표 기준, 데이터와 윤리 규정, 언어와 제출 파일 여섯 항목을 대조합니다. 차이는 범위 불일치, 유형 불일치, 기준 미달, 규정 결손, 표현 조정 가능, 투고처 변경 여섯 종류로 나누어 처리합니다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の学会誌範囲と原稿種別の照合カード：公開規程を固定してから差分を項目別に判定する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/journal-scope-fit-r95-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/journal-scope-fit-r95-ja.html</id>
-    <updated>2026-12-26T14:25:45Z</updated>
-    <summary>投稿が差し戻される理由は、文章の質ではなく、研究テーマが刊行範囲を外れていたり、原稿種別が欄に合わなかったり、分量・図表・声明の条件を満たしていなかったりすることが少なくありません。本カードは著者の手元にある投稿規程、刊行範囲の説明、直近の目次から出発し、公開根拠を読み取り専用で固定してから、主題と読者、研究設計と方法、原稿種別と構成、分量と図表の条件、データと倫理の規程、言語と提出ファイルの六項目を照合します。差分は範囲外、種別不一致、条件未達、規程の不足、表現調整可、投稿先変更の六類に分けて処理します。</summary>
-  </entry>
-  <entry>
-    <title>投稿後狀態追蹤與編輯部詢問記錄卡：把確認回執、狀態變化與流程詢問落在同一條證據鏈上</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/postsubmission-status-r93-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/postsubmission-status-r93-zh-hant.html</id>
-    <updated>2026-12-26T13:24:01Z</updated>
-    <summary>稿件提交之後，最容易混淆的不是寫作，而是把系統的自動收件回執當成送審，把外審進行中當成決定，或在沒有核對期刊須知時限時就發詢問。本卡從投稿確認基線出發，建一份逐條帶證據的狀態臺帳，只在期刊須知寫明的時限過去後發一封只問流程位置的簡短詢問，並把學術判斷與編輯部決定留回各自負責人。</summary>
   </entry>
 </feed>
