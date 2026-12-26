@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-26T15:15:59Z</updated>
+  <updated>2026-12-26T16:24:00Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前稿件篇幅與字數上限核算卡：先凍結期刊的計數口徑，再逐塊點算正文、摘要、參考文獻與圖表</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-zh-hant.html</id>
+    <updated>2026-12-26T16:24:00Z</updated>
+    <summary>同一篇稿子，期刊系統的字數欄、編輯部的來信與作者自己的統計往往給出三個不同的數字：摘要是否計入、參考文獻是否排除、表註與圖註算不算、補充材料是否單獨計，各自都有口徑。本卡從作者手裡的稿件檔案與目標期刊的公開須知出發，先把須知寫明的計數口徑逐條抄進口徑備註，再按正文、摘要與關鍵詞、參考文獻、表圖與圖註、補充材料與附錄、系統申報數字六處逐塊點算，把差異歸為超限、待確認口徑、計入口徑不同、重複計數、漏計文本、無須處理六類，最後按類處置並留痕（只刪改作者確認可刪的內容，不替作者改寫論點，也不估算未核對的段落）。</summary>
+  </entry>
+  <entry>
+    <title>投稿前稿件篇幅与字数上限核算卡：先冻结期刊的计数口径，再逐块点算正文、摘要、参考文献与图表</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-zh-hans.html</id>
+    <updated>2026-12-26T16:24:00Z</updated>
+    <summary>同一篇稿子，期刊系统的字数框、编辑部的来信与作者自己的统计往往给出三个不同的数字：摘要是否计入、参考文献是否排除、表注与图注算不算、补充材料是否单独计，各自都有口径。本卡从作者手里的稿件文件与目标期刊的公开须知出发，先把须知写明的计数口径逐条抄进口径备注，再按正文、摘要与关键词、参考文献、表图与图注、补充材料与附录、系统申报数字六处逐块点算，把差异归为超限、待确认口径、计入口径不同、重复计数、漏计文本、无须处理六类，最后按类处置并留痕（只删改作者确认可删的内容，不替作者改写论点，也不估算未核对的段落）。</summary>
+  </entry>
+  <entry>
+    <title>Карта подсчёта объёма и предельного числа слов перед отправкой: сначала зафиксировать правила счёта журнала, затем посчитать по блокам текст, аннотацию, литературу и таблицы</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-ru.html</id>
+    <updated>2026-12-26T16:24:00Z</updated>
+    <summary>У одной и той же рукописи поле числа слов в системе отправки, письмо редакции и собственная сводка автора нередко дают три разных числа: включается ли аннотация, исключается ли список литературы, считаются ли примечания к таблицам и рисункам, идёт ли дополнение отдельно — у каждого журнала свои правила счёта. Карта начинается с файлов рукописи автора и открытых правил целевого журнала: правила счёта выписываются в заметку построчно, затем по шести блокам — основной текст, аннотация и ключевые слова, список литературы, таблицы и подписи, дополнения и приложения, поле заявления в системе — ведётся подсчёт, а расхождения делятся на шесть классов: превышение предела, неясное правило, иной охват, двойной счёт, пропущенный текст, вмешательство не требуется.</summary>
+  </entry>
+  <entry>
+    <title>Karta rozliczenia objętości i limitu słów przed zgłoszeniem: najpierw utrwalić zasady liczenia czasopisma, potem policzyć tekst główny, streszczenie, literaturę i tabele</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-pl.html</id>
+    <updated>2026-12-26T16:24:00Z</updated>
+    <summary>Ten sam maszynopis w polu liczby słów systemu zgłoszeń, w liście redakcji i we własnym zestawieniu autora daje często trzy różne liczby: czy streszczenie się wlicza, czy spis literatury się wyłącza, czy liczy się podpisy tabel i rycin, czy materiał uzupełniający idzie osobno — każde czasopismo ma własne zasady liczenia. Karta wychodzi od plików maszynopisu autora i jawnych zasad czasopisma docelowego: zasady liczenia przepisuje się wiersz po wierszu do notatki, następnie w sześciu blokach — tekst główny, streszczenie i słowa kluczowe, spis literatury, tabele i podpisy, materiał uzupełniający i załączniki, pole oświadczenia w systemie — prowadzi się liczenie, a różnice dzieli na sześć klas: przekroczenie limitu, niejasna zasada, inny zakres, podwójne liczenie, pominięty tekst, działanie zbędne.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 원고 분량·단어 수 상한 계산 카드: 먼저 학술지의 세는 방식을 확정하고 본문·초록·참고문헌·도표를 구역별로 센다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-ko.html</id>
+    <updated>2026-12-26T16:24:00Z</updated>
+    <summary>같은 원고라도 투고 시스템의 단어 수 칸, 편집부의 서신, 저자의 자체 집계는 서로 다른 세 숫자를 내놓기 쉽습니다. 초록을 포함하는지, 참고문헌을 빼는지, 표 주석과 그림 주석을 세는지, 보충 자료를 따로 세는지에 따라 방식이 달라지기 때문입니다. 이 카드는 저자가 가진 원고 파일과 투고 학술지의 공개 규정에서 출발해 규정에 적힌 세는 방식을 항목별로 계산 메모에 옮겨 적습니다. 이어서 본문, 초록과 키워드, 참고문헌, 도표와 주석, 보충 자료와 부록, 시스템 신고 칸 여섯 구역을 나누어 세고, 차이를 상한 초과, 방식 미확인, 구역 차이, 이중 계산, 누락 계산, 조치 불필요 여섯 종류로 나누어 처리합니다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の原稿分量・語数上限の計算カード：まず投稿先の数え方を確定し、本文・抄録・参考文献・図表を区分ごとに数える</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/length-budget-r99-ja.html</id>
+    <updated>2026-12-26T16:24:00Z</updated>
+    <summary>同じ原稿でも、投稿システムの語数欄、編集部からの手紙、著者自身の集計は三つとも違う数字になることがあります。抄録を含むか、参考文献を除くか、表注や図注を数えるか、補足資料を別建てにするかで数え方は変わるからです。本カードは著者の手元の原稿ファイルと投稿先の公開規程から出発し、規程に書かれた数え方を項目ごとに計算メモへ写します。そのうえで本文、抄録とキーワード、参考文献、図表と注、補足資料と付録、システムの申告欄の六区分を区分ごとに数え、差を上限超過、数え方未確認、区分の違い、二重計上、数え漏れ、対応不要の六類に分けて処理します。</summary>
+  </entry>
   <entry>
     <title>投稿前主張、證據與局限對齊卡：先把每句結論對回表圖與原文，再談摘要措辭</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/claims-evidence-alignment-r97-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-zh-hans.html</id>
     <updated>2026-12-26T12:19:05Z</updated>
     <summary>手里已有原文与译成另一种语言的全文稿，译稿按原格式返回时，最容易漏掉的不是文采，而是段落错位、数值单位漂移、术语前后不一、引文标记改样、图表题缺项与版式丢失。本卡只教建立逐段抽检台账，把每个疑点连回冻结的原始记录，按段落编号、数值与单位、术语与缩写、引文标记与文献表、标题与图表题、版式与编码逐项核对，并在原始文件与译稿之间双向追溯；不处理双语摘要与关键词对齐、跨语种投稿材料声明一致性，也不替代正文引文与参考文献对账。</summary>
-  </entry>
-  <entry>
-    <title>Amostragem de retradução parágrafo a parágrafo de uma tradução completa: rastreabilidade bidirecional</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-pt.html</id>
-    <updated>2026-12-26T12:19:05Z</updated>
-    <summary>Com o original e uma tradução completa, devolvida no mesmo formato, o que costuma escapar é o deslocamento de parágrafos, a troca de números e unidades, os termos inconsistentes e as marcas de citação alteradas. Este cartão levanta um registro de amostragem parágrafo a parágrafo e rastreia nos dois sentidos entre original e tradução.</summary>
-  </entry>
-  <entry>
-    <title>전문 번역본 단락별 역번역 점검 카드: 동료나 교정자에게 건네기 전에 원문과 번역본을 단락 번호로 양방향 추적하기</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-ko.html</id>
-    <updated>2026-12-26T12:19:05Z</updated>
-    <summary>원문과 다른 언어의 전문 번역본이 손에 있고 원래 형식 그대로 반환된 경우, 놓치기 쉬운 것은 문장력이 아니라 단락 어긋남, 숫자와 단위의 변경, 용어와 약어의 불일치, 인용 표지의 변형, 제목과 도표 제목의 누락, 판형 손실입니다. 이 카드는 단락 번호, 숫자와 단위, 용어와 약어, 인용 표지와 참고문헌, 제목과 도표 제목, 판형과 인코딩을 항목으로 하는 점검 대장과 원문·번역본 양방향 추적 절차만 다룹니다.</summary>
-  </entry>
-  <entry>
-    <title>全文訳稿の段落別逆訳点検カード：同僚や校正者へ渡す前に原文と訳稿を段落番号で双方向にたどる</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-ja.html</id>
-    <updated>2026-12-26T12:19:05Z</updated>
-    <summary>原文と他言語への全文訳稿が手元にあり、訳稿が元の書式のまま返ってきた場面で、抜けやすいのは表現ではなく、段落のずれ、数値と単位の食い違い、用語と略語の不統一、引用標識の変化、見出し・図表題の欠落、版式の崩れです。このカードは原文と訳稿の両方を記録上固定してから段落番号、数値と単位、用語と略語、引用標識と参考文献表、見出しと図表題、版式と符号の観点で段落別点検台帳を作り、原文と訳稿の間を双方向に遡る手順だけを扱います。</summary>
-  </entry>
-  <entry>
-    <title>Échantillonnage par paragraphe d&#x27;une traduction intégrale : retraduction et traçabilité</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-fr.html</id>
-    <updated>2026-12-26T12:19:05Z</updated>
-    <summary>Avec l&#x27;original et une traduction complète renvoyée dans le même format, ce qui manque souvent est le décalage des paragraphes, la dérive des chiffres et unités, les termes inconstants et les marques altérées. Cette fiche lève un registre paragraphe par paragraphe et remonte dans les deux sens entre original et traduction.</summary>
-  </entry>
-  <entry>
-    <title>Auditoría párrafo a párrafo de una traducción completa: retraducción y trazabilidad</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/translation-backcheck-r91-es.html</id>
-    <updated>2026-12-26T12:19:05Z</updated>
-    <summary>Con el original y una traducción completa, devuelta en el mismo formato, lo que suele fallar es el desplazamiento de párrafos, la deriva de cifras y unidades, los términos inconsistentes y las marcas de cita alteradas. Esta tarjeta levanta un registro de muestreo párrafo a párrafo y rastrea en ambos sentidos entre original y traducción.</summary>
-  </entry>
-  <entry>
-    <title>期刊返修回覆信與修訂稿逐條對帳卡：從編輯決定信、審稿意見到回覆與修訂稿</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/response-letter-r89-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/response-letter-r89-zh-hant.html</id>
-    <updated>2026-12-26T11:20:55Z</updated>
-    <summary>編輯決定信、審稿意見、逐條回覆信、修訂稿與標註稿同時擺在面前時，最易出錯的不是文采，而是「回覆說已改、正文卻未動」。本卡只處理評審批註→回覆→修訂稿的逐條對應與承諾落地，有別於審稿意見分流卡與引文對帳卡：先凍結四份文件並為每條意見編號，再建立「意見編號→回覆措辭→修訂稿位置→實際改動」對帳行，區分已改、解釋未改、部分改、誤讀意見、頁碼行號失效與承諾未落地，最後二次核對留下可核查痕跡。</summary>
   </entry>
 </feed>
