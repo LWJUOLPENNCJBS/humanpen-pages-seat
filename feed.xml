@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-26T06:34:41Z</updated>
+  <updated>2026-12-26T07:51:15Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前引文對帳卡：從作者手上的文稿出發，把正文引用與參考文獻表逐條對上，分清缺條、格式錯配、來源不明、轉引與 DOI 頁碼問題</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-zh-hant.html</id>
+    <updated>2026-12-26T07:51:15Z</updated>
+    <summary>投稿前的引文問題，常常不是不會排格式，而是正文說的和文末列的對不上。本卡從作者手上的文稿出發：先抽出正文引用與參考文獻表，再逐條配對，區分格式錯誤、缺失條目、來源不明、二手引用以及 DOI 與頁碼不符；每一類都寫清在文稿裡怎麼認、回到哪裡核對、改完留下什麼紀錄。它把「對完的」和「待核的」分開寫，不把排版整齊當成核實完成，也不替作者判斷引用是否恰當；工具只做檔案層面的整理，不承諾通過檢測或錄用，也不替作者向編輯部說明文獻來歷。對帳結束後，留下的是可複查的修改依據，而不是一句「已經檢查」。</summary>
+  </entry>
+  <entry>
+    <title>投稿前引文对账卡：从作者手里的稿件出发，把正文引用与参考文献表逐条对上，分清缺条、错格式、来源不明、转引与 DOI 页码问题</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-zh-hans.html</id>
+    <updated>2026-12-26T07:51:15Z</updated>
+    <summary>投稿前的引文问题，常常不是不会排格式，而是正文说的和文末列的对不上。本卡从作者手里的稿件出发：先抽出正文引用与参考文献表，再逐条配对，区分格式错误、缺失条目、来源不明、二手引用以及 DOI 与页码不符；每一类都写清在稿件里怎么认、回到哪里核对、改完留下什么记录。它把“对完的”和“待核的”分开写，不把排版整齐当成核实完成，也不替作者判断引用是否恰当；工具只做文件层面的整理，不承诺通过检测或录用，也不替作者向编辑部说明文献来历。对账结束后，留下的是可复查的修改依据，而不是一句“已经检查”。</summary>
+  </entry>
+  <entry>
+    <title>Карта сверки цитат и списка литературы перед подачей: от рукописи к каждой позиции</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-ru.html</id>
+    <updated>2026-12-26T07:51:15Z</updated>
+    <summary>Перед подачей текст и список литературы должны совпадать. Эта карта идёт от рукописи, соединяет цитаты со списком и различает ошибку оформления, отсутствующую позицию, неизвестное происхождение, цитату из вторых рук и проблему с DOI или страницами.</summary>
+  </entry>
+  <entry>
+    <title>Karta uzgadniania cytowań i bibliografii przed wysłaniem: od rękopisu do pozycji</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-pl.html</id>
+    <updated>2026-12-26T07:51:15Z</updated>
+    <summary>Przed wysłaniem tekst i bibliografia muszą się zgadzać. Ta karta wychodzi od rękopisu, łączy cytowania z listą i wyróżnia błąd formatu, brak pozycji, nieznane pochodzenie, cytowanie z drugiej ręki oraz problem z DOI lub stronami. Nie zastępuje lektury oryginału.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の引用照合カード：手元の原稿から本文引用と参考文献表を突き合わせ、欠落・書式・出典不明・孫引き・DOIのずれを分ける</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-ja.html</id>
+    <updated>2026-12-26T07:51:15Z</updated>
+    <summary>投稿前の引用問題は、書式を整える前に、本文で述べたことと文末の文献が対応しているかを見るのが先です。このカードは、著者の手元の原稿から本文引用と参考文献表を抜き出し、一項目ずつ突き合わせて、書式の誤り、欠落項目、出典不明、孫引き、DOIやページの不一致に分けます。原稿のどこで見分け、どの原典ページに戻って確かめ、直したあと何を記録するかをまとめました。書式を整えたことを確認済みと取り違えず、引用が主張を支えているかも著者が原典で確かめるためのカードです。</summary>
+  </entry>
+  <entry>
+    <title>Tarjeta de conciliación de citas y referencias antes de enviar: del manuscrito a la lista, entrada por entrada</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-es.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-es.html</id>
+    <updated>2026-12-26T07:51:15Z</updated>
+    <summary>Antes de enviar, el texto y la lista de referencias deben coincidir. Esta tarjeta parte del manuscrito que tienes en la mano, separa citas del cuerpo y lista, las empareja y distingue formato, entradas faltantes, procedencia desconocida, citas de segunda mano y problemas de DOI o páginas. No sustituye la lectura del original ni promete superar controles.</summary>
+  </entry>
   <entry>
     <title>倫理審批、知情同意與試驗註冊聲明核對卡：先按研究類型列全聲明，再逐份對上批件編號</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ethics-statements-r81-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-zh-hans.html</id>
     <updated>2026-12-26T03:13:54Z</updated>
     <summary>期刊要求数据可用性声明、资助方要求共享计划时：先把每类材料按能不能公开定性，再逐类写出带条件的存放位置，不写索取即给这类空话。不承诺录用、通过检测或分数。</summary>
-  </entry>
-  <entry>
-    <title>Declaração de disponibilidade de dados e pacote de compartilhamento: primeiro classifique cada tipo de material, depois escreva a frase que a revista vai conferir</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-pt.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-pt.html</id>
-    <updated>2026-12-26T03:13:54Z</updated>
-    <summary>A revista exige uma declaração de disponibilidade de dados e o financiador um plano de compartilhamento: primeiro classifique cada material conforme o que pode ser divulgado e depois nomeie, para cada um, um local concreto com condições, em vez da fórmula sob demanda. Sem promessa de aceite, resultado de detecção ou nota.</summary>
-  </entry>
-  <entry>
-    <title>データ利用可能性ステートメントと共有パッケージのカード：先に各資料の区分を決め、それから投稿先が確認する一文を組み立てる</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-ja.html</id>
-    <updated>2026-12-26T03:13:54Z</updated>
-    <summary>投稿先がデータ利用可能性ステートメントを求め、資金提供機関が共有計画を求める場合：まず資料ごとに共有できるかを区分し、区分ごとに条件付きの具体的な置き場所を書きます。請求があれば対応という定型句は使いません。採択や検出結果、点数は保証しません。</summary>
-  </entry>
-  <entry>
-    <title>Dichiarazione di disponibilità dei dati e pacchetto di condivisione: prima si classifica ogni tipo di materiale, poi si scrive la frase che la rivista controllerà</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-it.html</id>
-    <updated>2026-12-26T03:13:54Z</updated>
-    <summary>La rivista chiede una dichiarazione di disponibilità dei dati e il finanziatore un piano di condivisione: prima si classifica ogni materiale in base a ciò che può essere diffuso, poi si indica per ciascuno un luogo concreto con condizioni, invece della formula su richiesta. Nessuna garanzia di accettazione, esito di rilevamento o punteggio.</summary>
-  </entry>
-  <entry>
-    <title>Déclaration de disponibilité des données et paquet de partage : d&#x27;abord classer chaque type de matériel, puis écrire la phrase que la revue vérifiera</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-fr.html</id>
-    <updated>2026-12-26T03:13:54Z</updated>
-    <summary>La revue exige une déclaration de disponibilité des données, le financeur un plan de partage : classer d&#x27;abord chaque matériel selon ce qui peut être diffusé, puis nommer pour chacun un lieu précis avec ses conditions, au lieu de la formule sur demande. Aucune promesse d&#x27;acceptation, de résultat de détection ou de note.</summary>
-  </entry>
-  <entry>
-    <title>Datenverfügbarkeitserklärung und Weitergabepaket: erst jede Materialart einordnen, dann den Satz bauen, den die Zeitschrift prüft</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-de.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-de.html</id>
-    <updated>2026-12-26T03:13:54Z</updated>
-    <summary>Die Zeitschrift verlangt eine Datenverfügbarkeitserklärung, der Förderer einen Teilungsplan: erst jede Materialart nach Freigabe einordnen, dann je Art einen konkreten Ort mit Bedingung nennen statt der Floskel auf Anfrage. Keine Zusage zu Annahme, Detektionsergebnis oder Punktzahl.</summary>
-  </entry>
-  <entry>
-    <title>双语摘要与关键词对齐卡：动手翻译之前，先把两种语言里必须一字不差的东西定下来</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/bilingual-abstract-r73-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/bilingual-abstract-r73-zh-hans.html</id>
-    <updated>2026-12-26T02:28:41Z</updated>
-    <summary>投稿期刊要求英文摘要加本地语摘要，或要求结构化摘要与固定个数的关键词时：先冻结原语摘要基线，再把数字、小标题、术语与关键词顺序逐项对齐，最后回译核对。不承诺录用、通过检测或分数。</summary>
   </entry>
 </feed>
