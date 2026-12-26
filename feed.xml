@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-26T02:28:41Z</updated>
+  <updated>2026-12-26T03:13:54Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>数据可用性声明与共享包交付卡：先给每类材料定性，再写期刊要核的那句话</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-zh-hans.html</id>
+    <updated>2026-12-26T03:13:54Z</updated>
+    <summary>期刊要求数据可用性声明、资助方要求共享计划时：先把每类材料按能不能公开定性，再逐类写出带条件的存放位置，不写索取即给这类空话。不承诺录用、通过检测或分数。</summary>
+  </entry>
+  <entry>
+    <title>Declaração de disponibilidade de dados e pacote de compartilhamento: primeiro classifique cada tipo de material, depois escreva a frase que a revista vai conferir</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-pt.html</id>
+    <updated>2026-12-26T03:13:54Z</updated>
+    <summary>A revista exige uma declaração de disponibilidade de dados e o financiador um plano de compartilhamento: primeiro classifique cada material conforme o que pode ser divulgado e depois nomeie, para cada um, um local concreto com condições, em vez da fórmula sob demanda. Sem promessa de aceite, resultado de detecção ou nota.</summary>
+  </entry>
+  <entry>
+    <title>データ利用可能性ステートメントと共有パッケージのカード：先に各資料の区分を決め、それから投稿先が確認する一文を組み立てる</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-ja.html</id>
+    <updated>2026-12-26T03:13:54Z</updated>
+    <summary>投稿先がデータ利用可能性ステートメントを求め、資金提供機関が共有計画を求める場合：まず資料ごとに共有できるかを区分し、区分ごとに条件付きの具体的な置き場所を書きます。請求があれば対応という定型句は使いません。採択や検出結果、点数は保証しません。</summary>
+  </entry>
+  <entry>
+    <title>Dichiarazione di disponibilità dei dati e pacchetto di condivisione: prima si classifica ogni tipo di materiale, poi si scrive la frase che la rivista controllerà</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-it.html</id>
+    <updated>2026-12-26T03:13:54Z</updated>
+    <summary>La rivista chiede una dichiarazione di disponibilità dei dati e il finanziatore un piano di condivisione: prima si classifica ogni materiale in base a ciò che può essere diffuso, poi si indica per ciascuno un luogo concreto con condizioni, invece della formula su richiesta. Nessuna garanzia di accettazione, esito di rilevamento o punteggio.</summary>
+  </entry>
+  <entry>
+    <title>Déclaration de disponibilité des données et paquet de partage : d&#x27;abord classer chaque type de matériel, puis écrire la phrase que la revue vérifiera</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-fr.html</id>
+    <updated>2026-12-26T03:13:54Z</updated>
+    <summary>La revue exige une déclaration de disponibilité des données, le financeur un plan de partage : classer d&#x27;abord chaque matériel selon ce qui peut être diffusé, puis nommer pour chacun un lieu précis avec ses conditions, au lieu de la formule sur demande. Aucune promesse d&#x27;acceptation, de résultat de détection ou de note.</summary>
+  </entry>
+  <entry>
+    <title>Datenverfügbarkeitserklärung und Weitergabepaket: erst jede Materialart einordnen, dann den Satz bauen, den die Zeitschrift prüft</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-de.html</id>
+    <updated>2026-12-26T03:13:54Z</updated>
+    <summary>Die Zeitschrift verlangt eine Datenverfügbarkeitserklärung, der Förderer einen Teilungsplan: erst jede Materialart nach Freigabe einordnen, dann je Art einen konkreten Ort mit Bedingung nennen statt der Floskel auf Anfrage. Keine Zusage zu Annahme, Detektionsergebnis oder Punktzahl.</summary>
+  </entry>
   <entry>
     <title>双语摘要与关键词对齐卡：动手翻译之前，先把两种语言里必须一字不差的东西定下来</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/bilingual-abstract-r73-zh-hans.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/cover-letter-r67-pt.html</id>
     <updated>2026-12-25T23:23:40Z</updated>
     <summary>Portal que pede carta, destaques, revisores e declarações: associe cada campo a um arquivo e uma versão; alegações, revisores e declarações ficam com o autor. Sem prometer aceitação nem detecção.</summary>
-  </entry>
-  <entry>
-    <title>투고 포털 첨부 서류 준비 카드: 먼저 포털 항목표를 고정하고, 저자만 서명하는 진술과 파일 층이 할 수 있는 일을 나눕니다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/cover-letter-r67-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/cover-letter-r67-ko.html</id>
-    <updated>2026-12-25T23:23:40Z</updated>
-    <summary>포털이 요구하는 커버레터, 핵심 요점, 추천 심사자, 각종 선언을 두고 각 항목을 파일과 판본에 연결하며, 새로움과 중요성 주장, 심사자 추천과 이해충돌, 선언의 사실성은 저자에게 남깁니다. 채택이나 검출 결과는 보장하지 않습니다.</summary>
-  </entry>
-  <entry>
-    <title>投稿ポータルの随附書類準備カード：先にフィールド一覧を固定し、著者だけが署名する宣言とファイル層でできる作業を分ける</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/cover-letter-r67-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/cover-letter-r67-ja.html</id>
-    <updated>2026-12-25T23:23:40Z</updated>
-    <summary>投稿ポータルが求める投稿状、ハイライト、査読者候補、各種宣言について、各フィールドをファイルと版に対応づけ、新規性の主張、査読者候補と利益相反、宣言の真実性は著者に残します。採択や検出結果は保証しません。</summary>
-  </entry>
-  <entry>
-    <title>Scheda per gli allegati richiesti dal portale di sottomissione: prima fissare l&#x27;elenco dei campi del portale, poi separare ciò che firma solo l&#x27;autore da ciò che può fare il livello file</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/cover-letter-r67-it.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/cover-letter-r67-it.html</id>
-    <updated>2026-12-25T23:23:40Z</updated>
-    <summary>Dal portale che chiede lettera di presentazione, punti salienti, revisori suggeriti e dichiarazioni: collega ogni campo a un file e a una versione, lascia all&#x27;autore le affermazioni di novità, i nomi dei revisori e i conflitti, e la veridicità delle dichiarazioni. Nessuna promessa di accettazione né di esito di rilevamento.</summary>
-  </entry>
-  <entry>
-    <title>Carte des pièces du portail de soumission : d&#x27;abord la liste des champs du portail, puis ce que seul l&#x27;auteur signe</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/cover-letter-r67-fr.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/cover-letter-r67-fr.html</id>
-    <updated>2026-12-25T23:23:40Z</updated>
-    <summary>Portail qui demande lettre, points forts, lecteurs et déclarations : reliez chaque champ à un fichier et une version ; affirmations, lecteurs et déclarations restent à l&#x27;auteur. Sans promesse d&#x27;acceptation ni de détection.</summary>
-  </entry>
-  <entry>
-    <title>Karte für die Pflichtangaben im Einreichungsportal: erst die Feldliste des Portals festhalten, dann trennen, was nur der Autor unterschreibt, und was die Dateiebene erledigen kann</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/cover-letter-r67-de.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/cover-letter-r67-de.html</id>
-    <updated>2026-12-25T23:23:40Z</updated>
-    <summary>Vom Portal, das Anschreiben, Highlights, Gutachtervorschläge und Erklärungen verlangt: Ordnen Sie jedes Feld einer Datei und einer Fassung zu und lassen Sie Aussagen zu Neuheit und Bedeutung, Gutachternamen und Interessenkonflikte sowie die Richtigkeit der Erklärungen beim Autor. Keine Zusage zu Annahme oder Detektionsergebnissen.</summary>
-  </entry>
-  <entry>
-    <title>期刊錄用後的校樣核對與返修卡：先鎖定改動範圍、權限與截止日，再把編輯查詢分流給作者確認、排版修復和文字層</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/proof-corrections-r65-zh-hant.html</id>
-    <updated>2026-12-25T21:36:38Z</updated>
-    <summary>期刊錄用後收到校樣 PDF/HTML 與編輯查詢：先鎖定校樣範圍、可改權限、截止日和編號、圖表、參考文獻、作者與基金的一致性，再將實質性修改、排版修復與僅供確認的問題分流。不承諾錄用、通過檢測或分數。</summary>
   </entry>
 </feed>
