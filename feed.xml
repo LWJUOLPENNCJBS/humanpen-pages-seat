@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-26T07:51:15Z</updated>
+  <updated>2026-12-26T09:25:10Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前數字與單位一致性對帳卡：從作者手上的稿件出發，把摘要、正文、表格、圖註與投稿信裡的每個數字對回原始數據</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-zh-hant.html</id>
+    <updated>2026-12-26T09:25:10Z</updated>
+    <summary>稿件裡的數字很少是單獨出錯的：摘要四捨五入了一次，表格換了單位，圖註又抄了舊版，讀者與審稿人看到的是彼此對不上的同一組結果。本卡從作者手上的稿件與原始數據表出發，先固定版本，再逐處做「數值→單位」配對，分清單位漂移、四捨五入、千分位與小數點、引用錯位、日期與章節號誤判五類情形；每一類都寫清在文稿裡怎麼認、回到哪份原始紀錄核對、改完留下什麼紀錄。工具只做檔案層面的整理，不代替作者確認原始數據，不承諾通過檢測或錄用，也不解釋計費機制。</summary>
+  </entry>
+  <entry>
+    <title>Ficha de conferência de números e unidades antes da submissão: do manuscrito aos dados brutos, verificar cada valor do resumo, do texto, das tabelas, das legendas e da carta de apresentação</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-pt.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-pt.html</id>
+    <updated>2026-12-26T09:25:10Z</updated>
+    <summary>Num manuscrito, os números raramente se desalinham sozinhos: o resumo arredonda, a tabela troca de unidade, a legenda copia uma versão anterior e a carta cita um rascunho ainda mais antigo. Esta ficha parte do manuscrito e da tabela de dados brutos da autoria, congela a versão e confronta valor e unidade em cada posição. Distingue deslocamento de unidade, arredondamento, troca de separador de milhar e vírgula decimal, atribuição incorreta e confusão com datas ou números de seção. Para cada classe indica como reconhecê-la no texto, qual registro original reabrir e que rastro deixar depois da correção. A ferramenta trabalha apenas com ficheiros: não certifica os dados brutos, não promete aprovação em deteção nem aceitação e não explica mecanismo de cobrança.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 숫자와 단위 일치 대조 카드: 원고에서 출발해 초록·본문·표·그림 설명·투고 편지의 모든 수치를 원본 데이터와 맞추기</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-ko.html</id>
+    <updated>2026-12-26T09:25:10Z</updated>
+    <summary>원고의 숫자는 혼자 틀리는 경우가 드뭅니다. 초록에서는 반올림하고, 표에서는 단위를 바꾸며, 그림 설명에는 이전 판을 그대로 옮기면 심사위원은 같은 결과를 서로 다르게 읽습니다. 이 카드는 저자 손안의 원고와 원본 데이터 표에서 출발해 판본을 고정한 뒤, 각 위치에서 &#x27;값→단위&#x27; 짝을 대조하고 단위 이동·반올림·천 단위 쉼표와 소수점·인용 오류·날짜와 장 번호 오판을 구분합니다. 각 유형마다 원고에서 어떻게 알아보는지, 어떤 원본 기록으로 돌아가 확인하는지, 수정 후 무엇을 남기는지 적습니다. 도구는 파일 수준의 정리만 하며 원본 데이터의 진실성을 확인하지 않고 탐지 통과나 게재를 보장하지 않으며, 요금 산정 방식도 설명하지 않습니다.</summary>
+  </entry>
+  <entry>
+    <title>Scheda di concordanza di numeri e unità prima dell&#x27;invio: dal manoscritto ai dati grezzi, verificare ogni cifra in abstract, testo, tabelle, didascalie e lettera di accompagnamento</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-it.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-it.html</id>
+    <updated>2026-12-26T09:25:10Z</updated>
+    <summary>In un manoscritto i numeri raramente si sbagliano da soli: l&#x27;abstract arrotonda, la tabella cambia unità, la didascalia riprende una versione precedente e la lettera cita una bozza ancora più vecchia. Questa scheda parte dal manoscritto e dalla tabella dei dati grezzi dell&#x27;autore, fissa la versione e confronta valore e unità in ogni posizione. Distigue scarto di unità, arrotondamento, scambio fra separatore delle migliaia e virgola decimale, attribuzione errata e confusione con date o numeri di sezione. Per ogni classe indica come riconoscerla nel testo, quale registrazione originale riaprire e quale traccia lasciare dopo la correzione. Lo strumento lavora solo sui file: non certifica i dati grezzi, non promette esiti di rilevamento o accettazione e non spiega meccanismi di fatturazione.</summary>
+  </entry>
+  <entry>
+    <title>Fiche de concordance des nombres et des unités avant soumission : du manuscrit aux données brutes, vérifier chaque chiffre du résumé, du texte, des tableaux, des légendes et de la lettre d&#x27;accompagnement</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-fr.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-fr.html</id>
+    <updated>2026-12-26T09:25:10Z</updated>
+    <summary>Dans un manuscrit, les chiffres se dérivent rarement seuls : le résumé arrondit, le tableau change d&#x27;unité, la légende recopie une version antérieure et la lettre cite un brouillon plus ancien. Cette fiche part du manuscrit et du tableau de données brutes de l&#x27;auteur, fige la version, puis confronte valeur et unité à chaque endroit. Elle distingue glissement d&#x27;unité, arrondi, inversion du séparateur de milliers et de la virgule décimale, mauvaise attribution et confusion avec une date ou un numéro de section. Pour chaque cas figurent le moyen de le repérer dans le texte, l&#x27;enregistrement original à rouvrir et la trace à conserver après correction. L&#x27;outil ne traite que des fichiers : il ne certifie pas les données brutes, ne promet ni détection ni acceptation et n&#x27;explique aucun mécanisme de facturation.</summary>
+  </entry>
+  <entry>
+    <title>Karte zur Abstimmung von Zahlen und Einheiten vor der Einreichung: vom Manuskript ausgehend jede Zahl in Abstract, Text, Tabellen, Abbildungslegenden und Anschreiben mit den Rohdaten abgleichen</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-de.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/number-unit-consistency-r85-de.html</id>
+    <updated>2026-12-26T09:25:10Z</updated>
+    <summary>Zahlen in einem Manuskript geraten selten allein aus dem Takt: das Abstract rundet, die Tabelle wechselt die Einheit, die Abbildungslegende übernimmt eine ältere Fassung, und das Anschreiben zitiert einen noch früheren Entwurf. Diese Karte beginnt beim Manuskript und bei der Rohdatentabelle der Autorin oder des Autors, friert die Fassung ein und gleicht an jeder Stelle Wert und Einheit paarweise ab. Sie unterscheidet Einheitenwechsel, Rundung, Tausendertrennzeichen und Dezimalkomma, Fehlzuordnung und Fehlinterpretation von Datums- oder Kapitelnummern. Zu jeder Klasse steht, wie sie im Text zu erkennen ist, welche Originalaufzeichnung geprüft werden muss und welcher Vermerk nach der Korrektur bleibt. Das Werkzeug ordnet nur Dateien; es bestätigt keine Rohdaten, verspricht keine Bestehens- oder Annahmequote und erklärt keinen Abrechnungsmechanismus.</summary>
+  </entry>
   <entry>
     <title>投稿前引文對帳卡：從作者手上的文稿出發，把正文引用與參考文獻表逐條對上，分清缺條、格式錯配、來源不明、轉引與 DOI 頁碼問題</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-reconcile-r83-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-byline-r77-zh-hant.html</id>
     <updated>2026-12-26T04:21:09Z</updated>
     <summary>稿子投出去前，署名順序、通訊作者、單位對應與致謝名單常在最後一刻還在改：先把首頁、投稿系統、貢獻聲明與致謝四份名單對齊，再逐人寫貢獻句。不承諾錄用、通過檢測或分數。</summary>
-  </entry>
-  <entry>
-    <title>Карточка проверки авторства, ответственного автора и благодарностей перед подачей: сначала список и порядок, потом строка о вкладе</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-byline-r77-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-byline-r77-ru.html</id>
-    <updated>2026-12-26T04:21:09Z</updated>
-    <summary>Перед подачей до последнего меняются не текст, а порядок авторов, отметка ответственного автора, номера организаций и список благодарностей. Сначала сверяются четыре списка — титульная страница, система подачи, заявление о вкладе и благодарности, — потом пишутся строки о вкладе. Приём, прохождение проверок и оценку мы не обещаем.</summary>
-  </entry>
-  <entry>
-    <title>Karta kontroli autorstwa, autora korespondencyjnego i podziękowań przed wysłaniem: najpierw lista i kolejność, potem zdanie o wkładzie</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-byline-r77-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-byline-r77-pl.html</id>
-    <updated>2026-12-26T04:21:09Z</updated>
-    <summary>Przed wysłaniem najdłużej zmienia się nie treść, a kolejność autorów, oznaczenie autora korespondencyjnego, numery afiliacji i lista podziękowań. Najpierw uzgadnia się cztery listy — stronę tytułową, system wysyłki, oświadczenie o wkładzie i podziękowania — potem pisze się zdania o wkładzie. Nie obiecujemy przyjęcia, przejścia kontroli ani punktacji.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 저자 서명·교신저자·감사의 글 점검 카드: 명단과 순서를 먼저 고정하고 기여 문장은 마지막에 씁니다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-byline-r77-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-byline-r77-ko.html</id>
-    <updated>2026-12-26T04:21:09Z</updated>
-    <summary>투고 직전까지 흔들리는 것은 본문이 아니라 저자 순서, 교신저자 표시, 소속 번호, 감사의 글 명단입니다. 원고 첫 장·투고 시스템·기여 진술·감사의 글 네 명단을 맞춘 뒤 저자별 기여를 씁니다. 채택이나 검사 통과, 점수는 보장하지 않습니다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の著者署名・責任著者・謝辞チェックカード：名簿と順番を先に固定し、貢献の一文は最後に書く</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-byline-r77-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-byline-r77-ja.html</id>
-    <updated>2026-12-26T04:21:09Z</updated>
-    <summary>投稿直前まで揺れるのは本文ではなく、著者の順番、責任著者の印、所属番号、謝辞の顔ぶれです。本文先頭・投稿システム・貢献声明・謝辞の四つの名簿をそろえてから、一人ずつ貢献を書きます。採択や検出通過、点数は保証しません。</summary>
-  </entry>
-  <entry>
-    <title>Tarjeta de control de autoría, autor de correspondencia y agradecimientos antes de enviar: fije primero la lista y el orden, y después escriba la contribución</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-byline-r77-es.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-byline-r77-es.html</id>
-    <updated>2026-12-26T04:21:09Z</updated>
-    <summary>Lo que más cambia en la última hora antes de enviar no es el texto, sino el orden de autores, la marca del autor de correspondencia, los números de filiación y la lista de agradecimientos. Primero se alinean las cuatro listas —portada, sistema de envío, declaración de contribución y agradecimientos— y después se redactan las líneas de contribución. No prometemos aceptación, superación de controles ni puntuación.</summary>
-  </entry>
-  <entry>
-    <title>数据可用性声明与共享包交付卡：先给每类材料定性，再写期刊要核的那句话</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r75-zh-hans.html</id>
-    <updated>2026-12-26T03:13:54Z</updated>
-    <summary>期刊要求数据可用性声明、资助方要求共享计划时：先把每类材料按能不能公开定性，再逐类写出带条件的存放位置，不写索取即给这类空话。不承诺录用、通过检测或分数。</summary>
   </entry>
 </feed>
