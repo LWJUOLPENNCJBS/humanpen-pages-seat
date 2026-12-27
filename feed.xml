@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-27T21:17:56Z</updated>
+  <updated>2026-12-27T22:13:39Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前圖表可讀性與無障礙核對卡：先凍結期刊須知對圖件與替代文字的要求，再把每幅圖的標註、顏色線索與圖註逐處對回</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-zh-hant.html</id>
+    <updated>2026-12-27T22:13:39Z</updated>
+    <summary>期刊對圖件的要求往往不只解析度與檔案格式：不少期刊在作者須知裡同時寫明彩色圖在灰階列印下仍須可辨讀、不能只用顏色區分資料系列、圖內字級與線寬的下限、字型須內嵌或轉外框、圖註要能脫離正文獨立讀懂，以及投稿系統裡要為每幅圖填寫替代文字。不同期刊的規定差別很大：有的只收向量圖，有的對照片類圖件另有像素下限，有的要求提供無障礙版本，有的對合併子圖的編號方式有明確規定，還有的會在須知裡寫明圖註不得重複正文的方法細節。本卡從目標期刊公開的作者須知、投稿系統的圖件欄位說明與作者手上的圖件檔案、圖註草稿出發，先凍結圖件格式、尺寸、字型、顏色與替代文字規則，再把每幅圖的圖號、座標軸與單位、直接標註、顏色或線型編碼、子圖編號與圖註逐處對回正文，最後登記缺口並留痕。哪些圖保留、如何改繪、改不改投，由作者依須知自行決定。</summary>
+  </entry>
+  <entry>
+    <title>投稿前图表可读性与无障碍核对卡：先冻结期刊须知对图件与替代文本的要求，再把每幅图的标注、颜色线索与图注逐处对回</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-zh-hans.html</id>
+    <updated>2026-12-27T22:13:39Z</updated>
+    <summary>期刊对图件的要求往往不只分辨率和文件格式：不少期刊在作者须知里同时写明彩色图在灰度打印下须仍可辨读、不能只用颜色区分数据系列、图内字号与线宽的下限、字体须嵌入或转曲、图注要能脱离正文独立读懂，以及投稿系统里要为每幅图填写替代文本。不同期刊的口径差别很大：有的只收矢量图，有的对照片类图件另有像素下限，有的要求提供无障碍版本，有的对合并子图的编号方式有明确规定，还有的会在须知里写明图注不得重复正文的方法细节。本卡从目标期刊公开的作者须知、投稿系统的图件字段说明与作者手上的图件文件、图注草稿出发，先冻结图件格式、尺寸、字体、颜色与替代文本规则，再把每幅图的图号、坐标轴与单位、直接标注、颜色或线型编码、子图编号与图注逐处对回正文，最后登记缺口并留痕。哪些图保留、如何改绘、改不改投，由作者依据须知自行决定。</summary>
+  </entry>
+  <entry>
+    <title>Карта проверки читаемости и доступности рисунков и таблиц перед подачей: сначала зафиксировать требования руководства журнала к файлам рисунков и альтернативному тексту, затем сверить подписи, цветовые подсказки и подрисуночные подписи каждого рисунка с текстом</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-ru.html</id>
+    <updated>2026-12-27T22:13:39Z</updated>
+    <summary>Требования журналов к рисункам не сводятся к разрешению и формату файла. Многие руководства для авторов одновременно указывают, что цветной рисунок должен оставаться различимым при печати в оттенках серого, что серии данных нельзя различать только по цвету, что существуют нижние пределы размера шрифта внутри рисунка и толщины линий, что шрифты нужно встроить или перевести в кривые, что подрисуночная подпись должна читаться отдельно от текста, а в системе подачи для каждого рисунка нужно заполнить альтернативный текст. Требования у журналов сильно различаются: одни принимают только векторные рисунки, другие отдельно задают нижний предел числа пикселей для фотографических изображений, третьи требуют версию для доступности, четвёртые подробно определяют нумерацию объединённых дополнительных панелей, пятые прямо запрещают повторять в подписи методические подробности из текста. Эта карта исходит из опубликованного руководства целевого журнала, пояснений к полям системы подачи, а также из имеющихся у автора файлов рисунков и черновиков подписей: сначала фиксируются правила формата, размера, шрифта, цвета и альтернативного текста, затем для каждого рисунка номер, оси и единицы измерения, прямые подписи, цветовое или штриховое кодирование, номера панелей и подпись сверяются с текстом, после чего пробелы записываются и остаётся след. Какие рисунки оставить, как их перерисовать и подавать ли рукопись, автор решает сам, опираясь на руководство.</summary>
+  </entry>
+  <entry>
+    <title>Karta sprawdzenia czytelności i dostępności rysunków oraz tabel przed zgłoszeniem: najpierw utrwalić wymagania zasad czasopisma dotyczące plików rysunków i tekstu alternatywnego, potem zestawić podpisy, wskazówki kolorystyczne i podpisy pod rysunkami z tekstem</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-pl.html</id>
+    <updated>2026-12-27T22:13:39Z</updated>
+    <summary>Wymagania czasopism dotyczące rysunków nie ograniczają się do rozdzielczości i formatu pliku. Wiele zasad dla autorów podaje równocześnie, że rysunek barwny musi pozostać rozróżnialny w druku w odcieniach szarości, że serii danych nie wolno rozróżniać wyłącznie kolorem, że obowiązują dolne granice wielkości pisma wewnątrz rysunku i grubości linii, że czcionki trzeba osadzić albo zamienić na krzywe, że podpis pod rysunkiem musi być zrozumiały bez tekstu głównego, a w systemie zgłoszeń dla każdego rysunku należy wypełnić tekst alternatywny. Zasady bardzo się różnią: jedne czasopisma przyjmują wyłącznie rysunki wektorowe, inne osobno określają dolną granicę liczby pikseli dla zdjęć, jeszcze inne wymagają wersji dostępnej, szczegółowo określają numerację połączonych paneli albo wprost zakazują powtarzania w podpisie szczegółów metod z tekstu. Karta wychodzi od opublikowanego tekstu zasad czasopisma docelowego, objaśnień pól systemu zgłoszeń oraz posiadanych przez autora plików rysunków i szkiców podpisów: najpierw utrwala się zasady formatu, rozmiaru, czcionki, koloru i tekstu alternatywnego, potem dla każdego rysunku numer, osie i jednostki, bezpośrednie podpisy, kodowanie kolorem lub typem linii, numery paneli i podpis zestawia się z tekstem, a na końcu zapisuje się luki i zostawia ślad. Które rysunki zostawić, jak je przerysować i czy zgłosić pracę, autor decyduje sam, kierując się zasadami.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 그림과 표의 판독성 및 접근성 점검 카드: 먼저 학술지 규정의 그림 파일과 대체 텍스트 요건을 고정하고, 각 그림의 표기와 색 단서, 그림 설명을 본문과 하나씩 대조하기</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-ko.html</id>
+    <updated>2026-12-27T22:13:39Z</updated>
+    <summary>학술지가 그림에 요구하는 조건은 해상도와 파일 형식만이 아닙니다. 많은 투고 규정은 컬러 그림이 회색조 인쇄에서도 읽을 수 있어야 한다는 점, 색만으로 자료 계열을 구분하지 말 것, 그림 안 글자 크기와 선 굵기의 하한, 글꼴을 파일에 넣거나 윤곽선으로 바꿀 것, 본문과 떼어 놓아도 읽히는 그림 설명, 투고 시스템에서 그림마다 대체 텍스트를 적을 것 등을 함께 정합니다. 규정은 학술지마다 크게 달라서 벡터 그림만 받는 곳, 사진 계열 그림에 별도의 픽셀 하한을 두는 곳, 접근성 판본을 요구하는 곳, 합친 하위 그림의 번호 매기는 방식을 세세히 정한 곳, 그림 설명에 본문의 방법 세부를 되풀이하지 말라고 정한 곳도 있습니다. 이 카드는 대상 학술지가 공개한 투고 규정, 투고 시스템의 그림 항목 설명, 그리고 저자가 가진 그림 파일과 그림 설명 초안에서 출발하여 그림 파일의 형식, 크기, 글꼴, 색, 대체 텍스트 규칙을 먼저 고정합니다. 그다음 각 그림의 그림 번호, 좌표축과 단위, 직접 표기, 색이나 선 모양의 부호화, 하위 그림 번호와 그림 설명을 본문과 하나씩 대조하고, 빠진 곳을 적어 흔적을 남깁니다. 어떤 그림을 남길지, 어떻게 다시 그릴지, 투고할지는 저자가 규정을 보고 스스로 정합니다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の図表の読みやすさとアクセシビリティ確認カード：まず投稿規定の図版・代替テキスト要件を固定し、各図のラベル・色の手がかり・図注を一つずつ本文と突き合わせる</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/figure-accessibility-r153-ja.html</id>
+    <updated>2026-12-27T22:13:39Z</updated>
+    <summary>学術誌が図版に求める要件は解像度やファイル形式だけではありません。多くの投稿規定は、カラー図がグレースケール印刷でも判読できること、色だけでデータ系列を区別しないこと、図内の文字サイズと線幅の下限、フォントの埋め込みまたはアウトライン化、本文から切り離しても読める図注、投稿システムで各図に代替テキストを記入することなどを併せて定めています。規定は誌ごとに大きく異なり、ベクター図のみを受け付ける誌、写真系の図に別の画素数下限を設ける誌、アクセシブル版の提出を求める誌、結合したサブ図の番号付けを細かく定める誌、図注で本文の方法の詳細を繰り返さないよう求める誌もあります。本カードは、対象誌が公開する投稿規定、投稿システムの図版項目の説明、そして著者の手元にある図版ファイルと図注の草稿から出発し、図版の形式・寸法・フォント・色・代替テキストの規則をまず固定します。そのうえで各図の図番号、座標軸と単位、直接ラベル、色や線種の符号化、サブ図の番号と図注を一つずつ本文と突き合わせ、不足を記録して痕跡を残します。どの図を残すか、どう描き直すか、投稿するかは、著者が規定に照らして自分で決めます。</summary>
+  </entry>
   <entry>
     <title>投稿前預詢問材料與編輯答覆追蹤核對卡：先凍結期刊須知裡的預詢問規則，再把每一份擬發材料與稿件逐條對回</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/presubmission-inquiry-r151-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/unpublished-source-r145-zh-hant.html</id>
     <updated>2026-12-27T16:23:11Z</updated>
     <summary>論文投稿前，稿件裡常會引用一些不在公開發行物裡的來源：尚未發表的資料、與同行的個人通信、已投稿或已錄用但尚未見刊的稿件、以及由他人受限共享的資料。期刊對這些非公開來源的規定各不相同：哪些只能寫在正文裡、哪些可以進參考文獻表、是否需要取得來源持有人的書面許可、正文裡要不要寫明日期與許可、審稿過程中看到的未刊材料能不能引用。本卡從目標期刊公開的投稿須知、作者須知與引用格式要求出發，先凍結條款原文、版本或更新日期與連結；再逐條登記稿件裡每一處非公開來源、持有人、許可記錄及其出現位置；然後逐項對回，差異歸為六類，取得許可、刪除、改寫還是替換由作者決定。</summary>
-  </entry>
-  <entry>
-    <title>投稿前未发表数据、个人通信与在印文献引用许可核对卡：先冻结目标期刊对非公开来源的引用规则，再把每条引用与许可记录逐项对回</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/unpublished-source-r145-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/unpublished-source-r145-zh-hans.html</id>
-    <updated>2026-12-27T16:23:11Z</updated>
-    <summary>论文投稿前，稿件里常会引用一些不在公开出版物里的来源：尚未发表的数据、与同行的个人通信、已投稿或已录用但尚未见刊的稿件、以及由他人受限共享的数据。期刊对这些非公开来源的规定各不相同：哪些只能写在正文里、哪些可以进参考文献表、是否需要取得来源持有人的书面许可、正文里要不要写明日期与许可、审稿过程中看到的未刊材料能不能引用。本卡从目标期刊公开的投稿须知、作者须知与引用格式要求出发，先冻结条款原文、版本或更新日期与链接；再逐条登记稿件里每一处非公开来源、持有人、许可记录及其出现位置；然后逐项对回，差异归为六类，取得许可、删除、改写还是替换由作者决定。</summary>
-  </entry>
-  <entry>
-    <title>Карта проверки перед подачей: цитирование неопубликованных данных, личных сообщений и статей в печати — сначала зафиксировать правила журнала о непубличных источниках, затем сверить каждую ссылку с записью о разрешении</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/unpublished-source-r145-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/unpublished-source-r145-ru.html</id>
-    <updated>2026-12-27T16:23:11Z</updated>
-    <summary>Перед подачей статьи в рукописи нередко встречаются ссылки на источники, которых нет в открытых изданиях: неопубликованные данные, личные сообщения коллег, рукописи, поданные или принятые, но ещё не вышедшие, а также данные, предоставленные другим лицом на ограниченных условиях. Журналы по-разному регулируют такие непубличные источники: что можно упомянуть только в тексте, что допустимо внести в список литературы, нужно ли письменное разрешение держателя источника, указывать ли в тексте дату и наличие разрешения, можно ли цитировать неопубликованные материалы, увиденные при рецензировании. Карта исходит из открытых правил подачи, инструкций для авторов и требований к оформлению ссылок целевого журнала: сначала фиксируются дословный текст пунктов, версия или дата обновления и ссылка; затем регистрируется каждый непубличный источник в рукописи с типом, держателем, записью о разрешении и местом появления; затем проводится сверка по пунктам, а расхождения сводятся к шести типам. Получить разрешение, удалить, переформулировать или заменить источник решает автор.</summary>
-  </entry>
-  <entry>
-    <title>Karta kontroli przed zgłoszeniem: cytowanie niepublikowanych danych, korespondencji prywatnej i prac w druku — najpierw zamrozić zasady czasopisma o źródłach niepublicznych, potem zestawić każdy cytat z zapisem zgody</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/unpublished-source-r145-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/unpublished-source-r145-pl.html</id>
-    <updated>2026-12-27T16:23:11Z</updated>
-    <summary>Przed zgłoszeniem artykułu w rękopisie często pojawiają się cytaty ze źródeł spoza publikacji jawnych: niepublikowane dane, korespondencja prywatna z kolegami, rękopisy zgłoszone lub przyjęte, ale jeszcze niewydane, a także dane udostępnione przez inną osobę na ograniczonych warunkach. Czasopisma różnie regulują takie źródła niepubliczne: co wolno podać tylko w tekście, co można wpisać do spisu literatury, czy potrzebna jest pisemna zgoda właściciela źródła, czy w tekście trzeba podać datę i informację o zgodzie, czy wolno cytować niepublikowane materiały widziane podczas recenzji. Karta wychodzi od jawnych zasad zgłaszania, instrukcji dla autorów i wymagań formatu cytowań docelowego czasopisma: najpierw zamraża się dosłowny tekst postanowień, wersję lub datę aktualizacji i link; następnie rejestruje się każde źródło niepubliczne w rękopisie wraz z typem, właścicielem, zapisem zgody i miejscem wystąpienia; potem zestawia się pozycja po pozycji, a rozbieżności dzieli na sześć typów. Uzyskanie zgody, usunięcie, przeformułowanie albo zamianę źródła pozostawia się autorowi.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 미발표 데이터·개인 통신·인쇄 중 문헌 인용 허가 점검 카드: 투고 대상 학술지의 비공개 출처 인용 규정을 먼저 고정하고, 각 인용과 허가 기록을 항목별로 대조한다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/unpublished-source-r145-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/unpublished-source-r145-ko.html</id>
-    <updated>2026-12-27T16:23:11Z</updated>
-    <summary>논문을 투고하기 전, 원고에는 공간행물이 아닌 출처의 인용이 섞여 있을 수 있습니다. 아직 발표되지 않은 데이터, 동료와의 개인 통신, 투고했거나 게재가 확정되었으나 아직 지면에 나오지 않은 원고, 다른 사람이 제한적으로 공유한 데이터 등입니다. 학술지는 이런 비공개 출처에 대해 본문에만 적을지, 참고문헌 목록에 넣어도 되는지, 출처 보유자의 서면 허가가 필요한지, 본문에 날짜와 허가 여부를 적어야 하는지, 심사 중에 본 미출간 자료를 인용해도 되는지를 각각 다르게 정합니다. 이 카드는 투고 대상 학술지가 공개한 투고 규정, 저자 안내, 인용 형식 요건에서 출발하여 조항 원문과 판 또는 갱신일, 링크를 먼저 고정합니다. 그다음 원고에 있는 비공개 출처를 건별로 유형, 보유자, 허가 기록, 나타난 위치까지 등록하고 항목별로 대조하여 차이를 여섯 유형으로 정리합니다. 허가를 받을지, 삭제할지, 표현을 고칠지, 다른 출처로 바꿀지는 저자가 정합니다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の未発表データ・個人通信・印刷中の文献の引用許諾チェックカード：先に投稿先ジャーナルの非公開資料に関する引用規則を凍結し、各引用と許諾記録を項目ごとに照合する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/unpublished-source-r145-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/unpublished-source-r145-ja.html</id>
-    <updated>2026-12-27T16:23:11Z</updated>
-    <summary>論文投稿の前、原稿には公刊物ではない出所からの引用が混ざることがあります。未発表データ、同僚との個人通信、投稿済みまたは採録済みでまだ紙面に載っていない原稿、他者から制限付きで共有されたデータなどです。ジャーナルはこれらの非公開資料について、本文にだけ書くのか、参考文献表に載せてよいのか、出所の保有者から書面の許諾を得る必要があるのか、本文に日付や許諾の有無を書くのか、査読中に見た未刊の資料を引用してよいのかを、それぞれ別に定めています。本カードは投稿先ジャーナルが公開する投稿規定・著者向け規定・引用書式の要求から出発し、条項原文・版または更新日・リンクを先に凍結します。そのうえで原稿にある非公開資料の一件ごとに、出所の種類、保有者、許諾記録と出現箇所を登録し、項目ごとに照合して差分を六類型に整理します。許諾を得るか、削除するか、書き換えるか、差し替えるかは著者が決めます。</summary>
-  </entry>
-  <entry>
-    <title>投稿前統計報告、樣本量與顯著性表述核對卡：先凍結目標期刊的統計報告規範，再把每項統計量的數值與表述逐項對回</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-zh-hant.html</id>
-    <updated>2026-12-27T15:15:59Z</updated>
-    <summary>論文投稿前，作者常要面對目標期刊對統計報告的一整套要求：樣本量怎麼來、用了哪些檢定、效應量與信賴區間報不報、p 值保留幾位與怎麼寫、多重比較有沒有校正、缺失資料和剔除怎麼交代、軟體與版本是否寫明。這些要求散在投稿須知、統計報告清單與各類報告規範裡，適用範圍和措辭各不相同。本卡從目標期刊公開的統計報告規範、投稿須知與表格註腳要求出發，先凍結條款原文、版本或更新日期與連結；再逐條登記稿件、表格與補充材料裡的每一項統計量、檢定名稱、樣本量、效應量、信賴區間、p 值寫法與軟體版本；然後逐項對回規範原文、本機輸出記錄與圖表註腳，差異歸為六類，重跑、改述還是補報由作者決定。</summary>
   </entry>
 </feed>
