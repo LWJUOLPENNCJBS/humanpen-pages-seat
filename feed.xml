@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-27T13:24:09Z</updated>
+  <updated>2026-12-27T14:26:27Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前檔案相容、字型嵌入與開啟性核對卡：先凍結目標期刊的檔案格式與版式規則，再把每份稿件的開啟結果逐項對回</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-zh-hant.html</id>
+    <updated>2026-12-27T14:26:27Z</updated>
+    <summary>論文投稿前後，作者常常要面對主文稿與補充材料的檔案格式、字型是否嵌入、公式與圖版能否正常顯示、跨平台開啟是否跑版等不同要求，它們的適用範圍與修改時點並不相同。本卡從目標期刊公開的投稿檔案格式說明、版式要求與投稿系統上傳提示出發，先凍結條款原文、版本或更新日期與連結；再逐條登記主文稿與補充材料的格式與副檔名、字型清單與嵌入狀態、公式與圖表顯示、跨平台與閱讀器開啟結果、壓縮檔結構與命名、投稿系統上傳後的預覽結果；然後把每一項逐條對回規則原文、本機開啟記錄與系統預覽，差異歸為格式不在允許清單、字型未嵌入或替換、公式與圖版缺字錯位、壓縮檔結構不符、跨平台跑版、系統預覽與本機不一致六類，重存、補嵌還是換格式由作者決定。</summary>
+  </entry>
+  <entry>
+    <title>投稿前文件兼容、字体嵌入与打开性核对卡：先冻结目标期刊的文件格式与版式规则，再把每份稿件的打开结果逐项对回</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-zh-hans.html</id>
+    <updated>2026-12-27T14:26:27Z</updated>
+    <summary>论文投稿前后，作者常常要面对主文稿与补充材料的文件格式、字体是否嵌入、公式与图版能否正常显示、跨平台打开是否跑版等不同要求，它们的适用范围与修改时点并不相同。本卡从目标期刊公开的投稿文件格式说明、版式要求与投稿系统上传提示出发，先冻结条款原文、版本或更新日期与链接；再逐条登记主文稿与补充材料的格式与扩展名、字体清单与嵌入状态、公式与图表显示、跨平台与阅读器打开结果、压缩包结构与命名、投稿系统上传后的预览结果；然后把每一项逐条对回规则原文、本地打开记录与系统预览，差异归为格式不在允许清单、字体未嵌入或替换、公式与图版缺字错位、压缩包结构不符、跨平台跑版、系统预览与本地不一致六类，重存、补嵌还是换格式由作者决定。</summary>
+  </entry>
+  <entry>
+    <title>Карта проверки совместимости файлов, встроенных шрифтов и открываемости перед отправкой: сначала зафиксировать правила формата журнала, затем сверить результат открытия каждого файла по пунктам</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-ru.html</id>
+    <updated>2026-12-27T14:26:27Z</updated>
+    <summary>До и после отправки статьи авторам приходится одновременно учитывать требования к формату основной рукописи и дополнительных материалов, к встроенным шрифтам, к отображению формул и иллюстраций и к сохранению вёрстки при открытии в другой среде; область применения и сроки исправления у этих требований разные. Эта карта исходит из опубликованных в журнале инструкций по форматам файлов, требований к оформлению и подсказок системы подачи. Сначала фиксируются дословный текст пунктов, версия или дата обновления и ссылка. Затем по пунктам регистрируются формат и расширение рукописи и приложений, перечень шрифтов и признак их встраивания, отображение формул и таблиц с рисунками, результат открытия в другой среде и в другом просмотрщике, структура и имена в архиве, результат предварительного просмотра после загрузки в систему. Каждый пункт сверяется с текстом правил, локальной записью об открытии и системным предпросмотром; расхождения делятся на шесть типов: формат вне разрешённого списка, шрифт не встроен или заменён, пропуск или смещение знаков в формулах и иллюстрациях, несоответствие структуры архива, смещение вёрстки в другой среде, несовпадение предпросмотра с локальным файлом. Пересохранить, встроить шрифт или сменить формат решает автор.</summary>
+  </entry>
+  <entry>
+    <title>Karta kontroli zgodności plików, osadzania czcionek i otwieralności przed zgłoszeniem: najpierw zamrozić zasady formatu czasopisma, potem zestawić wynik otwarcia każdego pliku punkt po punkcie</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-pl.html</id>
+    <updated>2026-12-27T14:26:27Z</updated>
+    <summary>Przed i po zgłoszeniu artykułu autorzy muszą jednocześnie uwzględniać wymagania wobec formatu rękopisu głównego i materiałów dodatkowych, osadzania czcionek, wyświetlania wzorów i ilustracji oraz zachowania układu po otwarciu w innym środowisku; zakres zastosowania i moment poprawki są dla tych wymagań różne. Niniejsza karta wychodzi od publicznych instrukcji czasopisma o formatach plików, wymagań edytorskich i podpowiedzi systemu zgłoszeń. Najpierw zamraża się dosłowne brzmienie zapisów, wydanie albo datę aktualizacji oraz odnośnik. Następnie punkt po punkcie rejestruje się format i rozszerzenie rękopisu oraz załączników, wykaz czcionek i stan ich osadzenia, wyświetlanie wzorów i tabel z rysunkami, wynik otwarcia w innym środowisku i w innym przeglądarce, strukturę i nazwy w archiwum oraz wynik podglądu po wysłaniu do systemu. Każdy punkt zestawia się z tekstem zasad, lokalnym zapisem otwarcia i podglądem systemowym; różnice dzielą się na sześć typów: format poza listą dopuszczonych, czcionka nieosadzona lub zastąpiona, brak znaku albo przesunięcie we wzorach i ilustracjach, niezgodna struktura archiwum, przesunięcie układu w innym środowisku, rozbieżność podglądu z plikiem lokalnym. Czy zapisać ponownie, osadzić czcionkę, czy zmienić format, rozstrzyga autor.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 파일 호환성·글꼴 포함·열림 확인 카드: 먼저 투고 대상 학술지의 형식 규정을 고정하고 각 파일의 열림 결과를 항목별로 대조한다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-ko.html</id>
+    <updated>2026-12-27T14:26:27Z</updated>
+    <summary>논문 투고 전후에는 원고와 보충자료의 파일 형식, 글꼴 포함 여부, 수식과 도판 표시, 다른 환경에서 열었을 때의 레이아웃 어긋남처럼 적용 범위와 수정 시점이 서로 다른 요구가 함께 나타납니다. 이 카드는 투고 대상 학술지가 공개한 파일 형식 안내, 편집 규정, 투고 시스템 업로드 안내에서 출발하여 먼저 조항 원문과 버전 또는 갱신일과 링크를 고정합니다. 다음으로 원고와 보충자료의 형식과 확장자, 글꼴 목록과 포함 상태, 수식과 도표 표시, 다른 환경과 뷰어에서의 열림 결과, 압축 파일 구조와 이름, 투고 시스템 업로드 후 미리보기 결과를 항목별로 등록하고 규정 원문·로컬 열림 기록·시스템 미리보기와 대조합니다. 차이는 허용 형식 목록 밖, 글꼴 미포함 또는 대체, 수식·도판 글자 누락이나 위치 어긋남, 압축 구조 불일치, 다른 환경에서의 레이아웃 어긋남, 미리보기와 로컬 불일치 여섯 가지로 분류하며, 다시 저장할지 글꼴을 포함할지 형식을 바꿀지는 저자가 결정합니다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前のファイル互換性・フォント埋め込み・開封性確認カード：まず投稿先ジャーナルの形式規定を凍結し、各ファイルの開封結果を項目ごとに照合する</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-ja.html</id>
+    <updated>2026-12-27T14:26:27Z</updated>
+    <summary>論文の投稿前後では、本文と補足資料のファイル形式、フォントの埋め込み有無、数式や図版の表示、別環境での開封時の崩れなど、適用範囲と修正時点の異なる要求が並存します。本カードは投稿先ジャーナルの公開されているファイル形式説明、組版規定、投稿システムのアップロード案内から出発し、まず条項の原文・版または更新日・リンクを凍結します。次に本文と補足資料の形式と拡張子、フォント一覧と埋め込み状態、数式と図表の表示、別環境・閲覧ソフトでの開封結果、圧縮ファイルの構成と命名、投稿システムによるプレビュー結果を項目ごとに登録し、規定原文・手元の開封記録・システムプレビューへ照合します。差分は許可形式外、フォント未埋め込みまたは置換、数式・図版の欠字や位置ずれ、圧縮構成の不適合、別環境での崩れ、プレビューと手元の不一致に分類し、保存し直すか埋め込むか形式を替えるかは著者が判断します。</summary>
+  </entry>
   <entry>
     <title>投稿前作者機構歸屬、身分標識與聯絡資訊一致性核對卡：先凍結目標期刊的作者資訊規則，再把每項歸屬與聯絡方式逐條對回</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/affiliation-id-r139-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-zh-hant.html</id>
     <updated>2026-12-27T10:23:25Z</updated>
     <summary>論文定稿前的語言改動常常來自多個管道：工具改寫、同事傳閱、母語讀者通讀或專業潤色服務，改動範圍也可能從措辭延伸到術語、圖註與結論表述。本卡從目標期刊公開投稿須知關於語言品質、潤色證明與母語審讀聲明的說明出發，先凍結規則原文、版或更新日期與連結；再逐輪登記每次文字處理的執行主體、工具與版本、處理日期、涉及章節、改動依據與保存記錄；然後把每處改動對回規則原文、定稿正文與投稿系統聲明欄，差異歸為未記錄潤色主體或版本、改動超出語言範圍而觸及數據結論或引文、術語與縮寫前後不一致、潤色與正文或圖表措辭不符、聲稱母語審讀卻無對應記錄、聲明欄與台帳不一致六類，補記、回退、統一還是重寫由作者決定。</summary>
-  </entry>
-  <entry>
-    <title>投稿前语言润色与母语审读记录核对卡：先冻结目标期刊对语言质量、润色证明与审读声明的规则，再把每一轮文字改动逐条对回</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-zh-hans.html</id>
-    <updated>2026-12-27T10:23:25Z</updated>
-    <summary>论文定稿前的语言改动常常来自多个渠道：工具改写、同事传阅、母语读者通读或专业润色服务，改动范围也可能从措辞延伸到术语、图注与结论表述。本卡从目标期刊公开投稿须知关于语言质量、润色证明与母语审读声明的说明出发，先冻结规则原文、版本或更新日期与链接；再逐轮登记每次文字处理的执行主体、工具与版本、处理日期、涉及章节、改动依据与保存记录；然后把每处改动对回规则原文、定稿正文与投稿系统声明栏，差异归为未记录润色主体或版本、改动超出语言范围而触及数据结论或引文、术语与缩写前后不一致、润色与正文或图表措辞不符、声称母语审读却无对应记录、声明栏与台账不一致六类，补记、回退、统一还是重写由作者决定。</summary>
-  </entry>
-  <entry>
-    <title>Карта сверки записей о языковой правке и чтении носителем языка перед подачей: сначала зафиксировать правила журнала о качестве языка, подтверждении правки и заявлении о чтении, затем сверить каждый раунд правок</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-ru.html</id>
-    <updated>2026-12-27T10:23:25Z</updated>
-    <summary>Правка языка перед сдачей рукописи складывается из нескольких источников: обработка инструментом, чтение коллегами, просмотр носителем языка, профессиональная редактура. Она может затронуть не только формулировки, но и термины, подписи к рисункам и таблицам, а также выражения в выводах. Эта карта начинается с открытых правил целевого журнала о качестве языка, подтверждении правки и заявлении о чтении носителем языка: сначала фиксируются текст правила, редакция или дата обновления и ссылка. Затем по каждому раунду регистрируются исполнитель, название и версия инструмента, дата, затронутые разделы, основание правки и место сохранения. После этого каждое изменение сверяется с текстом правил, окончательным вариантом рукописи и полем заявления в системе подачи; расхождения делятся на шесть классов: не указан исполнитель или версия, правка вышла за пределы языка и затронула данные, выводы или ссылки, непоследовательность терминов и сокращений, несовпадение формулировок отредактированного текста с основным текстом и таблицами, заявление о чтении носителем без подтверждающей записи, несовпадение поля заявления с реестром. Дополнить запись, откатить изменение, унифицировать или переписать решает автор.</summary>
-  </entry>
-  <entry>
-    <title>Karta weryfikacji zapisów korekty językowej i lektury przez rodzimego czytelnika przed zgłoszeniem: najpierw zamrozić zasady czasopisma o jakości języka, potwierdzeniu korekty i oświadczeniu o lekturze, potem zestawić każdą rundę zmian</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-pl.html</id>
-    <updated>2026-12-27T10:23:25Z</updated>
-    <summary>Zmiany językowe przed ostatecznym zgłoszeniem pochodzą z wielu źródeł: obróbki narzędziem, lektury współautorów, przeczytania przez rodzimego czytelnika albo profesjonalnej redakcji. Ich zakres może wyjść poza styl i objąć terminologię, podpisy do tabel i rysunków oraz sformułowanie wniosków. Ta karta zaczyna się od publicznych zasad docelowego czasopisma dotyczących jakości języka, potwierdzenia korekty i oświadczenia o lekturze przez rodzimego czytelnika: najpierw zamraża się dosłowny tekst zapisu, wydanie lub datę aktualizacji oraz odnośnik. Następnie dla każdej rundy rejestruje się wykonawcę, nazwę i wersję narzędzia, datę, objęte sekcje, podstawę zmiany oraz miejsce zapisania. Każdą zmianę zestawia się potem z tekstem zasad, ostateczną wersją maszynopisu i rubryką oświadczenia w systemie zgłoszeń; różnice dzieli się na sześć klas: brak wykonawcy lub wersji, zmiana wykraczająca poza język i dotykająca danych, wniosków lub cytowań, niespójność terminów i skrótów, niezgodność sformułowań wersji po korekcie z tekstem głównym i tabelami, deklaracja lektury rodzinnej bez zapisu potwierdzającego oraz niezgodność rubryki oświadczenia z rejestrem. Dopisanie, wycofanie, ujednolicenie albo przerobienie pozostawia się decyzji autora.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 언어 교정과 모국어 독자 검토 기록 대조 카드: 먼저 목표 저널의 언어 품질, 교정 증명, 검토 신고 규정을 고정하고 각 회차의 문장 수정을 하나씩 되맞춰라</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-ko.html</id>
-    <updated>2026-12-27T10:23:25Z</updated>
-    <summary>원고 확정 전의 언어 수정은 도구에 의한 고쳐 쓰기, 동료 열람, 모국어 독자 통독, 전문 편집 서비스처럼 여러 경로에서 나옵니다. 수정 범위는 어휘에 그치지 않고 용어, 그림 설명, 결론 표현으로 번질 수도 있습니다. 이 카드는 목표 저널의 공개 투고 규정에 있는 언어 품질, 교정 증명, 모국어 독자 검토 신고 조항에서 출발해 규정 원문과 판 또는 갱신일, 링크를 고정합니다. 다음으로 각 회차의 처리 주체, 도구 이름과 판, 처리일, 해당 장절, 수정 근거, 보관 위치를 하나씩 등록합니다. 그리고 각 수정을 규정 원문, 확정 원고 본문, 투고 시스템 신고 칸에 되맞춰 주체나 판 미기록, 언어 범위를 넘어 데이터와 결론과 인용을 바꾼 경우, 용어와 약어의 불일치, 교정본과 본문 및 도표의 표현 불일치, 모국어 검토 신고에 대한 기록 부족, 신고 칸과 대장의 불일치 여섯 가지로 분류합니다. 보태 적기, 되돌리기, 통일, 다시 쓰기는 저자가 정합니다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の言語推敲と母語読者校正の記録照合カード：まず目標ジャーナルの言語品質、推敲証明、校正申告の規程を凍結し、各回の文字修正を一件ずつ戻す</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-ja.html</id>
-    <updated>2026-12-27T10:23:25Z</updated>
-    <summary>原稿確定前の言語修正は、道具による書き換え、同僚の回覧、母語読者の通読、専門編集サービスなど複数の経路から生じます。修正範囲は言い回しにとどまらず、用語、図注、結論の表現に及ぶこともあります。本カードは目標ジャーナルの公開投稿規程にある言語品質、推敲証明、母語読者による校正申告の条文から始め、規程原文、版または更新日とリンクを凍結します。次に各回の処理について、実行主体、道具名と版、処理日、対象章節、修正根拠、保存場所を一件ずつ登録します。さらに各修正を規程原文、確定稿本文、投稿システムの申告欄へ戻し、差異を実行主体や版の未記録、言語範囲を超えたデータ・結論・引用の変更、用語と略語の不統一、推敲稿と本文・図表の表現不一致、母語読者校正の申告に対する記録欠落、申告欄と台帳の不一致の六類に分けます。補記、差し戻し、統一、書き直しは著者が決めます。</summary>
-  </entry>
-  <entry>
-    <title>投稿前生成式 AI 使用揭露要素核對卡：先凍結目標期刊與機構對生成式 AI 使用的揭露規則及其版本日期，再把每處 AI 輔助的工具、用途、影響段落與揭露句逐條對回</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/peer-review-data-r131-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/peer-review-data-r131-zh-hant.html</id>
-    <updated>2026-12-27T09:25:57Z</updated>
-    <summary>不少稿件在語言潤飾、翻譯、文獻檢索、程式碼、繪圖或資料分析中用過生成式 AI，揭露上卻只寫一句籠統的「使用了 AI 輔助語言潤飾」，或者乾脆不寫；也有作者把工具列進作者名單，或把工具給出的文獻條目、數值與引用直接抄進稿子而沒有回原文核對。期刊與機構對揭露的要求各不相同：有的要寫明工具名稱與版本、用途與受影響的章節，有的要求在方法或致謝裡寫清，有的在投稿系統單設聲明欄，還有的要求作者聲明對全文內容負全責。本卡從目標期刊公開的投稿須知與作者機構規定出發，先凍結揭露規則（須知版本、更新日期與連結，找不到明文寫「待確認」），再列揭露台帳：每次 AI 輔助的工具名與版本、用途、日期、受影響的章節或段落、核對出處；然後把稿件裡的揭露句、實際用到的段落與投稿系統的聲明欄逐條對回，把差異歸為工具名與版本缺失、用途或影響範圍寫得過窄、揭露位置不符合須知、作者責任聲明或作者名單有問題、工具輸出未回原文核對、台帳缺日期或出處六類，登記後由作者決定補寫、移位還是改寫。</summary>
   </entry>
 </feed>
