@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-27T02:33:51Z</updated>
+  <updated>2026-12-27T03:28:51Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>關鍵材料、抗體與軟體版本可識別性核對卡：先凍結每件關鍵材料的名稱、編號與版本，再把方法部分、補充材料與圖注裡的每處寫法逐處對回原始記錄</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-zh-hant.html</id>
+    <updated>2026-12-27T03:28:51Z</updated>
+    <summary>方法部分常出現「抗體（某公司）」「細胞株培養後」「使用某軟體」這類寫法：抗體沒寫克隆號或貨號，細胞株沒寫來源與傳代，質體沒寫編號，軟體只寫名稱沒寫版本，別人照著這句話買不到同一件材料，也跑不出同一版分析。期刊要求的關鍵資源表、試劑與軟體標識規定就是為堵這個缺口。本卡從目標期刊公開的投稿須知與作者手裡的試劑記錄、細胞株台帳、質體與軟體清單出發，先凍結每件關鍵材料的規範名稱、供應商、貨號、批號、克隆號、資源識別碼（如有）、版本與用途，再把方法部分、補充材料、圖注與資料可用性聲明裡的每處寫法逐處對回原始記錄，把差異歸為缺標識、貨號或批號不符、克隆號或資源識別碼缺失、細胞株來源或傳代資訊缺失、軟體版本缺失、只寫商品名或「廠商提供」六類，登記後由作者決定補寫、改正還是刪除。</summary>
+  </entry>
+  <entry>
+    <title>关键材料、抗体与软件版本可识别性核对卡：先冻结每件关键材料的名称、编号与版本，再把方法部分、补充材料与图注里的每处写法逐处对回原始记录</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-zh-hans.html</id>
+    <updated>2026-12-27T03:28:51Z</updated>
+    <summary>方法部分常出现「抗体（某公司）」「细胞系培养后」「使用某软件」这类写法：抗体没写克隆号或货号，细胞系没写来源与传代，质粒没写编号，软件只写名称没写版本，别人照着这句话买不到同一件材料，也跑不出同一版分析。期刊要求的关键资源表、试剂与软件标识规定就是为堵这个缺口。本卡从目标期刊公开的投稿须知与作者手里的试剂记录、细胞系台账、质粒与软件清单出发，先冻结每件关键材料的规范名称、供应商、货号、批号、克隆号、资源标识号（如有）、版本与用途，再把方法部分、补充材料、图注与数据可用性声明里的每处写法逐处对回原始记录，把差异归为缺标识、货号或批号不符、克隆号或资源标识号缺失、细胞系来源或传代信息缺失、软件版本缺失、只写商品名或「厂家提供」六类，登记后由作者决定补写、改正还是删除。</summary>
+  </entry>
+  <entry>
+    <title>Карта проверки идентифицируемости ключевых материалов, антител и версий программ: сначала закрепить название, номер и версию каждого материала, затем сопоставить каждое упоминание в методах, дополнениях и подписях к рисункам с первичной записью</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ru.html</id>
+    <updated>2026-12-27T03:28:51Z</updated>
+    <summary>В разделе методов часто встречаются записи вроде «антитело (некая фирма)», «клетки культивировали», «использовали программу»: у антитела не указан клон или каталожный номер, у клеточной линии — происхождение и номер пассажа, у плазмиды — номер, у программы — только название без версии. По такой записи читатель не купит тот же материал и не воспроизведёт ту же версию анализа. Требования журналов к таблице ключевых ресурсов и идентификации реагентов и программ закрывают именно этот пробел. Карта исходит из открытых правил подачи целевого журнала и имеющихся у автора записей о реагентах, реестра клеточных линий, перечня плазмид и программ. Сначала закрепляются каноническое название, поставщик, каталожный номер, номер партии, номер клона, идентификатор ресурса (если есть), версия и назначение каждого ключевого материала, затем каждое упоминание в методах, дополнениях, подписях к рисункам и заявлении о доступности данных сопоставляется с первичной записью. Расхождения делятся на шесть классов: отсутствие идентификатора, несовпадение каталожного номера или партии, отсутствие номера клона или идентификатора ресурса, отсутствие происхождения или сведений о пассаже клеточной линии, отсутствие версии программы, указание только торгового названия или «предоставлено производителем». После записи расхождений автор решает, дописать, исправить или удалить.</summary>
+  </entry>
+  <entry>
+    <title>Karta identyfikowalności kluczowych materiałów, przeciwciał i wersji oprogramowania: najpierw utrwalić nazwę, numer i wersję każdego materiału, a potem zestawić każdy zapis w metodach, materiałach uzupełniających i podpisach rysunków z zapisem źródłowym</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-pl.html</id>
+    <updated>2026-12-27T03:28:51Z</updated>
+    <summary>W metodyce często pojawiają się zapisy typu «przeciwciało (pewna firma)», «komórki hodowano», «użyto programu»: przy przeciwciele brak numeru klonu lub katalogowego, przy linii komórkowej brak pochodzenia i pasażu, przy plazmidzie brak numeru, a program podano tylko z nazwy, bez wersji. Z takiego opisu czytelnik nie kupi tego samego materiału ani nie odtworzy tej samej wersji analizy. Wymagania czasopism dotyczące tabeli kluczowych zasobów oraz identyfikacji odczynników i oprogramowania zasypują właśnie tę lukę. Karta wychodzi od jawnych wytycznych docelowego czasopisma oraz od posiadanych przez autora zapisów o odczynnikach, rejestru linii komórkowych, wykazu plazmidów i oprogramowania. Najpierw utrwala się nazwę kanoniczną, dostawcę, numer katalogowy, numer serii, numer klonu, identyfikator zasobu (jeśli jest), wersję i przeznaczenie każdego kluczowego materiału, a następnie każdy zapis w metodach, materiałach uzupełniających, podpisach rysunków i oświadczeniu o dostępności danych zestawia się z zapisem źródłowym. Rozbieżności dzieli się na sześć klas: brak identyfikatora, niezgodność numeru katalogowego lub serii, brak numeru klonu lub identyfikatora zasobu, brak pochodzenia lub informacji o pasażu linii komórkowej, brak wersji oprogramowania, wyłącznie nazwa handlowa lub «udostępnione przez producenta». Po zapisaniu rozbieżności autor decyduje, co dopisać, poprawić czy usunąć.</summary>
+  </entry>
+  <entry>
+    <title>핵심 재료·항체·소프트웨어 버전 식별성 점검 카드: 먼저 각 재료의 이름·번호·버전을 확정하고, 방법·보충 자료·그림 설명의 모든 표기를 원기록과 하나씩 대조한다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ko.html</id>
+    <updated>2026-12-27T03:28:51Z</updated>
+    <summary>방법 부분에는 &#x27;항체(어느 회사)&#x27;, &#x27;세포주를 배양한 뒤&#x27;, &#x27;어떤 소프트웨어를 사용하여&#x27; 같은 표기가 흔합니다. 항체에 클론 번호나 제품 번호가 없고, 세포주에 출처와 계대 정보가 없고, 플라스미드에 번호가 없고, 소프트웨어는 이름만 있고 버전이 없다면, 다른 사람은 같은 재료를 구할 수 없고 같은 버전의 분석도 재현할 수 없습니다. 학술지가 요구하는 핵심 자원 표와 시약·소프트웨어 식별 규정은 이 빈틈을 막기 위한 것입니다. 이 카드는 투고 학술지가 공개한 투고 규정과 저자가 가진 시약 기록, 세포주 대장, 플라스미드와 소프트웨어 목록에서 출발합니다. 먼저 각 핵심 재료의 공식 이름, 공급원, 제품 번호, 로트 번호, 클론 번호, 자원 식별자(있으면), 버전, 용도를 확정한 뒤, 방법·보충 자료·그림 설명·데이터 이용 가능성 진술의 각 표기를 원기록과 하나씩 대조하여 차이를 여섯 갈래(식별자 누락, 제품 번호나 로트 번호 불일치, 클론 번호나 자원 식별자 누락, 세포주 출처나 계대 정보 누락, 소프트웨어 버전 누락, 상품명이나 &#x27;제조사 제공&#x27;만 적은 경우)로 나눕니다. 기록한 뒤에는 보충할지, 고칠지, 삭제할지는 저자가 정합니다.</summary>
+  </entry>
+  <entry>
+    <title>重要材料・抗体・ソフトウェアの版の識別性チェックカード：まず各材料の名称・番号・版を確定し、方法・補足資料・図注のすべての記述を原記録に一つずつ照合する</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ja.html</id>
+    <updated>2026-12-27T03:28:51Z</updated>
+    <summary>方法には「抗体（某社）」「細胞株を培養した」「あるソフトウェアを用いた」といった記述がよくあります。抗体のクローン番号や製品番号がなく、細胞株の由来や継代数がなく、プラスミドの番号がなく、ソフトウェアは名称だけで版がない。この記述だけでは、同じ材料を入手できず、同じ版の解析も再現できません。学術誌が求める重要資源表や試薬・ソフトウェアの識別に関する規定は、この欠けを埋めるためのものです。本カードは、投稿先誌が公開している投稿規程と、著者が手元に持つ試薬の記録・細胞株台帳・プラスミドとソフトウェアの一覧から出発します。まず各重要材料の正式名称、供給元、製品番号、ロット番号、クローン番号、資源識別子（あれば）、版、用途を確定し、次に方法・補足資料・図注・データ利用可能性声明の各記述を原記録に一つずつ照合し、相違を六つに分類します（識別子の欠落、製品番号やロット番号の不一致、クローン番号や資源識別子の欠落、細胞株の由来や継代情報の欠落、ソフトウェアの版の欠落、商品名や「メーカー提供」だけの記述）。記録した後、書き足すか、直すか、削除するかは著者が決めます。</summary>
+  </entry>
   <entry>
     <title>投稿信要素與稿件資訊一致性核對卡：先凍結期刊須知對投稿信的規定，再把信裡每一項聲明逐處對回稿件題名頁、投稿系統與投稿歷史</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-letter-r117-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reporting-guideline-r111-zh-hant.html</id>
     <updated>2026-12-26T23:21:00Z</updated>
     <summary>臨床對照試驗、系統綜述、觀察性研究、病例報告與動物實驗，各有自己的研究報告規範：CONSORT、PRISMA、STROBE、CARE、ARRIVE，加上按研究類型細分的 COREQ、SPIRIT、TRIPOD 等。多數期刊在投稿須知裡要求作者隨稿提交對應清單，並逐條標明條目寫在正文或補充材料的哪一頁。清單條目多、編號方式與版本又常更新，容易在手改的過程中錯位。本卡從作者手裡的目標期刊公開須知、清單官方原文與稿件本身出發，先凍結適用清單的名稱、版本、條目編號與出處頁，再把每個條目逐處對到摘要、方法、結果、討論與補充材料的實際位置，把差異歸為未報告、部分報告、位置與編號不符、條目版本與所附清單不一致、只在補充材料出現、清單版本已更新六類，登記後由作者決定補寫、移動還是說明。</summary>
-  </entry>
-  <entry>
-    <title>投稿前研究报告规范清单对照卡：先冻结适用清单与版本，再把每个条目对到正文、表格与补充材料的实际位置</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reporting-guideline-r111-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reporting-guideline-r111-zh-hans.html</id>
-    <updated>2026-12-26T23:21:00Z</updated>
-    <summary>临床对照试验、系统综述、观察性研究、病例报告与动物实验，各有自己的研究报告规范：CONSORT、PRISMA、STROBE、CARE、ARRIVE，加上按研究类型细分的 COREQ、SPIRIT、TRIPOD 等。多数期刊在投稿须知里要求作者随稿提交对应清单，并逐条标明条目写在正文或补充材料的哪一页。清单条目多、编号方式与版本又常更新，容易在手改的过程中错位。本卡从作者手里的目标期刊公开须知、清单官方原文与稿件本身出发，先冻结适用清单的名称、版本、条目编号与出处页，再把每个条目逐处对到摘要、方法、结果、讨论与补充材料的实际位置，把差异归为未报告、部分报告、位置与编号不符、条目版本与所附清单不一致、只在补充材料出现、清单版本已更新六类，登记后由作者决定补写、移动还是说明。</summary>
-  </entry>
-  <entry>
-    <title>Карта сверки с чек-листом норм отчётности перед подачей: сначала зафиксируйте нужный чек-лист и версию, затем сопоставьте каждый пункт с реальным местом в тексте и дополнении</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reporting-guideline-r111-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reporting-guideline-r111-ru.html</id>
-    <updated>2026-12-26T23:21:00Z</updated>
-    <summary>У клинических испытаний, систематических обзоров, наблюдательных исследований, описаний случаев и опытов на животных есть свои нормы отчётности: CONSORT, PRISMA, STROBE, CARE, ARRIVE, а также более узкие COREQ, SPIRIT, TRIPOD. Многие журналы требуют вместе с рукописью прислать соответствующий чек-лист и для каждого пункта указать страницу в тексте или дополнении. Пунктов много, нумерация и версии обновляются, и при правке места легко смещаются. Карта исходит из открытых правил целевого журнала, официального текста чек-листа и самой рукописи. Сначала фиксируются название чек-листа, версия, номера и текст пунктов, страница источника. Затем каждый пункт по очереди сопоставляется с реальным местом в аннотации, методах, результатах, обсуждении и дополнении. Расхождения делятся на шесть классов: не указано, указано частично, место и номер не совпадают, версия приложенного чек-листа расходится с цитируемой, только в дополнении, чек-лист обновлён. После записи автор решает, дописать, перенести или пояснить.</summary>
-  </entry>
-  <entry>
-    <title>Karta porównania z listą kontrolną przed zgłoszeniem: utrwal listę i wersję, potem dopasuj każdy punkt do miejsca w tekście</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reporting-guideline-r111-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reporting-guideline-r111-pl.html</id>
-    <updated>2026-12-26T23:21:00Z</updated>
-    <summary>Badania kliniczne, przeglądy systematyczne, badania obserwacyjne i opisy przypadków mają własne normy raportowania: CONSORT, PRISMA, STROBE, CARE, ARRIVE oraz COREQ, SPIRIT, TRIPOD. Większość czasopism wymaga przy zgłoszeniu listy kontrolnej. Trzeba też wskazać przy każdym punkcie stronę w tekście lub w materiale uzupełniającym. Punktów jest wiele, a numery i wersje się zmieniają. Łatwo o przesunięcie miejsca przy poprawkach. Karta wychodzi od jawnych zasad czasopisma, oficjalnego tekstu listy i samego maszynopisu. Najpierw utrwala nazwę listy, wersję i numery punktów. Potem po kolei porównuje każdy punkt z miejscem w streszczeniu, metodach, wynikach, dyskusji i materiale uzupełniającym. Różnice dzieli na sześć klas: nie podano, podano częściowo, zły numer, inna wersja załącznika, tylko materiał uzupełniający, nowa wersja listy. Potem autor decyduje, co zrobić.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 연구 보고 규범 체크리스트 대조 카드: 해당 체크리스트와 판을 먼저 정하고 각 항목을 본문과 보충 자료의 실제 위치에 맞춘다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reporting-guideline-r111-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reporting-guideline-r111-ko.html</id>
-    <updated>2026-12-26T23:21:00Z</updated>
-    <summary>임상 시험, 체계적 문헌고찰, 관찰 연구, 증례 보고, 동물 실험에는 각각의 연구 보고 규범이 있습니다. 대표적으로 CONSORT, PRISMA, STROBE, CARE, ARRIVE 가 있고 설계에 따라 COREQ, SPIRIT, TRIPOD 도 씁니다. 많은 학술지가 투고 규정에서 해당 체크리스트 제출과 항목별 페이지 표시를 요구합니다. 항목이 많고 번호와 판도 자주 바뀌므로 고쳐 쓰는 동안 위치가 어긋나기 쉽습니다. 이 카드는 저자가 가진 투고 학술지 공개 규정, 체크리스트 공식 원문, 원고 파일에서 출발합니다. 먼저 체크리스트 이름, 판, 항목 번호, 출처 쪽을 정하고 각 항목을 초록, 방법, 결과, 고찰, 보충 자료의 실제 위치에 하나씩 대조합니다. 차이는 미기재, 일부만 기재, 위치와 번호 불일치, 첨부본과 인용 판의 차이, 보충 자료에만 기재, 판 갱신 여섯 가지로 나눠 적고, 어떻게 다룰지는 저자가 정합니다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の研究報告ガイドライン・チェックリスト照合カード：まず該当するチェックリストと版を決め、各項目を本文・表・補足資料の実際の位置に照合する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reporting-guideline-r111-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/reporting-guideline-r111-ja.html</id>
-    <updated>2026-12-26T23:21:00Z</updated>
-    <summary>臨床比較試験、システマティックレビュー、観察研究、症例報告、動物実験には、それぞれ研究報告ガイドラインがあります。CONSORT、PRISMA、STROBE、CARE、ARRIVE のほか、研究デザイン別に COREQ、SPIRIT、TRIPOD などがあります。多くの学術誌は投稿規程で、該当するチェックリストを一緒に提出し、各項目が本文か補足資料のどこに書かれているかを項目ごとに示すよう求めています。項目が多く、番号の付け方や版も更新されるため、書き直すうちに位置がずれやすくなります。本カードは、著者が持つ投稿先の公開規程、チェックリストの公式原文、原稿ファイルから出発します。まず該当チェックリストの名称・版・項目番号・出典ページを確定し、次に各項目を要旨・方法・結果・考察・補足資料の実際の位置に照合します。差は未記載、一部のみ記載、位置と番号の不一致、添付チェックリストの版と参照版の違い、補足資料にのみ記載、チェックリストの版更新の六種類に分けて記録します。追記するか、移すか、理由を書くかは著者が決めます。</summary>
-  </entry>
-  <entry>
-    <title>投稿前第三方圖表與素材授權核對卡：先凍結外部素材清單，再逐處核對原始出處、授權條件與圖注致謝</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/thirdparty-permissions-r109-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/thirdparty-permissions-r109-zh-hant.html</id>
-    <updated>2026-12-26T22:17:21Z</updated>
-    <summary>論文裡的圖片、表格與截圖，常常有一部分來自別的出版物、機構網站或公開圖庫：引自他人論文的示意圖、改編自綜述的流程圖、政府機構的統計地圖、圖庫裡的照片。多數期刊要求作者在投稿時確認已取得這些素材的再使用授權，並在圖注裡寫明出處與授權；有些期刊只在錄用後才收憑證，有些則要求隨投稿上傳。本卡從作者手裡的原始期刊頁面、授權頁、授權回執與目標期刊的公開須知出發，先凍結外部素材清單（每件圖的出處、著作權行、授權名稱與版本、是否改動、授權狀態與憑證編號），再逐處核對目標期刊須知、原刊著作權歸屬、授權條件、申請憑證、圖注標示與作者自家已發表圖六處，把差異歸為授權不明、授權與用途不符、改編未獲允許、憑證缺失、圖注漏標改動、自家已發表圖未辦授權六類，登記後由作者決定替換、申請還是改畫。</summary>
   </entry>
 </feed>
