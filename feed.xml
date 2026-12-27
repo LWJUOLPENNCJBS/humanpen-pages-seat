@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-27T07:21:55Z</updated>
+  <updated>2026-12-27T08:13:48Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前生成式 AI 使用揭露要素核對卡：先凍結目標期刊與機構對生成式 AI 使用的揭露規則及其版本日期，再把每處 AI 輔助的工具、用途、影響段落與揭露句逐條對回</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-zh-hant.html</id>
+    <updated>2026-12-27T08:13:48Z</updated>
+    <summary>不少稿件在語言潤飾、翻譯、文獻檢索、程式碼、繪圖或資料分析中用過生成式 AI，揭露上卻只寫一句籠統的「使用了 AI 輔助語言潤飾」，或者乾脆不寫；也有作者把工具列進作者名單，或把工具給出的文獻條目、數值與引用直接抄進稿子而沒有回原文核對。期刊與機構對揭露的要求各不相同：有的要寫明工具名稱與版本、用途與受影響的章節，有的要求在方法或致謝裡寫清，有的在投稿系統單設聲明欄，還有的要求作者聲明對全文內容負全責。本卡從目標期刊公開的投稿須知與作者機構規定出發，先凍結揭露規則（須知版本、更新日期與連結，找不到明文寫「待確認」），再列揭露台帳：每次 AI 輔助的工具名與版本、用途、日期、受影響的章節或段落、核對出處；然後把稿件裡的揭露句、實際用到的段落與投稿系統的聲明欄逐條對回，把差異歸為工具名與版本缺失、用途或影響範圍寫得過窄、揭露位置不符合須知、作者責任聲明或作者名單有問題、工具輸出未回原文核對、台帳缺日期或出處六類，登記後由作者決定補寫、移位還是改寫。</summary>
+  </entry>
+  <entry>
+    <title>投稿前生成式 AI 使用披露要素核对卡：先冻结目标期刊与机构对生成式 AI 使用的披露规则及其版本日期，再把每处 AI 辅助的工具、用途、影响段落与披露句逐条对回</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-zh-hans.html</id>
+    <updated>2026-12-27T08:13:48Z</updated>
+    <summary>不少稿件在语言润色、翻译、文献检索、代码、作图或数据分析中用过生成式 AI，披露上却只写一句笼统的「使用了 AI 辅助语言润色」，或者干脆不写；也有作者把工具列进作者名单，或把工具给出的文献条目、数值与引用直接抄进稿子而没有回原文核对。期刊与机构对披露的要求各不相同：有的要写明工具名称与版本、用途与受影响的章节，有的要求在方法或致谢里写清，有的在投稿系统单设声明栏，还有的要求作者声明对全文内容负全责。本卡从目标期刊公开的投稿须知与作者机构规定出发，先冻结披露规则（须知版本、更新日期与链接，找不到明文写「待确认」），再列披露台账：每次 AI 辅助的工具名与版本、用途、日期、受影响的章节或段落、核对出处；然后把稿件里的披露句、实际用到的段落与投稿系统的声明栏逐条对回，把差异归为工具名与版本缺失、用途或影响范围写得过窄、披露位置不符合须知、作者责任声明或作者名单有问题、工具输出未回原文核对、台账缺日期或出处六类，登记后由作者决定补写、移位还是改写。</summary>
+  </entry>
+  <entry>
+    <title>Карта сверки списка загружаемых файлов и обозначений версий перед подачей: сначала зафиксировать обязательные файлы, форматы и правила имён в портале журнала, затем сверить каждый файл с полем загрузки и окончательным вариантом</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ru.html</id>
+    <updated>2026-12-27T08:13:48Z</updated>
+    <summary>Перед отправкой к крайнему сроку часто обнаруживается, что загружен вариант рукописи до правок, что файлы рисунков не совпадают с номерами в тексте, что в имени дополнительного материала остались имя автора и организация, из-за чего следить анонимность невозможно. Бывает, что один и тот же файл в разных версиях загружают дважды, а требуемый порталом файл заявления оставляют в локальной папке. Карта начинается с открытых правил журнала и полей загрузки портала: сначала фиксируются категории обязательных файлов, допустимые форматы, правила имён и обозначения версии, затем составляется список (категория, имя, формат, пометка версии, место в тексте, источник проверки). Каждый файл сверяется с полем загрузки, перекрёстными ссылками окончательного варианта и подтверждением приёма портала; расхождения делятся на шесть типов: неверное поле, недопустимый формат или невозможность редактирования, несогласованная пометка версии, следы личности при анонимном рецензировании, ссылка в тексте на устаревший номер, отсутствие или дублирование файла. Переименовать, выгрузить заново, заменить или снять файл решает автор.</summary>
+  </entry>
+  <entry>
+    <title>Karta zestawienia wykazu plików do przesłania i oznaczeń wersji przed zgłoszeniem: najpierw zamrozić wymagane pliki, formaty i zasady nazewnictwa w portalu czasopisma, potem zestawić każdy plik z polem przesyłania i wersją ostateczną</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-pl.html</id>
+    <updated>2026-12-27T08:13:48Z</updated>
+    <summary>Tuż przed wysyłką zdarza się, że w portalu leży wersja rękopisu sprzed poprawek, pliki rysunków nie zgadzają się z numerami w tekście, a w nazwie materiału uzupełniającego zostało nazwisko autora albo afiliacja, czego nie da się ukryć przy recenzji anonimowej. Zdarzają się też powtórne przesłania tego samego pliku w różnych wersjach oraz brak wymaganego oświadczenia, które zostało w lokalnym folderze. Karta wychodzi od jawnych wytycznych czasopisma i pól przesyłania portalu: najpierw zamraża kategorie plików obowiązkowych, dopuszczalne formaty oraz zasady nazw i oznaczenia wersji, a potem tworzy wykaz (kategoria, nazwa, format, oznaczenie wersji, miejsce w tekście, źródło sprawdzenia). Każdy plik zestawia się z polem przesyłania, odwołaniami w wersji ostatecznej i potwierdzeniem przyjęcia; rozbieżności dzieli się na sześć typów: niewłaściwe pole, niezgodny format lub brak możliwości edycji, niespójne oznaczenie wersji, ślady tożsamości przy recenzji anonimowej, odwołanie w tekście do starego numeru, brak lub powtórzenie pliku. Czy zmienić nazwę, wyeksportować ponownie, zastąpić czy wycofać plik, decyduje autor.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 업로드 파일 목록과 버전 이름 대조 카드: 먼저 목표 저널 투고 시스템의 필수 파일과 형식, 이름 규칙을 고정한 뒤 각 파일을 업로드 칸과 확정본에 하나씩 되맞춥니다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ko.html</id>
+    <updated>2026-12-27T08:13:48Z</updated>
+    <summary>마감 직전에 올릴 때 원고가 수정 전 판본이었거나, 그림 파일과 본문의 그림 번호가 어긋나거나, 보충 자료 파일 이름에 저자 이름과 소속이 남아 익명 심사에서 가리지 못하는 경우가 자주 있습니다. 같은 파일의 다른 판본을 중복 업로드하거나 투고 시스템이 요구하는 서명 서류를 로컬 폴더에 두고 오는 일도 있습니다. 이 카드는 목표 저널의 공개 투고 규정과 시스템의 업로드 칸에서 출발해 필수 파일 종류, 허용 형식, 파일 이름과 버전 표기 규칙을 먼저 고정하고, 업로드 목록(종류, 파일 이름, 형식, 버전 표기, 본문 대응 위치, 확인 근거)을 만듭니다. 그런 다음 목록의 각 파일을 업로드 칸, 확정본의 상호 참조, 시스템 접수 확인서에 하나씩 되맞춰 칸 불일치, 형식이나 편집 가능성 부적합, 버전 표기 불일치, 익명 심사 정보 노출, 본문 참조가 옛 번호를 가리킴, 목록 누락이나 중복 여섯 갈래로 기록합니다. 이름을 바꿀지, 다시 내보낼지, 교체할지, 내릴지는 저자가 정합니다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前提出ファイル一覧と版名付け照合カード：まず目標ジャーナル投稿システムの必須ファイル、形式、命名規則を凍結し、各ファイルを提出欄と確定稿へ一件ずつ戻す</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ja.html</id>
+    <updated>2026-12-27T08:13:48Z</updated>
+    <summary>締め切り直前の提出で、本文より前の版の原稿を上げていた、図ファイルと本文の図番号が合わない、補足資料のファイル名に著者名や所属が残って匿名審査で伏せられない、といった状態が起きがちです。同じファイルの別版を重複して上げたり、投稿システムが求める声明書を手元のフォルダに置き忘れたりすることもあります。本カードは目標ジャーナルの公開投稿規程と投稿システムの提出欄から出発し、必須ファイルの種類、受け付けられる形式、ファイル名と版表示の規則を先に凍結してから、提出一覧（種類、ファイル名、形式、版表示、本文の対応箇所、確認元）を作ります。そして一覧の各ファイルを提出欄、確定稿の相互参照、システムの受付記録へ一件ずつ戻し、欄違い、形式や編集可能性の不適合、版表示の不一致、匿名審査情報の残存、本文参照が古い番号を指す、一覧の欠落や重複の六類に分けて記録します。改名し直すか、書き直して出力するか、差し替えるか、取り下げるかは著者が決めます。</summary>
+  </entry>
   <entry>
     <title>投稿前生成式 AI 使用揭露要素核對卡：先凍結目標期刊與機構對生成式 AI 使用的揭露規則及其版本日期，再把每處 AI 輔助的工具、用途、影響段落與揭露句逐條對回</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/contributor-roles-r121-zh-hant.html</id>
     <updated>2026-12-27T04:22:57Z</updated>
     <summary>多作者稿件最常見的退修意見之一，是貢獻聲明對不上：有的作者只在投稿系統裡勾了角色，稿件正文卻沒有聲明；有的聲明把同一項工作寫給了兩位作者卻看不出誰真做了；有的作者在稿件裡列了名字，貢獻清單裡卻沒有他。期刊要求按貢獻者角色逐項列出每位作者做了什麼，並讓稿件聲明與投稿系統錄入逐人對得上。本卡從目標期刊公開的投稿須知與作者書面確認過的分工記錄出發，先凍結每位作者的規範姓名、署名順序、登記編號（如有）與所認領的貢獻角色，再把稿件聲明段、題名頁、致謝與投稿系統錄入頁裡的每處寫法逐處對回，把差異歸為漏列作者、多列已退出作者、角色錯配、角色重複認領、先後順序或姓名寫法不符、聲明位置或措辭不合須知六類，登記後由作者決定改正、補寫還是撤回認領。</summary>
-  </entry>
-  <entry>
-    <title>投稿前作者贡献角色分配与逐作者声明核对卡：先冻结每位作者的贡献角色与署名信息，再把稿件声明、投稿系统录入与致谢里的写法逐处对回</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/contributor-roles-r121-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/contributor-roles-r121-zh-hans.html</id>
-    <updated>2026-12-27T04:22:57Z</updated>
-    <summary>多作者稿件最常见的退修意见之一，是贡献声明对不上：有的作者只在投稿系统里勾了角色，稿件正文却没有声明；有的声明把同一项工作写给了两位作者却看不出谁真做了；有的作者在稿件里列了名字，贡献清单里却没有他。期刊要求按贡献者角色逐项列出每位作者做了什么，并让稿件声明与投稿系统录入逐人对得上。本卡从目标期刊公开的投稿须知与作者书面确认过的分工记录出发，先冻结每位作者的规范姓名、署名顺序、登记编号（如有）与所认领的贡献角色，再把稿件声明段、题名页、致谢与投稿系统录入页里的每处写法逐处对回，把差异归为漏列作者、多列已退出作者、角色错配、角色重复认领、先后顺序或姓名写法不符、声明位置或措辞不合须知六类，登记后由作者决定改正、补写还是撤回认领。</summary>
-  </entry>
-  <entry>
-    <title>Карточка сверки распределения ролей вклада авторов и поавторских заявлений перед подачей: сначала зафиксировать роль вклада и подписные данные каждого автора, затем поочерёдно сверить формулировки в заявлении, во вводе в системе подачи и в благодарностях</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/contributor-roles-r121-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/contributor-roles-r121-ru.html</id>
-    <updated>2026-12-27T04:22:57Z</updated>
-    <summary>Одно из самых частых замечаний к рукописи с несколькими авторами — заявление о вкладе не сходится само с собой: кто-то отметил роль только в системе подачи, а в тексте заявления нет; в заявлении одну работу приписали двум авторам, и непонятно, кто её действительно выполнил; автор указан на титульном листе, но в перечне вклада его нет. Журналы требуют перечислить по ролям вклада, что сделал каждый автор, и добиться поавторного совпадения заявления в тексте с вводом в системе подачи. Карточка исходит из открытых правил журнала и письменно подтверждённого авторами распределения работ: сначала фиксируются нормативное написание имени, порядок подписей, регистрационный номер (если есть) и принятая роль вклада каждого автора, затем поочерёдно сверяются формулировки в заявлении о вкладе, на титульном листе, в благодарностях и на экране ввода в системе подачи; расхождения делятся на шесть видов — пропущенный автор, оставшийся автор, выбывший из подписей, несовпадение роли, повторное заявление одной роли, несовпадение порядка или написания имени, несоответствие места или формулировки заявления правилам, — после записи автор сам решает, исправить, дописать или отозвать заявление.</summary>
-  </entry>
-  <entry>
-    <title>Karta uzgodnienia ról wkładu autorów i oświadczeń dla każdego autora przed zgłoszeniem: najpierw ustal rolę wkładu i dane podpisowe każdego autora, potem po kolei porównaj sformułowania w oświadczeniu, we wpisie w systemie zgłoszeń i w podziękowaniach</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/contributor-roles-r121-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/contributor-roles-r121-pl.html</id>
-    <updated>2026-12-27T04:22:57Z</updated>
-    <summary>Jedną z najczęstszych uwag do maszynopisu z wieloma autorami jest to, że oświadczenie o wkładzie nie zgadza się samo ze sobą: ktoś zaznaczył rolę tylko w systemie zgłoszeń, a w tekście oświadczenia jej nie ma; w oświadczeniu jedną pracę przypisano dwóm autorom i nie widać, kto ją naprawdę wykonał; autor figuruje na stronie tytułowej, ale brak go na liście wkładu. Czasopisma wymagają wymienienia rolami wkładu, co zrobił każdy autor, oraz zgodności oświadczenia w tekście z wpisem w systemie zgłoszeń dla każdego autora. Karta wychodzi od jawnych wytycznych czasopisma i od pisemnie potwierdzonego przez autorów podziału prac: najpierw ustala się pisownię nazwiska, kolejność podpisów, numer rejestracyjny (jeśli jest) i przyjętą rolę wkładu każdego autora, potem po kolei porównuje sformułowania w oświadczeniu o wkładzie, na stronie tytułowej, w podziękowaniach i na ekranie wpisu w systemie zgłoszeń; różnice dzieli się na sześć rodzajów — pominięty autor, pozostawiony autor wycofany z podpisów, niezgodna rola, powtórne zgłoszenie roli, niezgodna kolejność lub pisownia nazwiska, niezgodne z wytycznymi miejsce lub brzmienie oświadczenia — a po zapisaniu autor sam decyduje, poprawić, dopisać czy wycofać zgłoszenie.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 저자 기여 역할 배분과 저자별 진술 점검 카드: 먼저 저자마다의 기여 역할과 서명 정보를 확정한 뒤 본문의 기여 진술, 투고 시스템 입력, 사사의 문구를 하나씩 대조합니다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/contributor-roles-r121-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/contributor-roles-r121-ko.html</id>
-    <updated>2026-12-27T04:22:57Z</updated>
-    <summary>저자가 여럿인 원고에서 가장 흔한 수정 요구 중 하나는 기여 진술이 서로 맞지 않는다는 것입니다. 투고 시스템에서만 역할에 표시를 하고 본문에는 진술이 없는 경우, 같은 작업을 두 저자에게 적어 누가 실제로 했는지 알 수 없는 경우, 본문에는 이름이 있는데 기여 목록에는 그 저자가 없는 경우가 그렇습니다. 학술지는 기여 역할별로 각 저자가 무엇을 했는지 항목별로 적고 본문 진술과 투고 시스템 입력이 저자별로 일치하도록 요구합니다. 이 카드는 투고 대상 학술지의 공개 투고 규정과 저자가 서면으로 확인한 분담 기록에서 출발하여, 먼저 저자마다의 표준 이름 표기, 서명 순서, 등록 번호(있으면), 맡은 기여 역할을 확정하고 다음으로 본문의 기여 진술, 표제지, 사사, 투고 시스템 입력 화면의 문구를 하나씩 대조하여 차이를 저자 누락, 서명에서 빠진 저자의 잔존, 역할 불일치, 역할 중복 신고, 순서나 이름 표기 불일치, 진술 위치나 표현이 규정에 맞지 않음의 여섯 가지로 나누어 기록하며, 고칠지 보탤지 신고를 거둘지는 저자가 정합니다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の著者貢献ロール分担と著者別声明の照合カード：まず各著者の貢献ロールと署名情報を確定し、本文の声明・投稿システムの入力・謝辞の書き方を一つずつ突き合わせる</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/contributor-roles-r121-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/contributor-roles-r121-ja.html</id>
-    <updated>2026-12-27T04:22:57Z</updated>
-    <summary>複数著者の原稿でよく返ってくる指摘の一つが、貢献声明の食い違いです。投稿システムでロールに印を付けたのに本文に声明がない、同じ作業を二人の著者に書いたが誰が実際に行ったのか読めない、本文に名前があるのに貢献一覧にその著者がいない、といったずれです。学術誌は貢献者ロールごとに各著者の担当を項目立てして示し、本文の声明と投稿システムの入力が著者ごとに一致するよう求めています。本カードは投稿先の公開投稿規程と著者が書面で確認した分担記録から出発し、まず各著者の正式表記の氏名、署名順、登録番号（あれば）、引き受けた貢献ロールを確定し、次に本文の貢献声明、タイトルページ、謝辞、投稿システム入力画面の書き方を一つずつ突き合わせ、ずれを著者の記載漏れ、署名を外れた著者の残存、ロールの食い違い、ロールの重複申告、順序や氏名表記の不一致、声明の位置や言い回しが規程に合わないの六つに分類して記録し、直すか書き足すか申告を取り下げるかは著者が決めます。</summary>
-  </entry>
-  <entry>
-    <title>關鍵材料、抗體與軟體版本可識別性核對卡：先凍結每件關鍵材料的名稱、編號與版本，再把方法部分、補充材料與圖注裡的每處寫法逐處對回原始記錄</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-zh-hant.html</id>
-    <updated>2026-12-27T03:28:51Z</updated>
-    <summary>方法部分常出現「抗體（某公司）」「細胞株培養後」「使用某軟體」這類寫法：抗體沒寫克隆號或貨號，細胞株沒寫來源與傳代，質體沒寫編號，軟體只寫名稱沒寫版本，別人照著這句話買不到同一件材料，也跑不出同一版分析。期刊要求的關鍵資源表、試劑與軟體標識規定就是為堵這個缺口。本卡從目標期刊公開的投稿須知與作者手裡的試劑記錄、細胞株台帳、質體與軟體清單出發，先凍結每件關鍵材料的規範名稱、供應商、貨號、批號、克隆號、資源識別碼（如有）、版本與用途，再把方法部分、補充材料、圖注與資料可用性聲明裡的每處寫法逐處對回原始記錄，把差異歸為缺標識、貨號或批號不符、克隆號或資源識別碼缺失、細胞株來源或傳代資訊缺失、軟體版本缺失、只寫商品名或「廠商提供」六類，登記後由作者決定補寫、改正還是刪除。</summary>
   </entry>
 </feed>
