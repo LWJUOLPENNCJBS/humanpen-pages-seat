@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>投稿前の統計報告・サンプルサイズ・有意性表現の確認カード：まず投稿先ジャーナルの統計報告規定を凍結し、各統計量の数値と表現を項目ごとに照合する</title>
+<meta name="description" content="論文の投稿前、著者は投稿先ジャーナルが求める統計報告の一連の要件に向き合うことになります。サンプルサイズをどう決めたか、どの検定を用いたか、効果量と信頼区間を示したか、p 値の桁数と書き方、多重比較の補正の有無、欠測データと除外の説明、ソフトウェアとバージョンの明記など、適用範囲も言い回しも異なります。本カードは投稿先ジャーナルが公開する統計報告規定、投稿要項、表の脚注の要件から出発し、条項の原文・版または更新日・リンクをまず凍結します。次に本文・各表・補足資料にある統計量、検定名、サンプルサイズ、効果量、信頼区間、p 値の書き方、ソフトウェアの版を項目ごとに登録し、規定原文・手元の出力記録・図表の脚注へ照合します。差分は六つに分類し、再解析するか、表現を改めるか、追記するかは著者が判断します。">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-ja.html">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="zh-Hans" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-zh-hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-zh-hant.html">
+<link rel="alternate" hreflang="ja" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-ja.html">
+<link rel="alternate" hreflang="ko" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-ko.html">
+<link rel="alternate" hreflang="ru" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-ru.html">
+<link rel="alternate" hreflang="pl" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-pl.html">
+<link rel="alternate" hreflang="x-default" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/index.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="投稿前の統計報告・サンプルサイズ・有意性表現の確認カード：まず投稿先ジャーナルの統計報告規定を凍結し、各統計量の数値と表現を項目ごとに照合する">
+<meta property="og:description" content="論文の投稿前、著者は投稿先ジャーナルが求める統計報告の一連の要件に向き合うことになります。サンプルサイズをどう決めたか、どの検定を用いたか、効果量と信頼区間を示したか、p 値の桁数と書き方、多重比較の補正の有無、欠測データと除外の説明、ソフトウェアとバージョンの明記など、適用範囲も言い回しも異なります。本カードは投稿先ジャーナルが公開する統計報告規定、投稿要項、表の脚注の要件から出発し、条項の原文・版または更新日・リンクをまず凍結します。次に本文・各表・補足資料にある統計量、検定名、サンプルサイズ、効果量、信頼区間、p 値の書き方、ソフトウェアの版を項目ごとに登録し、規定原文・手元の出力記録・図表の脚注へ照合します。差分は六つに分類し、再解析するか、表現を改めるか、追記するかは著者が判断します。">
+<meta property="og:url" content="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-ja.html">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-ja.html#article", "headline": "投稿前の統計報告・サンプルサイズ・有意性表現の確認カード：まず投稿先ジャーナルの統計報告規定を凍結し、各統計量の数値と表現を項目ごとに照合する", "description": "論文の投稿前、著者は投稿先ジャーナルが求める統計報告の一連の要件に向き合うことになります。サンプルサイズをどう決めたか、どの検定を用いたか、効果量と信頼区間を示したか、p 値の桁数と書き方、多重比較の補正の有無、欠測データと除外の説明、ソフトウェアとバージョンの明記など、適用範囲も言い回しも異なります。本カードは投稿先ジャーナルが公開する統計報告規定、投稿要項、表の脚注の要件から出発し、条項の原文・版または更新日・リンクをまず凍結します。次に本文・各表・補足資料にある統計量、検定名、サンプルサイズ、効果量、信頼区間、p 値の書き方、ソフトウェアの版を項目ごとに登録し、規定原文・手元の出力記録・図表の脚注へ照合します。差分は六つに分類し、再解析するか、表現を改めるか、追記するかは著者が判断します。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ja", "author": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "publisher": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "mainEntityOfPage": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/stat-report-r143-ja.html"}</script>
+<style>
+:root{--fg:#14181f;--mut:#5b6472;--line:#e3e7ee;--bg:#fff;--accent:#0b5fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+ "PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Malgun Gothic",sans-serif}
+.wrap{max-width:800px;margin:0 auto;padding:28px 20px 72px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;
+ border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:32px;font-size:14px;flex-wrap:wrap}
+.top a{color:var(--fg);text-decoration:none;font-weight:600}
+.top .nav a{color:var(--mut);font-weight:400;margin-left:14px}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:0 0 18px}
+h2{font-size:21px;margin:38px 0 12px;padding-top:6px}
+h3{font-size:17px;margin:26px 0 8px}
+p{margin:0 0 16px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f6f8fb;font-weight:600}
+code{background:#f3f5f9;padding:1px 5px;border-radius:4px;font-size:13.5px}
+a{color:var(--accent)}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+.cta{margin:36px 0;padding:20px 22px;border:1px solid var(--line);border-radius:10px;background:#fafbfd}
+.cta a{font-weight:700;text-decoration:none}
+.cards{list-style:none;padding:0;margin:22px 0}
+.cards li{padding:14px 0;border-bottom:1px solid var(--line)}
+.cards a{font-weight:600;text-decoration:none;font-size:17px}
+.cards span{display:block;color:var(--mut);font-size:14.5px;margin-top:4px}
+.langs{margin-top:30px;font-size:14px;color:var(--mut);line-height:2}
+.langs a{margin-right:12px;white-space:nowrap}
+.foot{margin-top:40px;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="https://humanpen.net/">HumanPen</a>
+<div class="nav"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/languages.html">Languages</a><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/task-guides-index.html">Task guides</a><a href="https://humanpen.net/developers">Developer API</a></div></div>
+<main>
+<h1>投稿前の統計報告・サンプルサイズ・有意性表現の確認カード：まず投稿先ジャーナルの統計報告規定を凍結し、各統計量の数値と表現を項目ごとに照合する</h1>
+<h2>まず投稿先ジャーナルの統計報告規定を凍結し、各統計量の数値と表現を項目ごとに照合する</h2>
+<p>出発点は投稿先ジャーナルの公開された統計報告規定・投稿要項・図表脚注の要件であり、「査読者はそこまで見ないだろう」という印象ではありません。照合には規定原文、手元の出力記録、原稿の表に実際に印字された数値だけを用い、どの結果を再解析しどの表現を書き換えるかは著者が規定に基づいて決めます。ツールは既存の原稿と規定原文を整理するだけで、統計手法の妥当性を判定せず、審査・検出・採択の通過を保証しません。本カードでは比較テストは行いません。</p>
+<h2>三段階で統計報告を項目ごとに確認できる台帳にする</h2>
+<ul><li>規定を凍結する：投稿先の公開ページからサンプルサイズの根拠、検定名と前提、効果量と信頼区間、p 値の桁数と表現、多重比較の補正、欠測データと除外、ソフトウェアと版などの条項を原文で写し、規定の版または更新日とリンクを記録する。明記がない項目は「要確認」とし、「たいていのジャーナルがそう言っている」で埋めない。</li><li>統計量を項目ごとに登録する：本文、各表、補足資料にあるサンプルサイズ、検定名、統計量の値、自由度、効果量、信頼区間、p 値の書き方、補正の方法、ソフトウェアの版を、表番号・行番号・対応する出力ファイル番号とともに登録する。口頭の説明や記憶は手がかりにとどめる。</li><li>規定と出力へ照合する：台帳を規定原文・手元の出力記録・図表の脚注へ項目ごとに照合し、六つの確認箇所（サンプルサイズの根拠の欠落、検定の前提の未記載、p 値だけで効果量なし、p 値の桁数や表現の不一致、多重比較の未補正、欠測データとソフトウェアの版の欠落）として差分を登録する。再解析・表現の書き換え・追記の選択は著者が行い、修正後は台帳と出典へ確認印を戻す。</li></ul>
+<h2>六箇所の確認：差分の見つけ方とよくある誤解</h2>
+<table><thead><tr><th>確認箇所</th><th>差分の見つけ方とよくある誤解</th><th>戻る元記録</th></tr></thead><tbody>
+<tr><td>サンプルサイズとその根拠</td><td>「サンプルサイズを書けば十分」という誤解が多い。投稿先はサンプルサイズの決め方、検定力の見積りの有無、脱落と除外の後の例数を説明するよう求めることが多く、最終の例数だけでは検定の根拠を査読者が判断できない。原文と登録表へ箇所ごとに照合し、「以前これで通った」で放行しない。</td><td>投稿先のサンプルサイズ報告要件、サンプルサイズの見積り記録または登録表、本稿の例数と脱落の登録</td></tr>
+<tr><td>検定方法と前提</td><td>「検定名を書けば説明は済む」という誤解が多い。同じデータでも検定が違えば統計量と p 値は変わる。検定名、片側か両側か、前提の確認（正規性、等分散性、独立性）、前提を満たさない場合の代替手順まで書き、ソフトの既定値で代用しない。</td><td>投稿先の統計手法の要件、手元の出力ファイル、手法と前提の確認記録</td></tr>
+<tr><td>効果量と信頼区間</td><td>「p 値が有意なら効果量は要らない」という誤解が多い。規定は効果量と信頼区間を併記するよう求めることが多く、読者は差の大きさと精度を判断できる。有意性だけでは例数の不足や微小な差を覆い隠す。出力表と表の脚注へ項目ごとに照合する。</td><td>投稿先の効果量報告要件、統計出力表、効果量と信頼区間の計算記録</td></tr>
+<tr><td>p 値の桁数と表現</td><td>「小さめの値と書けば済む」という誤解が多い。p 値の桁数、極小値の書き方（ある境界より小さいと記すなど）、「有意」という語の使い方には規定がある。大まかな書き方は実際の値を覆い隠す。表と本文の書き方を規定原文へ箇所ごとに照合する。</td><td>投稿先の p 値報告要件、出力ファイルの元の p 値、本文と表の対照</td></tr>
+<tr><td>多重比較とサブグループ解析</td><td>「検定を増やしても説明は要らない」という誤解が多い。主要評価項目以外の比較、サブグループ解析、事後検定を事前に定めず補正もしなければ偽陽性の危険が高まる。比較の回数、事前指定の有無、補正の方法を項目ごとに登録し、補正なしは探索的と明記する。</td><td>投稿先の多重比較・サブグループ報告要件、解析計画または事前登録の記録、検定一覧と補正の方法</td></tr>
+<tr><td>欠測データとソフトウェアの版</td><td>「ソフトが自動で処理したので書かなくてよい」という誤解が多い。欠測の扱い、除外した例数と理由、使用したソフトと版は結果の再現性に影響する。元データの登録、出力ファイルの見出し、解析記録へ項目ごとに照合し、記憶で補わない。</td><td>投稿先のデータ・ソフトウェア報告要件、欠測データの登録、出力ファイルの見出しとソフトウェアの版の記録</td></tr>
+</tbody></table>
+<h2>三つの判断の帰属：著者・ジャーナル規定原文・凍結した統計台帳</h2>
+<ul><li>どの結果を再解析するか、どの表現を書き換えるか、効果量と区間を追記するかは、投稿先ジャーナルの公開された統計報告規定に基づき著者が決める。台帳は規定・手元の出力・原稿の表の差分を列挙するだけで、統計手法の妥当性を判定せず、審査・検出・採択の通過を保証しません。</li><li>サンプルサイズの根拠、検定名と前提、効果量と信頼区間、p 値の書き方、多重比較の補正、欠測データとソフトウェアの版の要件は、投稿先の公開された投稿要項と統計報告規定だけを根拠とする。明記がない項目は「要確認」とし、「たいていのジャーナルがそう言っている」で放行しない。</li><li>すべての照合は原文と実際の出力へ戻る：規定条項、手元の出力記録、表の数値、脚注が互いに照らし合う。合わない項目は要確認と印し、「前回はこう書いても問われなかった」と記憶で補わない。</li></ul>
+<h2>ファイル層ツールとジャーナルの統計報告規定との境界</h2>
+<ul><li>Start Project は元資料、草稿、図表を提出用ファイルへ整理するための入口で、単回アップロード上限は 5 GB です。投稿システムへ接続せず、原稿の統計手法の妥当性や結果の解釈が成り立つかを判定せず、統計報告規定の条項原文の確認も行わない</li><li>Translate は元の書式で全文訳稿を返すため、多言語版の間で同じ統計表の注記や単位を照らし合わせるのに向く。訳稿は原稿の統計報告台帳や出力の照合記録の代わりにならず、規定の現行版を確認するものでもない。</li><li>Condense は 1 000 語につき 20 クレジットで編集可能な .docx を返します。圧縮後の版には版番号を明記し、統計報告台帳に、再解析の前と後の二つの出力表や検定結果を混在させない。</li></ul>
+<h2>ファイル層でできること</h2>
+<ul><li>Citation Fix は 1 000 語につき 5 クレジット、12 種 引用スタイルに対応し、.docx で返ります。投稿先が参考文献書式の統一を求めるときに使えますが、変換後も著者・年号・題名・DOI を原文で再確認してください。書式統一は出典確認ではありません。</li><li>Humanize はホームページに語数上限なしと明記されていますが、単回アップロードはファイルサイズの制約を受けます。実際に書き換えた語数だけを計上し、Turnitin や iThenticate の指摘報告を読み込めます。無料の再処理は依然として指摘された段落のみを対象とします。表現を整える範囲は著者が先に決めてください。</li><li>ジャーナルの統計規定の抜粋、統計報告確認表、本稿の出力表と図表脚注を同じフォルダにまとめるTranslate は 1 000 語につき 10 クレジットで元の書式のまま返るため、多言語版の同じ統計表の注記と単位を照合する用途に限り、記録は原稿台帳・手元の出力・規定原文を基準とする。</li></ul>
+<h2>無料クレジット、保存期間、照合記録の境界</h2>
+<p>登録すると 100 無料クレジットが付与されます（数に上限があります）。クレジットは失効せず、失敗したタスクは請求されません。ここではクレジットが存在することだけを記し、請求の仕組みは説明しません。ファイル系ツールはタスクのファイルを 7 日間保管した後に削除しますが、タスク記録は残ります。ジャーナルの統計規定の抜粋、統計報告確認表、出力ファイルの受領証は各自で別に保存する進捗の唯一の根拠をタスクファイルだけに置かないでください。Start Project の単回アップロード上限は 5 GB です。着手前に計画を確認し、今回必要なファイルだけを上げてください。Humanize はホームページに語数上限なしと明記されていますが、単回アップロードはファイルサイズの制約を受けます。本カードが引く HumanPen の製品事実は 2026年12月27日 の公開ページに基づきます。公式原文は次のとおりです：de-AI-tone technology keeps the data real and the arguments tight while dropping stock phrases。投稿前の統計報告の確認は、ジャーナルが公開する統計報告規定をまず凍結し、各統計量の数値と表現を項目ごとに照合して差分を登録する。本カードは比較テストを行わず、検出通過や採用を保証しません。統計手法・サンプルサイズの根拠・有意性の基準は、公開規定・手元の出力記録・図表脚注のみを根拠とし、印象で判断せず、再解析・書き換え・追記を著者の代わりに決めない。 統計報告はまず規定原文で境界を凍結し、各統計量の値・区間・表現を項目ごとに照合して、再解析か書き換えかを著者が記録に残す</p>
+<h2>投稿前の四つの締めくくり確認</h2>
+<ul><li>投稿先の統計報告規定、投稿要項、図表脚注の要件の条項原文を台帳へ写し、版または更新日とリンクを記録し、不足項目には要確認と印した。</li><li>本文・表・補足資料のサンプルサイズ、検定名、統計量、自由度、効果量、信頼区間、p 値の書き方、補正の方法、ソフトウェアの版を、表番号・行番号・出力ファイル番号付きで登録した。</li><li>原稿の数値と手元の出力を箇所ごとに照合し、合わない箇所は差分として印し、再解析・書き換え・追記のどれかを書き添え、修正後にもう一度確かめた。</li><li>六類の差分を確認箇所ごとに登録し、著者による各項目の処置と根拠を残し、修正箇所と規定原文の出典を互いに結び付けた。</li></ul>
+<h3>関連ページと進め方</h3>
+<p><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-ja.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/file-compat-r141-ja.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/affiliation-id-r139-ja.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/affiliation-id-r139-ja.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-ja.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-ja.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/copyright-oa-r135-ja.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/copyright-oa-r135-ja.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-ja.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/language-edit-r133-ja.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/peer-review-data-r131-ja.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/peer-review-data-r131-ja.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ja.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ja.html</a></p>
+<p>All pages read 27 December 2026; no synthetic benchmark was run.</p>
+<div class="cta"><p style="margin:0"><a href="https://humanpen.net/ja/projects?utm_source=stat-report-r143-ja">humanpen.net/projects &rarr;</a></p></div>
+<div class="langs"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/">简体中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hant/">繁體中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/" aria-current="page">日本語</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/">한국어</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/">Español</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/fr/">Français</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/de/">Deutsch</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pt/">Português</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/it/">Italiano</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pl/">Polski</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ru/">Русский</a></div>
+<div class="foot">Published by HumanPen. Product statements reflect HumanPen's own public pages as read on 27 December 2026; competitors are at category level only, and no comparative benchmark was run.</div>
+</main>
+</div>
+</body>
+</html>
