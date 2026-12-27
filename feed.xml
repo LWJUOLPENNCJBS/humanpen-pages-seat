@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-27T11:39:25Z</updated>
+  <updated>2026-12-27T12:31:51Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前資料可得性、程式碼可得性與可再現性聲明核對卡：先凍結目標期刊的資料與可再現性規則，再把每項聲明逐條對回</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-zh-hant.html</id>
+    <updated>2026-12-27T12:31:51Z</updated>
+    <summary>論文投稿與發表前後，作者常常要面對資料集與版本、儲存庫與存取條件、程式碼與材料可得性、受限資料說明以及可再現性聲明等不同要求，它們的適用範圍與提交時點並不相同。本卡從目標期刊公開的資料政策、儲存庫要求與可再現性說明出發，先凍結條款原文、版本或更新日期與連結；再逐條登記本稿涉及的資料集與版本、受限資料的存取條件、程式碼與材料可得性、可再現性聲明措辭，以及投稿系統裡的資料聲明欄與提交回執；然後把每一項逐條對回政策原文、論文正文與投稿系統紀錄，差異歸為資料範圍不明、儲存庫或存取條件寫錯、程式碼可得性缺失、聲明與實際檔案不符、受限依據缺失、政策與系統欄不一致六類，補交、更正還是撤回由作者決定。</summary>
+  </entry>
+  <entry>
+    <title>投稿前数据可得性、代码可得性与可复现性声明核对卡：先冻结目标期刊的数据与可复现性规则，再把每项声明逐条对回</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-zh-hans.html</id>
+    <updated>2026-12-27T12:31:51Z</updated>
+    <summary>论文投稿与发表前后，作者常常要面对数据集与版本、存储库与访问条件、代码与材料可得性、受限数据说明以及可复现性声明等不同要求，它们的适用范围与提交时点并不相同。本卡从目标期刊公开的数据政策、存储库要求与可复现性说明出发，先冻结条款原文、版本或更新日期与链接；再逐条登记本稿涉及的数据集与版本、受限数据的访问条件、代码与材料可得性、可复现性声明措辞，以及投稿系统里的数据声明栏与提交回执；然后把每一项逐条对回政策原文、论文正文与投稿系统记录，差异归为数据范围不明、存储库或访问条件写错、代码可得性缺失、声明与实际文件不符、受限依据缺失、政策与系统栏不一致六类，补交、更正还是撤回由作者决定。</summary>
+  </entry>
+  <entry>
+    <title>Карточка проверки доступности данных, доступности кода и заявления о воспроизводимости перед отправкой: сначала зафиксировать правила журнала, затем сверить каждое заявление с текстом</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-ru.html</id>
+    <updated>2026-12-27T12:31:51Z</updated>
+    <summary>До и после отправки статьи автору нередко приходится разбираться с наборами данных и их версиями, репозиториями и условиями доступа, доступностью кода и материалов, ограничениями на данные и заявлением о воспроизводимости; области действия и сроки подачи у этих требований не совпадают. Карточка начинается с публичных правил журнала о данных, требованиях к репозиторию и воспроизводимости: сначала выписываются дословные условия, версия или дата обновления и ссылка. Затем по пунктам регистрируются наборы данных и их версии, условия доступа к ограниченным данным, доступность кода и материалов, формулировка заявления о воспроизводимости, поле заявления и подтверждение отправки в системе. После этого каждый пункт сверяется с текстом политики, основным текстом статьи и записями системы; расхождения разводятся по шести классам: неясный объём данных, ошибка в репозитории или условиях доступа, отсутствие сведений о доступности кода, несоответствие заявления реальным файлам, отсутствие основания для ограничения, несовпадение политики с полем системы. Дополнить, исправить или отозвать решает автор.</summary>
+  </entry>
+  <entry>
+    <title>Karta sprawdzenia dostępności danych, dostępności kodu i oświadczenia o odtwarzalności przed zgłoszeniem: najpierw zamrozić zasady czasopisma, potem zestawić każde oświadczenie z tekstem</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-pl.html</id>
+    <updated>2026-12-27T12:31:51Z</updated>
+    <summary>Przed i po zgłoszeniu artykułu autorzy spotykają się z odrębnymi wymaganiami dotyczącymi zbiorów danych i ich wersji, repozytoriów i warunków dostępu, dostępności kodu i materiałów, danych ograniczonych oraz oświadczenia o odtwarzalności; zakres i terminy tych wymagań nie są takie same. Karta wychodzi od publicznych zasad czasopisma o danych, wymagań wobec repozytorium i opisu odtwarzalności: najpierw zapisuje się dosłowne postanowienia, wydanie lub datę aktualizacji oraz odnośnik. Następnie punkt po punkcie rejestruje się zbiory danych i ich wersje, warunki dostępu do danych ograniczonych, dostępność kodu i materiałów, brzmienie oświadczenia o odtwarzalności, rubrykę oświadczenia oraz potwierdzenie wysłania w systemie. Na końcu każdy punkt zestawia się z tekstem polityki, głównym tekstem artykułu i zapisami systemu, a różnice rozkłada się na sześć klas: niejasny zakres danych, błąd repozytorium lub warunków dostępu, brak informacji o dostępności kodu, niezgodność oświadczenia z faktycznymi plikami, brak podstawy ograniczenia, niezgodność polityki z rubryką systemu. Uzupełnienie, poprawkę albo wycofanie rozstrzyga autor.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 데이터 공개·코드 공개·재현성 진술 확인 카드: 먼저 대상 학술지의 데이터와 재현성 규칙을 고정하고 각 진술을 조항에 대조한다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-ko.html</id>
+    <updated>2026-12-27T12:31:51Z</updated>
+    <summary>논문을 투고하고 발표하는 전후에는 데이터 세트와 판, 저장소와 접근 조건, 코드와 자료 공개 범위, 제한 데이터 설명, 재현성 진술처럼 서로 다른 요구가 함께 나타나며 적용 범위와 제출 시점도 같지 않다. 이 카드는 대상 학술지가 공개한 데이터 정책, 저장소 요건, 재현성 설명에서 출발해 조항 원문과 판 또는 갱신일과 링크를 먼저 고정한다. 다음으로 본 원고의 데이터 세트와 판, 제한 데이터의 접근 조건, 코드와 자료의 공개 범위, 재현성 진술 문구, 투고 시스템의 데이터 진술란과 제출 접수 기록을 항목별로 등록한다. 마지막으로 각 항목을 정책 원문, 본문, 투고 시스템 기록에 대조하고 데이터 범위 불명, 저장소나 접근 조건 오기, 코드 공개 누락, 진술과 실제 파일 불일치, 제한 근거 누락, 정책과 시스템란 불일치 여섯 가지로 기록한다. 보완·정정·철회는 저자가 선택한다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前のデータ公開・コード公開・再現性申告確認カード：まず目標雑誌のデータと再現性の規則を凍結し、各申告を条文へ照合する</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-management-r137-ja.html</id>
+    <updated>2026-12-27T12:31:51Z</updated>
+    <summary>論文の投稿前後には、データセットと版、リポジトリとアクセス条件、コードと材料の公開範囲、制限付きデータの説明、再現性申告といった別々の求められる項目があり、適用範囲と提出時点は同じではない。本カードは目標雑誌が公開するデータ方針、リポジトリ要件、再現性説明を出発点に、条文原文・版または更新日・リンクを先に固定する。次に本稿のデータセットと版、制限付きデータのアクセス条件、コードと材料の公開範囲、再現性申告の文言、投稿システムのデータ申告欄と提出受領記録を項目ごとに登録する。最後に各項目を方針原文・本文・投稿システム記録へ照合し、データ範囲が不明、リポジトリやアクセス条件の誤記、コード公開の欠落、申告と実ファイルの不一致、制限根拠の欠如、方針とシステム欄の不一致の六つに分けて記録する。補交・訂正・撤回は著者が選ぶ。</summary>
+  </entry>
   <entry>
     <title>投稿前版權歸屬、開放取用許可與存檔權利核對卡：先凍結目標期刊的版權與許可規則，再把每項權利逐條對回</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/copyright-oa-r135-zh-hant.html"/>
@@ -138,48 +180,6 @@
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-zh-hant.html"/>
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-zh-hant.html</id>
     <updated>2026-12-27T08:13:48Z</updated>
-    <summary>不少稿件在語言潤飾、翻譯、文獻檢索、程式碼、繪圖或資料分析中用過生成式 AI，揭露上卻只寫一句籠統的「使用了 AI 輔助語言潤飾」，或者乾脆不寫；也有作者把工具列進作者名單，或把工具給出的文獻條目、數值與引用直接抄進稿子而沒有回原文核對。期刊與機構對揭露的要求各不相同：有的要寫明工具名稱與版本、用途與受影響的章節，有的要求在方法或致謝裡寫清，有的在投稿系統單設聲明欄，還有的要求作者聲明對全文內容負全責。本卡從目標期刊公開的投稿須知與作者機構規定出發，先凍結揭露規則（須知版本、更新日期與連結，找不到明文寫「待確認」），再列揭露台帳：每次 AI 輔助的工具名與版本、用途、日期、受影響的章節或段落、核對出處；然後把稿件裡的揭露句、實際用到的段落與投稿系統的聲明欄逐條對回，把差異歸為工具名與版本缺失、用途或影響範圍寫得過窄、揭露位置不符合須知、作者責任聲明或作者名單有問題、工具輸出未回原文核對、台帳缺日期或出處六類，登記後由作者決定補寫、移位還是改寫。</summary>
-  </entry>
-  <entry>
-    <title>投稿前生成式 AI 使用披露要素核对卡：先冻结目标期刊与机构对生成式 AI 使用的披露规则及其版本日期，再把每处 AI 辅助的工具、用途、影响段落与披露句逐条对回</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-zh-hans.html</id>
-    <updated>2026-12-27T08:13:48Z</updated>
-    <summary>不少稿件在语言润色、翻译、文献检索、代码、作图或数据分析中用过生成式 AI，披露上却只写一句笼统的「使用了 AI 辅助语言润色」，或者干脆不写；也有作者把工具列进作者名单，或把工具给出的文献条目、数值与引用直接抄进稿子而没有回原文核对。期刊与机构对披露的要求各不相同：有的要写明工具名称与版本、用途与受影响的章节，有的要求在方法或致谢里写清，有的在投稿系统单设声明栏，还有的要求作者声明对全文内容负全责。本卡从目标期刊公开的投稿须知与作者机构规定出发，先冻结披露规则（须知版本、更新日期与链接，找不到明文写「待确认」），再列披露台账：每次 AI 辅助的工具名与版本、用途、日期、受影响的章节或段落、核对出处；然后把稿件里的披露句、实际用到的段落与投稿系统的声明栏逐条对回，把差异归为工具名与版本缺失、用途或影响范围写得过窄、披露位置不符合须知、作者责任声明或作者名单有问题、工具输出未回原文核对、台账缺日期或出处六类，登记后由作者决定补写、移位还是改写。</summary>
-  </entry>
-  <entry>
-    <title>Карта сверки списка загружаемых файлов и обозначений версий перед подачей: сначала зафиксировать обязательные файлы, форматы и правила имён в портале журнала, затем сверить каждый файл с полем загрузки и окончательным вариантом</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ru.html</id>
-    <updated>2026-12-27T08:13:48Z</updated>
-    <summary>Перед отправкой к крайнему сроку часто обнаруживается, что загружен вариант рукописи до правок, что файлы рисунков не совпадают с номерами в тексте, что в имени дополнительного материала остались имя автора и организация, из-за чего следить анонимность невозможно. Бывает, что один и тот же файл в разных версиях загружают дважды, а требуемый порталом файл заявления оставляют в локальной папке. Карта начинается с открытых правил журнала и полей загрузки портала: сначала фиксируются категории обязательных файлов, допустимые форматы, правила имён и обозначения версии, затем составляется список (категория, имя, формат, пометка версии, место в тексте, источник проверки). Каждый файл сверяется с полем загрузки, перекрёстными ссылками окончательного варианта и подтверждением приёма портала; расхождения делятся на шесть типов: неверное поле, недопустимый формат или невозможность редактирования, несогласованная пометка версии, следы личности при анонимном рецензировании, ссылка в тексте на устаревший номер, отсутствие или дублирование файла. Переименовать, выгрузить заново, заменить или снять файл решает автор.</summary>
-  </entry>
-  <entry>
-    <title>Karta zestawienia wykazu plików do przesłania i oznaczeń wersji przed zgłoszeniem: najpierw zamrozić wymagane pliki, formaty i zasady nazewnictwa w portalu czasopisma, potem zestawić każdy plik z polem przesyłania i wersją ostateczną</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-pl.html</id>
-    <updated>2026-12-27T08:13:48Z</updated>
-    <summary>Tuż przed wysyłką zdarza się, że w portalu leży wersja rękopisu sprzed poprawek, pliki rysunków nie zgadzają się z numerami w tekście, a w nazwie materiału uzupełniającego zostało nazwisko autora albo afiliacja, czego nie da się ukryć przy recenzji anonimowej. Zdarzają się też powtórne przesłania tego samego pliku w różnych wersjach oraz brak wymaganego oświadczenia, które zostało w lokalnym folderze. Karta wychodzi od jawnych wytycznych czasopisma i pól przesyłania portalu: najpierw zamraża kategorie plików obowiązkowych, dopuszczalne formaty oraz zasady nazw i oznaczenia wersji, a potem tworzy wykaz (kategoria, nazwa, format, oznaczenie wersji, miejsce w tekście, źródło sprawdzenia). Każdy plik zestawia się z polem przesyłania, odwołaniami w wersji ostatecznej i potwierdzeniem przyjęcia; rozbieżności dzieli się na sześć typów: niewłaściwe pole, niezgodny format lub brak możliwości edycji, niespójne oznaczenie wersji, ślady tożsamości przy recenzji anonimowej, odwołanie w tekście do starego numeru, brak lub powtórzenie pliku. Czy zmienić nazwę, wyeksportować ponownie, zastąpić czy wycofać plik, decyduje autor.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 업로드 파일 목록과 버전 이름 대조 카드: 먼저 목표 저널 투고 시스템의 필수 파일과 형식, 이름 규칙을 고정한 뒤 각 파일을 업로드 칸과 확정본에 하나씩 되맞춥니다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ko.html</id>
-    <updated>2026-12-27T08:13:48Z</updated>
-    <summary>마감 직전에 올릴 때 원고가 수정 전 판본이었거나, 그림 파일과 본문의 그림 번호가 어긋나거나, 보충 자료 파일 이름에 저자 이름과 소속이 남아 익명 심사에서 가리지 못하는 경우가 자주 있습니다. 같은 파일의 다른 판본을 중복 업로드하거나 투고 시스템이 요구하는 서명 서류를 로컬 폴더에 두고 오는 일도 있습니다. 이 카드는 목표 저널의 공개 투고 규정과 시스템의 업로드 칸에서 출발해 필수 파일 종류, 허용 형식, 파일 이름과 버전 표기 규칙을 먼저 고정하고, 업로드 목록(종류, 파일 이름, 형식, 버전 표기, 본문 대응 위치, 확인 근거)을 만듭니다. 그런 다음 목록의 각 파일을 업로드 칸, 확정본의 상호 참조, 시스템 접수 확인서에 하나씩 되맞춰 칸 불일치, 형식이나 편집 가능성 부적합, 버전 표기 불일치, 익명 심사 정보 노출, 본문 참조가 옛 번호를 가리킴, 목록 누락이나 중복 여섯 갈래로 기록합니다. 이름을 바꿀지, 다시 내보낼지, 교체할지, 내릴지는 저자가 정합니다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前提出ファイル一覧と版名付け照合カード：まず目標ジャーナル投稿システムの必須ファイル、形式、命名規則を凍結し、各ファイルを提出欄と確定稿へ一件ずつ戻す</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-package-r129-ja.html</id>
-    <updated>2026-12-27T08:13:48Z</updated>
-    <summary>締め切り直前の提出で、本文より前の版の原稿を上げていた、図ファイルと本文の図番号が合わない、補足資料のファイル名に著者名や所属が残って匿名審査で伏せられない、といった状態が起きがちです。同じファイルの別版を重複して上げたり、投稿システムが求める声明書を手元のフォルダに置き忘れたりすることもあります。本カードは目標ジャーナルの公開投稿規程と投稿システムの提出欄から出発し、必須ファイルの種類、受け付けられる形式、ファイル名と版表示の規則を先に凍結してから、提出一覧（種類、ファイル名、形式、版表示、本文の対応箇所、確認元）を作ります。そして一覧の各ファイルを提出欄、確定稿の相互参照、システムの受付記録へ一件ずつ戻し、欄違い、形式や編集可能性の不適合、版表示の不一致、匿名審査情報の残存、本文参照が古い番号を指す、一覧の欠落や重複の六類に分けて記録します。改名し直すか、書き直して出力するか、差し替えるか、取り下げるかは著者が決めます。</summary>
-  </entry>
-  <entry>
-    <title>投稿前生成式 AI 使用揭露要素核對卡：先凍結目標期刊與機構對生成式 AI 使用的揭露規則及其版本日期，再把每處 AI 輔助的工具、用途、影響段落與揭露句逐條對回</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-zh-hant.html</id>
-    <updated>2026-12-27T07:21:55Z</updated>
     <summary>不少稿件在語言潤飾、翻譯、文獻檢索、程式碼、繪圖或資料分析中用過生成式 AI，揭露上卻只寫一句籠統的「使用了 AI 輔助語言潤飾」，或者乾脆不寫；也有作者把工具列進作者名單，或把工具給出的文獻條目、數值與引用直接抄進稿子而沒有回原文核對。期刊與機構對揭露的要求各不相同：有的要寫明工具名稱與版本、用途與受影響的章節，有的要求在方法或致謝裡寫清，有的在投稿系統單設聲明欄，還有的要求作者聲明對全文內容負全責。本卡從目標期刊公開的投稿須知與作者機構規定出發，先凍結揭露規則（須知版本、更新日期與連結，找不到明文寫「待確認」），再列揭露台帳：每次 AI 輔助的工具名與版本、用途、日期、受影響的章節或段落、核對出處；然後把稿件裡的揭露句、實際用到的段落與投稿系統的聲明欄逐條對回，把差異歸為工具名與版本缺失、用途或影響範圍寫得過窄、揭露位置不符合須知、作者責任聲明或作者名單有問題、工具輸出未回原文核對、台帳缺日期或出處六類，登記後由作者決定補寫、移位還是改寫。</summary>
   </entry>
 </feed>
