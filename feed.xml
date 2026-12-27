@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-27T06:36:51Z</updated>
+  <updated>2026-12-27T07:21:55Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前生成式 AI 使用揭露要素核對卡：先凍結目標期刊與機構對生成式 AI 使用的揭露規則及其版本日期，再把每處 AI 輔助的工具、用途、影響段落與揭露句逐條對回</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-zh-hant.html</id>
+    <updated>2026-12-27T07:21:55Z</updated>
+    <summary>不少稿件在語言潤飾、翻譯、文獻檢索、程式碼、繪圖或資料分析中用過生成式 AI，揭露上卻只寫一句籠統的「使用了 AI 輔助語言潤飾」，或者乾脆不寫；也有作者把工具列進作者名單，或把工具給出的文獻條目、數值與引用直接抄進稿子而沒有回原文核對。期刊與機構對揭露的要求各不相同：有的要寫明工具名稱與版本、用途與受影響的章節，有的要求在方法或致謝裡寫清，有的在投稿系統單設聲明欄，還有的要求作者聲明對全文內容負全責。本卡從目標期刊公開的投稿須知與作者機構規定出發，先凍結揭露規則（須知版本、更新日期與連結，找不到明文寫「待確認」），再列揭露台帳：每次 AI 輔助的工具名與版本、用途、日期、受影響的章節或段落、核對出處；然後把稿件裡的揭露句、實際用到的段落與投稿系統的聲明欄逐條對回，把差異歸為工具名與版本缺失、用途或影響範圍寫得過窄、揭露位置不符合須知、作者責任聲明或作者名單有問題、工具輸出未回原文核對、台帳缺日期或出處六類，登記後由作者決定補寫、移位還是改寫。</summary>
+  </entry>
+  <entry>
+    <title>投稿前生成式 AI 使用披露要素核对卡：先冻结目标期刊与机构对生成式 AI 使用的披露规则及其版本日期，再把每处 AI 辅助的工具、用途、影响段落与披露句逐条对回</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-zh-hans.html</id>
+    <updated>2026-12-27T07:21:55Z</updated>
+    <summary>不少稿件在语言润色、翻译、文献检索、代码、作图或数据分析中用过生成式 AI，披露上却只写一句笼统的「使用了 AI 辅助语言润色」，或者干脆不写；也有作者把工具列进作者名单，或把工具给出的文献条目、数值与引用直接抄进稿子而没有回原文核对。期刊与机构对披露的要求各不相同：有的要写明工具名称与版本、用途与受影响的章节，有的要求在方法或致谢里写清，有的在投稿系统单设声明栏，还有的要求作者声明对全文内容负全责。本卡从目标期刊公开的投稿须知与作者机构规定出发，先冻结披露规则（须知版本、更新日期与链接，找不到明文写「待确认」），再列披露台账：每次 AI 辅助的工具名与版本、用途、日期、受影响的章节或段落、核对出处；然后把稿件里的披露句、实际用到的段落与投稿系统的声明栏逐条对回，把差异归为工具名与版本缺失、用途或影响范围写得过窄、披露位置不符合须知、作者责任声明或作者名单有问题、工具输出未回原文核对、台账缺日期或出处六类，登记后由作者决定补写、移位还是改写。</summary>
+  </entry>
+  <entry>
+    <title>Карта проверки элементов раскрытия использования генеративного ИИ перед подачей: сначала зафиксировать правила раскрытия целевого журнала и организации с датой их версии, затем сверить по одному месту каждый шаг с поддержкой ИИ, его назначение, затронутый абзац и фразу раскрытия</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-ru.html</id>
+    <updated>2026-12-27T07:21:55Z</updated>
+    <summary>Немало рукописей используют генеративный ИИ для языковой шлифовки, перевода, поиска литературы, кода, построения рисунков или анализа данных, а в раскрытии стоит лишь общая фраза «использована языковая правка с помощью ИИ» или нет ничего вовсе. Бывает и так, что название инструмента вносят в список авторов или бездумно переносят в текст литературные записи, числа и ссылки, которые выдал инструмент, не сверяя их с первоисточником. Требования журналов и организаций различаются: одни просят указать название и версию инструмента, назначение и затронутые разделы, другие требуют написать об этом в методах или в благодарностях, третьи заводят отдельную графу заявления в системе подачи, четвёртые требуют от авторов заявления о полной ответственности за весь текст. Эта карта исходит из открытых правил целевого журнала и правил организации автора: сначала фиксируются правила раскрытия (версия правил, дата обновления и ссылка; если явного текста нет, пишется «не подтверждено»), затем ведётся реестр раскрытия, где для каждого шага с ИИ указаны название и версия инструмента, назначение, дата, затронутые разделы или абзацы и место сверки. После этого фраза раскрытия в рукописи, реально затронутые абзацы и заполненная графа в системе подачи сверяются по одному месту, а расхождения делятся на шесть классов: нет названия и версии инструмента; назначение или объём влияния описаны слишком узко; место раскрытия не соответствует правилам; есть проблема с заявлением об ответственности авторов или со списком авторов; вывод инструмента не сверен с первоисточником; в реестре нет даты или места сверки. Что дописать, перенести или переписать, решает автор.</summary>
+  </entry>
+  <entry>
+    <title>Karta kontroli elementów ujawnienia wykorzystania generatywnej sztucznej inteligencji przed zgłoszeniem: najpierw zamroź zasady ujawniania docelowego czasopisma i instytucji wraz z datą ich wersji, potem zestaw po kolei każde miejsce wsparcia AI, jego cel, dotknięty akapit i zdanie ujawnienia</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-pl.html</id>
+    <updated>2026-12-27T07:21:55Z</updated>
+    <summary>Wiele maszynopisów korzystało z generatywnej sztucznej inteligencji przy wygładzaniu języka, tłumaczeniu, przeszukiwaniu literatury, pisaniu kodu, tworzeniu rysunków lub analizie danych, a w ujawnieniu stoi tylko ogólne zdanie o użyciu AI do korekty językowej albo nie ma nic. Bywa też, że nazwę narzędzia wpisuje się do listy autorów albo bezrefleksyjnie przenosi do tekstu pozycje literatury, liczby i cytowania podane przez narzędzie, bez sprawdzenia ich w źródle. Wymagania czasopism i instytucji się różnią: jedne każą podać nazwę i wersję narzędzia, cel i dotknięte rozdziały, inne wymagają opisania tego w metodach albo w podziękowaniach, kolejne tworzą osobną rubrykę oświadczenia w systemie zgłoszeń, a jeszcze inne żądają od autorów oświadczenia o pełnej odpowiedzialności za całość tekstu. Karta wychodzi od publicznych zasad zgłoszeń docelowego czasopisma i regulacji instytucji autora: najpierw zamraża zasady ujawniania (wersja zasad, data aktualizacji i odnośnik; gdy nie ma wyraźnego tekstu, wpisuje się „niepotwierdzone”), potem prowadzi rejestr ujawnień, w którym dla każdego kroku z AI zapisuje się nazwę i wersję narzędzia, cel, datę, dotknięte rozdziały lub akapity oraz miejsce sprawdzenia. Następnie zdanie ujawnienia w maszynopisie, faktycznie użyte akapity i wypełniona rubryka w systemie zgłoszeń są zestawiane po jednym miejscu, a rozbieżności dzieli się na sześć klas: brak nazwy i wersji narzędzia; cel lub zakres wpływu opisany zbyt wąsko; miejsce ujawnienia niezgodne z zasadami; problem z oświadczeniem o odpowiedzialności autorów lub z listą autorów; wynik narzędzia niesprawdzony ze źródłem; brak daty lub miejsca sprawdzenia w rejestrze. Co dopisać, przenieść czy przepisać, decyduje autor.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 생성 AI 사용 공개 요소 점검 카드: 먼저 투고 대상 저널과 소속 기관의 생성 AI 사용 공개 규정과 그 판 날짜를 고정한 뒤, AI 지원이 있던 곳마다 도구, 용도, 영향을 받은 문단, 공개 문장을 하나씩 되맞춘다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-ko.html</id>
+    <updated>2026-12-27T07:21:55Z</updated>
+    <summary>언어 다듬기, 번역, 문헌 검색, 코드, 그림 제작, 자료 분석에 생성 AI를 썼으면서 공개는 「AI로 언어 다듬기를 사용함」이라는 한 줄뿐이거나 아예 적지 않은 원고가 적지 않습니다. 도구 이름을 저자 명단에 넣거나, 도구가 내놓은 문헌 항목과 수치, 인용을 원문에 되돌려 보지 않고 그대로 옮겨 적는 경우도 있습니다. 저널과 기관이 요구하는 공개는 하나가 아니어서 도구 이름과 판, 용도와 영향을 받은 장을 적게 하는 곳도 있고, 방법이나 감사의 글에 쓰라고 하는 곳도 있으며, 투고 시스템에 별도 신고 칸을 두는 곳, 저자가 전문에 책임을 진다는 선언을 요구하는 곳도 있습니다. 이 카드는 투고 대상 저널의 공개 투고 규정과 소속 기관 규정에서 출발해 먼저 공개 규정을 고정하고(규정 판, 갱신일, 링크, 명문이 없으면 「미확인」으로 적음), 다음으로 공개 대장을 만듭니다. AI 지원마다 도구 이름과 판, 용도, 날짜, 영향을 받은 장이나 문단, 확인 출처를 기록하고, 원고의 공개 문장, 실제로 쓴 문단, 투고 시스템의 신고 칸을 하나씩 되맞춰 차이를 도구 이름과 판 누락, 용도나 영향 범위를 지나치게 좁게 씀, 공개 위치가 규정과 어긋남, 저자 책임 선언이나 저자 명단의 문제, 도구 출력을 원문에 되맞추지 않음, 대장에 날짜나 출처 누락 여섯 가지로 나누며, 덧붙일지, 옮길지, 고쳐 쓸지는 저자가 정합니다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の生成 AI 利用開示チェックカード：まず投稿先ジャーナルと所属機関の生成 AI 利用に関する開示規則とその版日付を凍結し、そのうえで AI 支援の各箇所についてツール、用途、影響した段落、開示文を一件ずつ突き合わせる</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ai-disclosure-r127-ja.html</id>
+    <updated>2026-12-27T07:21:55Z</updated>
+    <summary>言語の推敲、翻訳、文献検索、コード、作図、データ分析に生成 AI を使ったのに、開示は「AI による言語推敲を使用した」という一行だけ、あるいは記載なしという原稿は少なくありません。ツール名を著者名簿に入れてしまったり、ツールが出した文献項目や数値、引用を原文に戻さずそのまま写してしまったりする例もあります。ジャーナルや機関が求める開示は一律ではなく、ツール名と版、用途と影響した章を示すよう求めるもの、方法や謝辞に書くよう求めるもの、投稿システムに専用の申告欄を設けるもの、著者が全文に責任を持つ旨の宣言を求めるものがあります。本カードは投稿先ジャーナルの公開投稿規定と所属機関の規則から出発し、まず開示規則を凍結し（規定の版、更新日、リンク。明文が見つからなければ「未確認」と記す）、次に開示台帳を作ります。AI 支援ごとにツール名と版、用途、日付、影響した章や段落、確認元を記録し、原稿の開示文、実際に使った段落、投稿システムの申告欄を一件ずつ突き合わせ、相違をツール名と版の欠落、用途や影響範囲の書き過ぎた狭さ、開示位置の規定違反、著者責任の宣言や著者名簿の問題、ツール出力の原文照合漏れ、台帳の日付や確認元の欠落の六つに分類し、追記するか、移すか、書き換えるかは著者が決めます。</summary>
+  </entry>
   <entry>
     <title>投稿前被引文獻撤稿、更正與關注聲明核查卡：先凍結每條被引文獻的核對出處與核對日期，再把正文引用處、參考文獻表與出版方撤稿、更正或關注聲明逐條對回</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/retraction-notice-r125-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-zh-hant.html</id>
     <updated>2026-12-27T03:28:51Z</updated>
     <summary>方法部分常出現「抗體（某公司）」「細胞株培養後」「使用某軟體」這類寫法：抗體沒寫克隆號或貨號，細胞株沒寫來源與傳代，質體沒寫編號，軟體只寫名稱沒寫版本，別人照著這句話買不到同一件材料，也跑不出同一版分析。期刊要求的關鍵資源表、試劑與軟體標識規定就是為堵這個缺口。本卡從目標期刊公開的投稿須知與作者手裡的試劑記錄、細胞株台帳、質體與軟體清單出發，先凍結每件關鍵材料的規範名稱、供應商、貨號、批號、克隆號、資源識別碼（如有）、版本與用途，再把方法部分、補充材料、圖注與資料可用性聲明裡的每處寫法逐處對回原始記錄，把差異歸為缺標識、貨號或批號不符、克隆號或資源識別碼缺失、細胞株來源或傳代資訊缺失、軟體版本缺失、只寫商品名或「廠商提供」六類，登記後由作者決定補寫、改正還是刪除。</summary>
-  </entry>
-  <entry>
-    <title>关键材料、抗体与软件版本可识别性核对卡：先冻结每件关键材料的名称、编号与版本，再把方法部分、补充材料与图注里的每处写法逐处对回原始记录</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-zh-hans.html</id>
-    <updated>2026-12-27T03:28:51Z</updated>
-    <summary>方法部分常出现「抗体（某公司）」「细胞系培养后」「使用某软件」这类写法：抗体没写克隆号或货号，细胞系没写来源与传代，质粒没写编号，软件只写名称没写版本，别人照着这句话买不到同一件材料，也跑不出同一版分析。期刊要求的关键资源表、试剂与软件标识规定就是为堵这个缺口。本卡从目标期刊公开的投稿须知与作者手里的试剂记录、细胞系台账、质粒与软件清单出发，先冻结每件关键材料的规范名称、供应商、货号、批号、克隆号、资源标识号（如有）、版本与用途，再把方法部分、补充材料、图注与数据可用性声明里的每处写法逐处对回原始记录，把差异归为缺标识、货号或批号不符、克隆号或资源标识号缺失、细胞系来源或传代信息缺失、软件版本缺失、只写商品名或「厂家提供」六类，登记后由作者决定补写、改正还是删除。</summary>
-  </entry>
-  <entry>
-    <title>Карта проверки идентифицируемости ключевых материалов, антител и версий программ: сначала закрепить название, номер и версию каждого материала, затем сопоставить каждое упоминание в методах, дополнениях и подписях к рисункам с первичной записью</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ru.html</id>
-    <updated>2026-12-27T03:28:51Z</updated>
-    <summary>В разделе методов часто встречаются записи вроде «антитело (некая фирма)», «клетки культивировали», «использовали программу»: у антитела не указан клон или каталожный номер, у клеточной линии — происхождение и номер пассажа, у плазмиды — номер, у программы — только название без версии. По такой записи читатель не купит тот же материал и не воспроизведёт ту же версию анализа. Требования журналов к таблице ключевых ресурсов и идентификации реагентов и программ закрывают именно этот пробел. Карта исходит из открытых правил подачи целевого журнала и имеющихся у автора записей о реагентах, реестра клеточных линий, перечня плазмид и программ. Сначала закрепляются каноническое название, поставщик, каталожный номер, номер партии, номер клона, идентификатор ресурса (если есть), версия и назначение каждого ключевого материала, затем каждое упоминание в методах, дополнениях, подписях к рисункам и заявлении о доступности данных сопоставляется с первичной записью. Расхождения делятся на шесть классов: отсутствие идентификатора, несовпадение каталожного номера или партии, отсутствие номера клона или идентификатора ресурса, отсутствие происхождения или сведений о пассаже клеточной линии, отсутствие версии программы, указание только торгового названия или «предоставлено производителем». После записи расхождений автор решает, дописать, исправить или удалить.</summary>
-  </entry>
-  <entry>
-    <title>Karta identyfikowalności kluczowych materiałów, przeciwciał i wersji oprogramowania: najpierw utrwalić nazwę, numer i wersję każdego materiału, a potem zestawić każdy zapis w metodach, materiałach uzupełniających i podpisach rysunków z zapisem źródłowym</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-pl.html</id>
-    <updated>2026-12-27T03:28:51Z</updated>
-    <summary>W metodyce często pojawiają się zapisy typu «przeciwciało (pewna firma)», «komórki hodowano», «użyto programu»: przy przeciwciele brak numeru klonu lub katalogowego, przy linii komórkowej brak pochodzenia i pasażu, przy plazmidzie brak numeru, a program podano tylko z nazwy, bez wersji. Z takiego opisu czytelnik nie kupi tego samego materiału ani nie odtworzy tej samej wersji analizy. Wymagania czasopism dotyczące tabeli kluczowych zasobów oraz identyfikacji odczynników i oprogramowania zasypują właśnie tę lukę. Karta wychodzi od jawnych wytycznych docelowego czasopisma oraz od posiadanych przez autora zapisów o odczynnikach, rejestru linii komórkowych, wykazu plazmidów i oprogramowania. Najpierw utrwala się nazwę kanoniczną, dostawcę, numer katalogowy, numer serii, numer klonu, identyfikator zasobu (jeśli jest), wersję i przeznaczenie każdego kluczowego materiału, a następnie każdy zapis w metodach, materiałach uzupełniających, podpisach rysunków i oświadczeniu o dostępności danych zestawia się z zapisem źródłowym. Rozbieżności dzieli się na sześć klas: brak identyfikatora, niezgodność numeru katalogowego lub serii, brak numeru klonu lub identyfikatora zasobu, brak pochodzenia lub informacji o pasażu linii komórkowej, brak wersji oprogramowania, wyłącznie nazwa handlowa lub «udostępnione przez producenta». Po zapisaniu rozbieżności autor decyduje, co dopisać, poprawić czy usunąć.</summary>
-  </entry>
-  <entry>
-    <title>핵심 재료·항체·소프트웨어 버전 식별성 점검 카드: 먼저 각 재료의 이름·번호·버전을 확정하고, 방법·보충 자료·그림 설명의 모든 표기를 원기록과 하나씩 대조한다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ko.html</id>
-    <updated>2026-12-27T03:28:51Z</updated>
-    <summary>방법 부분에는 &#x27;항체(어느 회사)&#x27;, &#x27;세포주를 배양한 뒤&#x27;, &#x27;어떤 소프트웨어를 사용하여&#x27; 같은 표기가 흔합니다. 항체에 클론 번호나 제품 번호가 없고, 세포주에 출처와 계대 정보가 없고, 플라스미드에 번호가 없고, 소프트웨어는 이름만 있고 버전이 없다면, 다른 사람은 같은 재료를 구할 수 없고 같은 버전의 분석도 재현할 수 없습니다. 학술지가 요구하는 핵심 자원 표와 시약·소프트웨어 식별 규정은 이 빈틈을 막기 위한 것입니다. 이 카드는 투고 학술지가 공개한 투고 규정과 저자가 가진 시약 기록, 세포주 대장, 플라스미드와 소프트웨어 목록에서 출발합니다. 먼저 각 핵심 재료의 공식 이름, 공급원, 제품 번호, 로트 번호, 클론 번호, 자원 식별자(있으면), 버전, 용도를 확정한 뒤, 방법·보충 자료·그림 설명·데이터 이용 가능성 진술의 각 표기를 원기록과 하나씩 대조하여 차이를 여섯 갈래(식별자 누락, 제품 번호나 로트 번호 불일치, 클론 번호나 자원 식별자 누락, 세포주 출처나 계대 정보 누락, 소프트웨어 버전 누락, 상품명이나 &#x27;제조사 제공&#x27;만 적은 경우)로 나눕니다. 기록한 뒤에는 보충할지, 고칠지, 삭제할지는 저자가 정합니다.</summary>
-  </entry>
-  <entry>
-    <title>重要材料・抗体・ソフトウェアの版の識別性チェックカード：まず各材料の名称・番号・版を確定し、方法・補足資料・図注のすべての記述を原記録に一つずつ照合する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/key-materials-r119-ja.html</id>
-    <updated>2026-12-27T03:28:51Z</updated>
-    <summary>方法には「抗体（某社）」「細胞株を培養した」「あるソフトウェアを用いた」といった記述がよくあります。抗体のクローン番号や製品番号がなく、細胞株の由来や継代数がなく、プラスミドの番号がなく、ソフトウェアは名称だけで版がない。この記述だけでは、同じ材料を入手できず、同じ版の解析も再現できません。学術誌が求める重要資源表や試薬・ソフトウェアの識別に関する規定は、この欠けを埋めるためのものです。本カードは、投稿先誌が公開している投稿規程と、著者が手元に持つ試薬の記録・細胞株台帳・プラスミドとソフトウェアの一覧から出発します。まず各重要材料の正式名称、供給元、製品番号、ロット番号、クローン番号、資源識別子（あれば）、版、用途を確定し、次に方法・補足資料・図注・データ利用可能性声明の各記述を原記録に一つずつ照合し、相違を六つに分類します（識別子の欠落、製品番号やロット番号の不一致、クローン番号や資源識別子の欠落、細胞株の由来や継代情報の欠落、ソフトウェアの版の欠落、商品名や「メーカー提供」だけの記述）。記録した後、書き足すか、直すか、削除するかは著者が決めます。</summary>
-  </entry>
-  <entry>
-    <title>投稿信要素與稿件資訊一致性核對卡：先凍結期刊須知對投稿信的規定，再把信裡每一項聲明逐處對回稿件題名頁、投稿系統與投稿歷史</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-letter-r117-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/submission-letter-r117-zh-hant.html</id>
-    <updated>2026-12-27T02:33:51Z</updated>
-    <summary>不少期刊要求隨稿上傳投稿信，或在投稿系統裡貼進一段致編輯的說明：收件人寫主編還是編輯部、必須出現哪些要素（稿件題名、稿件類型、主要發現、未重複投稿聲明、先前會議摘要或預印本披露、利益衝突、推薦或迴避的審稿人、通訊作者聯絡方式）、有沒有字數上限、是單獨檔案還是填進系統表單，各家規定並不相同。改投另一家期刊時，上一封信直接搬過去就會漏掉必需的元素，或把只有前一家才要求的句子留在信裡。本卡從目標期刊公開的投稿須知與作者當前的投稿信草稿出發，先凍結須知對收件人、要素清單、字數與提交方式的規定，再把信裡每一項聲明逐處對到稿件題名頁、摘要、投稿系統表單與投稿歷史，把差異歸為缺要素、稿件資訊不一致、重複投稿聲明與投稿歷史不符、審稿人名單不合規、稱呼與收件對象不對、字數或提交方式不符六類，登記後由作者決定補寫、改寫還是刪除。</summary>
   </entry>
 </feed>
