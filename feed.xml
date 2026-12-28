@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-28T18:12:00Z</updated>
+  <updated>2026-12-28T19:15:28Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前表格結構、表頭與表註體例核對卡：先固定期刊對表格格式、表頭寫法與表註符號的規定，再逐張表格比對表體、表頭、表註與跨頁續表</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-zh-hant.html</id>
+    <updated>2026-12-28T19:15:28Z</updated>
+    <summary>同一張表在正文裡是三線表，匯出的補充檔案裡卻留著格線；表頭各欄標了單位，表註裡又換了一套口徑；一張長表跨了兩頁，續頁既不重複表頭，也沒標續表。本卡從期刊公開的投稿須知、表格排版說明與作者確認的定稿表格檔案出發，先定清表格類型、表頭、表註與跨頁續表的寫法，再按位置逐項比對，把對不上的地方登記下來由作者逐項修訂。</summary>
+  </entry>
+  <entry>
+    <title>投稿前表格结构、表头与表注体例核对卡：先固定期刊对表格格式、表头写法与表注符号的规定，再逐张表格比对表体、表头、表注与跨页续表</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-zh-hans.html</id>
+    <updated>2026-12-28T19:15:28Z</updated>
+    <summary>同一张表在正文里是三线表，导出的补充文件里却留着网格线；表头各栏标了单位，表注里又换了一套口径；一张长表跨了两页，续页既不重复表头，也没标续表。本卡从期刊公开的投稿须知、表格排版说明与作者确认的定稿表格文件出发，先定清表格类型、表头、表注与跨页续表的写法，再按位置逐项比对，把对不上的地方登记下来由作者逐项修订。</summary>
+  </entry>
+  <entry>
+    <title>Карта проверки структуры таблиц, шапки и примечаний к таблицам перед подачей: сначала закрепить требования журнала к формату таблиц, записи шапки и знакам примечаний, затем по каждой таблице сверить корпус, шапку, примечания и продолжение таблицы при переносе на следующую страницу</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-ru.html</id>
+    <updated>2026-12-28T19:15:28Z</updated>
+    <summary>Одна и та же таблица в тексте — трёхлинейная, а в выгруженном дополнительном файле осталась сетка. В шапке единицы измерения указаны, а в примечании записано по другому правилу. Длинная таблица переносится на следующую страницу, шапка там не повторяется и пометки о продолжении нет. Карта исходит из открытых требований журнала, пояснений к вёрстке таблиц и окончательного файла таблиц, подтверждённого автором: сначала закрепляются формат таблицы, шапка, примечания и оформление продолжения, затем идёт сверка по местам, расхождения записываются, а автор исправляет их по одному.</summary>
+  </entry>
+  <entry>
+    <title>Karta sprawdzenia struktury tabel, nagłówka i przypisów do tabel przed wysłaniem: najpierw ustalić zasady czasopisma dotyczące formatu tabel, zapisu nagłówka i znaków przypisów, potem tabela po tabeli porównać korpus, nagłówek, przypisy i tabelę ciągłą przy przeniesieniu na następną stronę</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-pl.html</id>
+    <updated>2026-12-28T19:15:28Z</updated>
+    <summary>Ta sama tabela w tekście jest trójlinijkowa, a w wyeksportowanym pliku uzupełniającym została siatka. W nagłówku podano jednostki, a w przypisie zapisano to według innej zasady. Długa tabela przechodzi na następną stronę, nagłówek się tam nie powtarza i nie ma oznaczenia ciągu dalszego. Karta wychodzi od publicznych zasad czasopisma, objaśnień składu tabel i potwierdzonego przez autora ostatecznego pliku tabel: najpierw ustala format tabeli, nagłówek, przypisy i zapis ciągu dalszego, potem porównuje według miejsc, zapisuje rozbieżności, a autor poprawia je po kolei.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 표 구조·머리글·표 주석 체재 점검 카드: 먼저 투고 규정의 표 형식과 머리글 표기, 표 주석 기호 규칙을 굳히고, 표마다 본체·머리글·표 주석·쪽을 넘는 이어표를 맞춰 본다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-ko.html</id>
+    <updated>2026-12-28T19:15:28Z</updated>
+    <summary>같은 표가 본문에서는 세 줄 표인데 내보낸 보충 파일에는 격자가 남아 있다. 머리글 각 열에 단위를 적었는데 표 주석에서는 다른 기준으로 적혀 있다. 긴 표가 쪽을 넘어가는데 다음 쪽에 머리글이 반복되지 않고 이어표 표시도 없다. 이 카드는 투고 규정, 표 짜임 설명, 저자가 확인한 확정 표 파일에서 출발하여 표 형식, 머리글, 표 주석, 쪽을 넘는 이어표 표기를 먼저 굳히고 위치마다 맞춰 보아 어긋난 곳을 적으며 저자가 하나씩 고칠 수 있게 한다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の表の構造・見出し・表注の体裁チェックカード：まず投稿規定の表の形式、見出しの書き方、表注の記号の決まりを固め、表ごとに表本体・見出し・表注・ページをまたぐ続き表を照合する</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/table-structure-r191-ja.html</id>
+    <updated>2026-12-28T19:15:28Z</updated>
+    <summary>同じ表が本文では三線表なのに、書き出した補足ファイルには罫線が残っている。見出しの各欄に単位を書いたのに、表注では別の決まりで書かれている。長い表がページをまたぎ、次のページに見出しが繰り返されず、続き表の表示もない。本カードは、投稿規定、表の組み方の説明、著者が確認した確定表ファイルから出発し、表の形式、見出し、表注、ページをまたぐ続き表の書き方を先に固め、位置ごとに照合して食い違いを記録し、著者が一つずつ直せるようにする。</summary>
+  </entry>
   <entry>
     <title>投稿前章節標題層級、編號與交叉引用核對卡：先固定期刊的標題層級與編號體例，再逐處比對正文、附錄、表題與圖題裡的標題寫法與引用</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/section-heading-r189-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-zh-hant.html</id>
     <updated>2026-12-28T15:22:42Z</updated>
     <summary>文後條目裡的 DOI 前綴後綴寫錯、DOI 解析落到預印本而非出版商版、舊連結跳轉鏈斷裂、無 DOI 條目漏填存取日期，都會讓審稿人與編輯按圖索驥時找不到原文。短連結、追蹤參數與跨版本副本又會讓同一條文獻出現幾種不同位址。本卡從期刊公開的投稿須知、體例頁與作者確認的定稿文獻表出發，先凍結識別碼格式與存取日期要求，再逐條核對 DOI 與 URL 的落地頁、跳轉與存檔記錄，按六個位置登記缺口。</summary>
-  </entry>
-  <entry>
-    <title>投稿前参考文献 DOI、URL 与访问日期可达性核对卡：先冻结标识符格式与访问日期要求，再把每条 DOI 与链接逐项对回落地页并登记失效与跳转</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-zh-hans.html</id>
-    <updated>2026-12-28T15:22:42Z</updated>
-    <summary>文后条目里的 DOI 前缀后缀写错、DOI 解析落到预印本而非出版商版、旧链接跳转链断裂、无 DOI 条目漏填访问日期，都会让审稿人与编辑按图索骥时找不到原文。短链接、追踪参数和跨版本副本又会让同一条文献出现几种不同地址。本卡从期刊公开的投稿须知、体例页与作者确认的定稿文献表出发，先冻结标识符格式与访问日期要求，再逐条核对 DOI 与 URL 的落地页、跳转与存档记录，按六个位置登记缺口。</summary>
-  </entry>
-  <entry>
-    <title>Карта проверки DOI, URL и даты обращения в списке литературы перед отправкой: сначала зафиксировать правила идентификаторов и даты, затем сверить каждый DOI и адрес с фактической страницей и записать сбои и перенаправления</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ru.html</id>
-    <updated>2026-12-28T15:22:42Z</updated>
-    <summary>Ошибка в префиксе или суффиксе DOI, переход DOI не на издательскую версию, а на препринт, обрыв цепочки перенаправлений старой ссылки, пропущенная дата обращения у записи без DOI — всё это мешает рецензенту и редактору найти первоисточник. Короткие ссылки, параметры отслеживания и копии разных версий создают несколько адресов для одной и той же работы. Карта отталкивается от опубликованных правил журнала, примера оформления и согласованного авторами окончательного списка литературы: сначала фиксируются правила идентификаторов и даты обращения, затем по каждому DOI и URL проверяются целевая страница, перенаправления и архивная копия, а недостатки регистрируются по шести позициям.</summary>
-  </entry>
-  <entry>
-    <title>Karta kontroli DOI, URL i daty dostępu w bibliografii przed wysłaniem: najpierw utrwalić zasady identyfikatorów i daty, potem zestawić każdy DOI i adres z faktyczną stroną docelową i zapisać zerwania oraz przekierowania</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-pl.html</id>
-    <updated>2026-12-28T15:22:42Z</updated>
-    <summary>Błędny prefiks lub sufiks DOI, przejście DOI do wersji preprintsowej zamiast wydawniczej, zerwanie łańcucha przekierowań starego adresu, pominięta data dostępu przy pozycji bez DOI — wszystko to utrudnia recenzentowi i redaktorowi dotarcie do źródła. Skrócone linki, parametry śledzące i kopie różnych wersji tworzą kilka adresów dla jednej pozycji. Karta wychodzi od publicznych zasad czasopisma, wzoru bibliografii i potwierdzonego przez autorów ostatecznego wykazu literatury: najpierw utrwala zasady identyfikatorów i daty dostępu, następnie dla każdego DOI i URL sprawdza stronę docelową, przekierowania oraz kopię archiwalną, a braki rejestruje w sześciu miejscach.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 참고문헌 DOI·URL·접근 날짜 도달성 확인 카드: 먼저 식별자 형식과 접근 날짜 요구를 고정하고 각 DOI와 링크를 실제 도착 페이지와 대조해 끊김과 리디렉션을 기록한다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ko.html</id>
-    <updated>2026-12-28T15:22:42Z</updated>
-    <summary>문헌 목록의 DOI 접두사·접미사 오기, DOI가 출판사판이 아니라 프리프린트로 연결되는 경우, 오래된 링크의 리디렉션 끊김, DOI 없는 항목의 접근 날짜 누락은 심사위원과 편집자가 원문을 찾지 못하게 만듭니다. 짧은 링크, 추적 매개변수, 버전별 사본이 같은 문헌에 여러 주소를 만들기도 합니다. 이 카드는 공개된 투고 규정, 양식 예시, 저자가 확인한 확정 원고의 참고문헌표에서 출발해 식별자 형식과 접근 날짜 요구를 고정한 뒤, 각 DOI와 URL의 도착 페이지·리디렉션·보관 기록을 대조하고 여섯 위치에서 누락을 기록합니다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の参考文献 DOI・URL・アクセス日到達性確認カード：まず識別子の書式とアクセス日の要件を固定し、各 DOI とリンクを実際の遷移先と照合して切れ・リダイレクトを記録する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ja.html</id>
-    <updated>2026-12-28T15:22:42Z</updated>
-    <summary>文末項目の DOI 接頭辞や接尾辞の書き間違い、DOI が出版社版ではなくプレプリントへ解決されること、古いリンクのリダイレクト切れ、DOI のない項目でのアクセス日書き漏れは、査読者や編集者が原文へたどれなくなる原因です。短縮リンクや追跡パラメータ、版ごとの写しが同じ文献に複数アドレスを生むこともあります。このカードは公開された投稿規定、書式例、著者が確認した確定稿の参考文献表から出発し、識別子の書式とアクセス日の要件を固定してから、各 DOI と URL の遷移先・リダイレクト・保存記録を照合し、六つの位置で不足を記録します。</summary>
-  </entry>
-  <entry>
-    <title>投稿前參考文獻排序、同作者同年與團體署名排位核對卡：先凍結姓氏字順、後綴標註與團體排位規則，再把每筆文後條目逐項對回排序鍵並登記錯位</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-ordering-r181-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-ordering-r181-zh-hant.html</id>
-    <updated>2026-12-28T14:21:48Z</updated>
-    <summary>文後參考文獻表的排序看似只是字母順序，實際遇到同作者同年、團體署名、無作者條目、帶前綴姓氏與非拉丁轉寫時，很容易出現先後不一、後綴重複或漏排。譯本、附錄與分表的排序口徑一旦各自漂移，核對更難收口。本卡從期刊公開的投稿須知、體例頁與作者確認的定稿文獻表出發，先凍結姓氏字順、後綴標註與團體排位規則，再把每筆文後條目逐項對回排序鍵並登記錯位。</summary>
   </entry>
 </feed>
