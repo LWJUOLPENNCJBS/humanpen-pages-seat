@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-28T15:22:42Z</updated>
+  <updated>2026-12-28T16:24:32Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前多作者終稿簽核與版本凍結核對卡：先凍結提交稿版本與編號，再把每位作者的簽核逐條對回該版本並記錄簽核後改動</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-zh-hant.html</id>
+    <updated>2026-12-28T16:24:32Z</updated>
+    <summary>團隊裡常出現正文還在改、上傳的卻不是大家看過的那一版；某位作者口頭同意卻沒留下確認紀錄；通訊作者彙總後有人補了一段話，簽名仍掛在舊檔案上。本卡從期刊公開的投稿須知、團隊約定的簽核規則與凍結的提交稿出發，先定清哪一版算終稿、簽核要落哪些欄位，再按作者、按檔案、按改動逐項對回，把缺口寫清由誰補簽、由誰重傳。</summary>
+  </entry>
+  <entry>
+    <title>投稿前多作者终稿签核与版本冻结核对卡：先冻结提交稿版本与编号，再把每位作者的签核逐条对回该版本并记录签核后改动</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-zh-hans.html</id>
+    <updated>2026-12-28T16:24:32Z</updated>
+    <summary>团队里常出现正文还在改、上传的却不是大家看过的那一版；某位作者口头同意却没留下确认记录；通讯作者汇总后有人补了一段话，签名仍挂在旧文件上。本卡从期刊公开的投稿须知、团队约定的签核规则与冻结的提交稿出发，先定清哪一版算终稿、签核要落哪些字段，再按作者、按文件、按改动逐项对回，把缺口写清由谁补签、由谁重传。</summary>
+  </entry>
+  <entry>
+    <title>Карточка проверки финального согласования соавторами и фиксации версии перед отправкой: сначала зафиксировать версию и номер отправляемого файла, затем сверить подтверждение каждого автора с этой версией и учесть правки после согласования</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-ru.html</id>
+    <updated>2026-12-28T16:24:32Z</updated>
+    <summary>В команде нередко получается так: текст ещё правится, а в систему загружается не та версия, которую видели все; устное согласие осталось без записи; после сводки ответственного автора добавили фразу, а подписи остались на старом файле. эта карточка начинается с опубликованных правил журнала, письменной договорённости команды и зафиксированного отправляемого файла: сначала определяется, какая версия считается окончательной и какие поля нужны для подтверждения, затем всё сверяется по автору, файлу и правке, а пробелы фиксируются с указанием, кто должен подтвердить повторно и кто загрузить заново.</summary>
+  </entry>
+  <entry>
+    <title>Karta kontroli końcowego zatwierdzenia przez współautorów i zamrożenia wersji przed wysyłką: najpierw zamrozić wersję i numer pliku do przesłania, potem porównać zatwierdzenie każdego autora z tą wersją i odnotować zmiany po zatwierdzeniu</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-pl.html</id>
+    <updated>2026-12-28T16:24:32Z</updated>
+    <summary>W zespole często zdarza się, że tekst wciąż się zmienia, a do systemu trafia inna wersja niż ta, którą widzieli wszyscy; ustna zgoda nie zostawia śladu, a po zebraniu podpisów przez autora korespondencyjnego dopisano zdanie, podpisy zaś nadal odnoszą się do starego pliku. Ta karta wychodzi od publicznych zasad czasopisma, pisemnego porozumienia zespołu i zamrożonego pliku przeznaczonego do przesłania: najpierw ustala, która wersja jest ostateczna i jakie pola musi zawierać zatwierdzenie, potem sprawdza wszystko według autora, pliku i zmiany, a braki zapisuje z wskazaniem, kto ma ponownie zatwierdzić i kto ponownie przesłać plik.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 공동 저자 최종 승인과 판 고정 확인 카드: 먼저 제출 원고의 판과 번호를 고정하고 각 저자의 승인을 그 판에 대조한 뒤 승인 후 변경을 기록한다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-ko.html</id>
+    <updated>2026-12-28T16:24:32Z</updated>
+    <summary>본문이 아직 수정 중인데 모두가 본 판과 다른 파일을 업로드하거나, 구두 동의만 남아 확인 기록이 없거나, 연락 저자가 취합한 뒤 한 문장을 덧붙였는데 서명이 옛 판에 머무는 경우가 흔합니다. 이 카드는 공개된 투고 규정, 팀이 정한 승인 규칙, 고정된 제출 원고에서 출발하여 무엇을 확정판으로 볼지와 승인 기재 항목을 먼저 고정한 다음, 저자·파일·변경별로 대조하고 부족한 항목을 누가 재승인하고 누가 재업로드할지 기록합니다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の共著者最終承認と版固定確認カード：まず提出稿の版と番号を固定し、各著者の承認をその版へ照合して承認後の変更を記録する</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-ja.html</id>
+    <updated>2026-12-28T16:24:32Z</updated>
+    <summary>本文がまだ修正中なのに全員が見た版とは別のファイルをアップロードしてしまう、口頭の同意だけが残って確認記録がない、連絡著者が取りまとめた後に一文追加されたのに署名が旧版のままになる。このカードは公開された投稿規定、チームが取り決めた承認規則、固定済みの提出稿から出発し、何をもって確定稿とするかと承認欄を先に固定してから、著者・ファイル・変更ごとに照合し、不足を誰が再承認し誰が再アップロードするかまで記録します。</summary>
+  </entry>
   <entry>
     <title>投稿前參考文獻 DOI、URL 與存取日期可達性核對卡：先凍結識別碼格式與存取日期要求，再把每條 DOI 與連結逐項對回落地頁並登記失效與跳轉</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-zh-hant.html</id>
     <updated>2026-12-28T11:15:19Z</updated>
     <summary>正文裡的引注不只要和文後條目對得上，還要落在它真正支撐的那句話旁、按期刊規定的順序首次出現，轉引的來源也要能追到原處。增補一句、刪去一段或調整章節後，引注常常留在舊位置，編號鏈斷在中間，多處合併引用把不同來源混為一談，轉引只寫了二手出處卻沒寫明轉引自誰。本卡從期刊公開的投稿須知、引注體例頁與作者確認的定稿出發，先凍結引注落點、排序與轉引標註規則，再把正文每處引注逐條對回論斷與原始出處並登記缺口。</summary>
-  </entry>
-  <entry>
-    <title>投稿前引注位置、引用顺序与转引来源核查卡：先冻结期刊的引注落点与排序规则，再把正文每处引注逐条对回论断与原始出处并登记缺口</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-zh-hans.html</id>
-    <updated>2026-12-28T11:15:19Z</updated>
-    <summary>正文里的引注不只要和文后条目对得上，还要落在它真正支撑的那句话旁、按期刊规定的顺序首次出现，转引的来源也要能追到原处。增补一句、删去一段或调整章节后，引注常常留在旧位置，编号链断在中间，多处合并引用把不同来源混为一谈，转引只写了二手出处却没写明转引自谁。本卡从期刊公开的投稿须知、引注体例页与作者确认的定稿出发，先冻结引注落点、排序与转引标注规则，再把正文每处引注逐条对回论断与原始出处并登记缺口。</summary>
-  </entry>
-  <entry>
-    <title>Карта проверки размещения ссылок, порядка цитирования и первичных источников при перекрёстных ссылках перед подачей: сначала зафиксировать правила журнала, затем сопоставить каждую ссылку в тексте с утверждением и первоисточником</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-ru.html</id>
-    <updated>2026-12-28T11:15:19Z</updated>
-    <summary>Ссылка в тексте должна не только соответствовать списку литературы, но и стоять рядом с тем утверждением, которое она подтверждает, появляться в порядке, заданном правилами журнала, а при перекрёстной ссылке вести к первоисточнику. После добавления предложения, удаления абзаца или перестановки разделов ссылка нередко остаётся на старом месте, нумерация рвётся, несколько источников в одной скобке смешивают разные утверждения, а перекрёстная ссылка указывает лишь на посредника, не называя исходную работу. Эта карта отталкивается от опубликованных правил подачи, страницы оформления ссылок и подтверждённого авторами окончательного варианта: сначала фиксируются правила размещения, порядка и пометки перекрёстных ссылок, затем каждая ссылка в тексте построчно сопоставляется с утверждением и первоисточником, а расхождения заносятся в реестр.</summary>
-  </entry>
-  <entry>
-    <title>Karta kontroli umiejscowienia cytowań, kolejności odwołań i źródeł cytowań pośrednich przed zgłoszeniem: najpierw utrwalić zasady czasopisma, potem zestawić każde odwołanie w tekście z twierdzeniem i źródłem pierwotnym</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-pl.html</id>
-    <updated>2026-12-28T11:15:19Z</updated>
-    <summary>Odwłanie w tekście musi nie tylko odpowiadać wykazowi literatury, lecz stać przy twierdzeniu, które potwierdza, pojawiać się w kolejności wymaganej przez czasopismo, a w przypadku cytowania pośredniego prowadzić do źródła pierwotnego. Po dodaniu zdania, usunięciu akapitu lub przestawieniu rozdziałów odwołanie często zostaje na dawnym miejscu, ciąg numerów się przerywa, kilka źródeł w jednym nawiasie miesza odrębne twierdzenia, a cytowanie pośrednie podaje tylko opracowanie pośredniczące bez wskazania oryginału. Niniejsza karta wychodzi od publicznych zasad zgłaszania, strony redakcji odwołań i zweryfikowanej przez autorów wersji ostatecznej: najpierw utrwala reguły umiejscowienia, kolejności i oznaczania cytowań pośrednich, następnie punkt po punkcie zestawia każde odwołanie z twierdzeniem i źródłem pierwotnym, a luki wpisuje do rejestru.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 인용 위치·인용 순서·재인용 출처 확인 카드: 먼저 투고 규정의 인용 배치와 정렬 규칙을 고정하고, 본문의 각 인용을 주장과 원문 출처에 하나씩 대조해 빈칸을 기록한다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-ko.html</id>
-    <updated>2026-12-28T11:15:19Z</updated>
-    <summary>본문의 인용은 문헌 목록과 맞는 것만으로 충분하지 않다. 뒷받침하는 주장 바로 곁에 놓이고, 규정에 정한 순서로 처음 등장해야 하며, 재인용이라면 원래 출처까지 거슬러 확인할 수 있어야 한다. 문장을 하나 덧붙이거나 문단을 지우고 장을 옮기면 인용이 옛 자리에 남아 번호 연결이 끊기고, 여러 출처를 한꺼번에 묶은 인용에서 서로 다른 주장이 섞이며, 재인용이 건너온 자료만 적고 원출처를 밝히지 않는 일이 생긴다. 이 카드는 공개된 투고 규정, 인용 양식 안내, 저자가 확인한 최종 원고를 출발점으로 삼아 인용 배치·정렬·재인용 표기 규칙을 고정하고, 본문의 각 인용을 주장과 원문 출처에 조목별로 대조해 빈칸을 기록한다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の引用位置・引用順序・二次引用の出典確認カード：まず投稿規程の引用の置き方と並び順の規則を凍結し、本文の各引用を主張と原典へ一つずつ突き合わせて不足を記録する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-ja.html</id>
-    <updated>2026-12-28T11:15:19Z</updated>
-    <summary>本文の引用は、文末の文献リストと対応するだけで足りるわけではない。支える主張のすぐそばに置かれ、規程に定められた順序で初出していなければならず、二次引用ならば元の出典までたどれる必要がある。一文を足す、段落を削る、章を入れ替えると、引用が古い位置に残ったままになり、番号の連続が途切れ、複数の出典をまとめた引用で別々の主張が混ざり、二次引用が元の出典を示さないことがある。本カードは公開された投稿規程、引用書式ページ、著者が確認した確定稿を出発点に、引用の置き方・並び順・二次引用の表記規則を凍結し、本文の各引用を主張と原典へ逐条で突き合わせて不足を記録する。</summary>
-  </entry>
-  <entry>
-    <title>投稿前非英文文獻原文題名、譯文標註與轉寫體例核對卡：先凍結期刊須知對非英文來源的著錄規則，再把文後條目與正文引註逐處對回並登記缺口</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-zh-hant.html</id>
-    <updated>2026-12-28T09:20:43Z</updated>
-    <summary>參考文獻表裡若有非英文來源，期刊須知與體例頁常規定是否保留原文題名、是否用方括號附譯文、是否註明原文語種、作者與刊名按哪套轉寫方案拼寫、題名大小寫與變音符號如何處理。看似只是文後條目的一行字，卻常在校樣階段集中返工：同一篇非英文文獻在正文引註裡指向一個題名、在文後條目裡寫成另一種譯法，摘要、圖注與補充材料裡的同源引文各用各的寫法，轉寫方案前後不一致。本卡從期刊公開的須知條款、體例頁樣例與作者確認的定稿出發，先凍結非英文來源的著錄與轉寫規則，再把文後條目與正文引註逐處對回並登記缺口。</summary>
   </entry>
 </feed>
