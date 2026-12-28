@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-28T16:24:32Z</updated>
+  <updated>2026-12-28T17:20:42Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前公式、變數符號與數學記號體例核對卡：先固定期刊體例與符號定義基準，再逐處比對正文、附錄與圖內公式的寫法、編號與引用</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-zh-hant.html</id>
+    <updated>2026-12-28T17:20:42Z</updated>
+    <summary>同一篇稿子裡，同一個符號在方法節和附錄裡寫法不同，公式在正文編號連續、到了補充材料又從一重新開始，圖裡的公式與正文差了一個下標。本卡從期刊公開的投稿須知、排版體例與作者自己確認的符號定義表出發，先定清每個符號的含義、上下標與字體，再按位置逐條比對公式寫法、編號與引用，把對不上的地方登記下來由作者逐項修訂。</summary>
+  </entry>
+  <entry>
+    <title>投稿前公式、变量符号与数学记号体例核对卡：先固定期刊体例与符号定义基准，再逐处比对正文、附录与图内公式的写法、编号与引用</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-zh-hans.html</id>
+    <updated>2026-12-28T17:20:42Z</updated>
+    <summary>同一篇稿子里，同一个符号在方法节和附录里写法不同，公式在正文编号连续、到了补充材料又从一重新开始，图里的公式与正文差了一个下标。本卡从期刊公开的投稿须知、排版体例与作者自己确认的符号定义表出发，先定清每个符号的含义、上下标与字体，再按位置逐条比对公式写法、编号与引用，把对不上的地方登记下来由作者逐项修订。</summary>
+  </entry>
+  <entry>
+    <title>Карта проверки формул, обозначений переменных и математической записи перед подачей: сначала закрепить требования журнала и базовый список обозначений, затем сверить написание формул, нумерацию и ссылки в тексте, приложениях и рисунках</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-ru.html</id>
+    <updated>2026-12-28T17:20:42Z</updated>
+    <summary>В одной рукописи один и тот же символ в разделе методов и в приложении записан по-разному, нумерация формул в тексте идёт подряд, а в дополнительных материалах начинается заново с единицы, а в формуле на рисунке нижний индекс отличается на одну позицию. Эта карта исходит из открытых страниц требований журнала и памятки по оформлению, а также из подтверждённого авторами списка обозначений: сначала определяются значение каждого символа, верхние и нижние индексы и шрифт, затем по местам сверяются написание формул, нумерация и ссылки, а расхождения записываются, чтобы автор мог их устранить.</summary>
+  </entry>
+  <entry>
+    <title>Karta sprawdzenia wzorów, oznaczeń zmiennych i zapisu matematycznego przed wysłaniem: najpierw ustalić zasady czasopisma i podstawowy wykaz oznaczeń, potem punkt po punkcie porównać zapis wzorów, numerację i odsyłacze w tekście, załącznikach i na rysunkach</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-pl.html</id>
+    <updated>2026-12-28T17:20:42Z</updated>
+    <summary>W jednym rękopisie ten sam symbol w rozdziale metod i w załączniku jest zapisany inaczej, numeracja wzorów w tekście biegnie kolejno, a w materiałach dodatkowych zaczyna się od nowa od jedynki, a we wzorze na rysunku dolny indeks różni się o jedno miejsce. Karta wychodzi od publicznych stron zasad czasopisma i wskazówek redakcyjnych oraz od potwierdzonego przez autorów wykazu oznaczeń: najpierw ustala znaczenie każdego symbolu, górne i dolne indeksy oraz krój pisma, potem punkt po punkcie porównuje zapis wzorów, numerację i odsyłacze, a rozbieżności zapisuje, aby autor mógł je usunąć.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 수식·변수 기호·수학 표기 체재 점검 카드: 먼저 투고 규정과 기호 정의 기준을 굳히고, 본문·부록·그림 속 수식의 표기와 번호, 인용을 위치마다 맞춰 본다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-ko.html</id>
+    <updated>2026-12-28T17:20:42Z</updated>
+    <summary>한 원고 안에서 같은 기호가 방법 절과 부록에서 다르게 적히거나, 본문에서는 수식 번호가 이어지는데 보충 자료에서는 다시 하나부터 매겨지거나, 그림 속 수식만 아래첨자가 한 칸 어긋나기도 한다. 이 카드는 투고 규정 공개 페이지와 체재 안내, 저자가 직접 확인한 기호 정의표에서 출발하여 각 기호의 뜻과 위아래 첨자, 글자체를 먼저 정하고, 위치마다 수식의 표기와 번호, 인용을 대조하여 어긋난 곳을 적어 두어 저자가 고칠 수 있게 한다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の数式・変数記号・数学記法の体裁チェックカード：まず投稿規定と記号定義の基準を固め、本文・付録・図中の数式の書き方、番号、引用を箇所ごとに照合する</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/equation-notation-r187-ja.html</id>
+    <updated>2026-12-28T17:20:42Z</updated>
+    <summary>同じ原稿の中で、同じ記号が方法の節と付録で違う書き方になっていたり、本文では数式番号が続いているのに補足資料では一から振り直されていたり、図の中の数式だけ下付きが一つずれていたりする。本カードは投稿規定の公開ページと体裁の説明、著者自身が確認した記号定義表を出発点に、各記号の意味、上下付き文字と字体を先に決め、位置ごとに数式の書き方、番号、引用を照合し、食い違う箇所を記録して著者が直せるようにする。</summary>
+  </entry>
   <entry>
     <title>投稿前多作者終稿簽核與版本凍結核對卡：先凍結提交稿版本與編號，再把每位作者的簽核逐條對回該版本並記錄簽核後改動</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/author-signoff-r185-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-export-encoding-r179-zh-hant.html</id>
     <updated>2026-12-28T13:22:00Z</updated>
     <summary>參考文獻從管理器匯出到稿件或投稿系統時，姓名拆分、重音符號、標題大小寫、條目鍵與分隔設定容易在轉換中遺失或變形。同一筆記錄在庫裡、在稿件裡和在投稿系統裡可能各自不同，匯出後再回改又常常只改了一處。本卡從期刊公開的投稿須知、體例頁與作者確認的文獻庫出發，先凍結匯出格式、欄位對應與字元編碼規則，再把每筆匯出記錄逐項對回庫內條目與投稿系統欄位並登記缺口。</summary>
-  </entry>
-  <entry>
-    <title>投稿前引文管理库导出与参考文献字符编码保真核对卡：先冻结导出格式、字段映射与字符编码规则，再把每条导出记录逐项对回库内条目与投稿系统字段并登记缺口</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-export-encoding-r179-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-export-encoding-r179-zh-hans.html</id>
-    <updated>2026-12-28T13:22:00Z</updated>
-    <summary>参考文献从管理器导出到稿件或投稿系统时，姓名拆分、重音符号、标题大小写、条目键与分隔符很容易在转换中丢失或变形。同一条记录在库里、在稿件里和在投稿系统里可能各自不同，导出后再回改又常常只改了一处。本卡从期刊公开的投稿须知、体例页与作者确认的文献库出发，先冻结导出格式、字段映射与字符编码规则，再把每条导出记录逐项对回库内条目与投稿系统字段并登记缺口。</summary>
-  </entry>
-  <entry>
-    <title>Карта проверки выгрузки из базы управления цитированием и сохранности кодировки ссылок перед подачей: сначала зафиксировать правила формата выгрузки, сопоставления полей и кодировки, затем сопоставить каждую выгруженную запись с исходным пунктом и полями системы подачи и записать расхождения</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-export-encoding-r179-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-export-encoding-r179-ru.html</id>
-    <updated>2026-12-28T13:22:00Z</updated>
-    <summary>При выгрузке списка литературы из менеджера в рукопись или систему подачи часто теряются или искажаются разделение фамилии и имени, диакритические знаки, регистр заголовка, ключ записи и разделители. Одна и та же запись в базе, в рукописи и в системе подачи может выглядеть по-разному, а правка после выгрузки нередко затрагивает только один из этих мест. эта карта начинается с опубликованных правил журнала, примера оформления и подтверждённой автором базы, фиксирует правила формата, полей и кодировки, после чего сопоставляет каждую запись с исходным пунктом и полями системы и регистрирует пробелы.</summary>
-  </entry>
-  <entry>
-    <title>Karta kontroli eksportu z bazy zarządzania cytowaniami i zachowania kodowania znaków w bibliografii przed zgłoszeniem: najpierw utrwalić zasady formatu eksportu, mapowania pól i kodowania, potem zestawić każdy rekord z wpisem w bazie i polami systemu zgłoszeń oraz zapisać braki</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-export-encoding-r179-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-export-encoding-r179-pl.html</id>
-    <updated>2026-12-28T13:22:00Z</updated>
-    <summary>Przy eksporcie bibliografii z menedżera do rękopisu lub systemu zgłoszeń łatwo tracą się lub zniekształcają podział nazwiska i imienia, znaki diakrytyczne, wielkość liter w tytule, klucz rekordu oraz separatory. Ten sam wpis w bazie, w rękopisie i w systemie może wyglądać inaczej, a poprawka po eksporcie często obejmuje tylko jedno z tych miejsc. Karta wychodzi z publicznych zasad czasopisma, przykładu opracowania i potwierdzonej przez autora bazy, utrwala zasady formatu, pól i kodowania, a następnie zestawia każdy rekord z wpisem źródłowym i polami systemu, zapisując braki.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 인용 관리 자료 내보내기와 참고문헌 문자 인코딩 보존 확인 카드: 내보내기 형식·항목 대응·문자 인코딩 규칙을 먼저 고정하고 내보낸 각 기록을 원자료 항목과 투고 화면 칸에 대조해 빈칸을 기록한다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-export-encoding-r179-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-export-encoding-r179-ko.html</id>
-    <updated>2026-12-28T13:22:00Z</updated>
-    <summary>참고문헌을 관리 프로그램에서 원고나 투고 화면으로 내보낼 때 성과 이름을 나누는 방식, 강세 부호, 제목의 대소문자, 항목 키와 구분 기호가 변환 중에 사라지거나 변형되기 쉽습니다. 같은 기록이 원자료·원고·투고 화면에서 서로 달라지고, 내보낸 뒤에 고쳐도 한 곳만 바뀌는 경우가 많습니다. 이 카드는 공개된 투고 규정과 양식 예시, 저자가 확인한 자료에서 출발해 내보내기 형식·항목 대응·문자 인코딩 규칙을 고정한 뒤 각 기록을 원자료 항목과 투고 화면 칸에 대조하고 빈칸을 기록합니다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の引用管理データベース書き出しと参考文献文字コード保全確認カード：書き出し形式・項目対応・文字コードの規則を先に固定し、書き出した各記録を登録項目と投稿画面の欄へ照合して不足を記録する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-export-encoding-r179-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-export-encoding-r179-ja.html</id>
-    <updated>2026-12-28T13:22:00Z</updated>
-    <summary>参考文献を管理ソフトから原稿や投稿画面へ書き出す際、姓と名の分け方、アクセント記号、表題の大文字小文字、項目キーや区切り文字が変換で失われたり崩れたりすることがあります。同じ記録が登録元・原稿・投稿画面で別々になり、書き出し後に直しても一部だけ直ることがよくあります。このカードは、投稿規定と書式例、著者が確認した登録データから出発し、書き出し形式・項目対応・文字コードの規則を固定してから、各記録を登録項目および投稿画面の欄と照合し、不足を記録します。</summary>
-  </entry>
-  <entry>
-    <title>投稿前引注位置、引用順序與轉引來源核查卡：先凍結期刊的引注落點與排序規則，再把正文每處引注逐條對回論斷與原始出處並登記缺口</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/citation-placement-r177-zh-hant.html</id>
-    <updated>2026-12-28T11:15:19Z</updated>
-    <summary>正文裡的引注不只要和文後條目對得上，還要落在它真正支撐的那句話旁、按期刊規定的順序首次出現，轉引的來源也要能追到原處。增補一句、刪去一段或調整章節後，引注常常留在舊位置，編號鏈斷在中間，多處合併引用把不同來源混為一談，轉引只寫了二手出處卻沒寫明轉引自誰。本卡從期刊公開的投稿須知、引注體例頁與作者確認的定稿出發，先凍結引注落點、排序與轉引標註規則，再把正文每處引注逐條對回論斷與原始出處並登記缺口。</summary>
   </entry>
 </feed>
