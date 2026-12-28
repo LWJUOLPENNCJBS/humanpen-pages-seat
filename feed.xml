@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-28T14:21:48Z</updated>
+  <updated>2026-12-28T15:22:42Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前參考文獻 DOI、URL 與存取日期可達性核對卡：先凍結識別碼格式與存取日期要求，再把每條 DOI 與連結逐項對回落地頁並登記失效與跳轉</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-zh-hant.html</id>
+    <updated>2026-12-28T15:22:42Z</updated>
+    <summary>文後條目裡的 DOI 前綴後綴寫錯、DOI 解析落到預印本而非出版商版、舊連結跳轉鏈斷裂、無 DOI 條目漏填存取日期，都會讓審稿人與編輯按圖索驥時找不到原文。短連結、追蹤參數與跨版本副本又會讓同一條文獻出現幾種不同位址。本卡從期刊公開的投稿須知、體例頁與作者確認的定稿文獻表出發，先凍結識別碼格式與存取日期要求，再逐條核對 DOI 與 URL 的落地頁、跳轉與存檔記錄，按六個位置登記缺口。</summary>
+  </entry>
+  <entry>
+    <title>投稿前参考文献 DOI、URL 与访问日期可达性核对卡：先冻结标识符格式与访问日期要求，再把每条 DOI 与链接逐项对回落地页并登记失效与跳转</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-zh-hans.html</id>
+    <updated>2026-12-28T15:22:42Z</updated>
+    <summary>文后条目里的 DOI 前缀后缀写错、DOI 解析落到预印本而非出版商版、旧链接跳转链断裂、无 DOI 条目漏填访问日期，都会让审稿人与编辑按图索骥时找不到原文。短链接、追踪参数和跨版本副本又会让同一条文献出现几种不同地址。本卡从期刊公开的投稿须知、体例页与作者确认的定稿文献表出发，先冻结标识符格式与访问日期要求，再逐条核对 DOI 与 URL 的落地页、跳转与存档记录，按六个位置登记缺口。</summary>
+  </entry>
+  <entry>
+    <title>Карта проверки DOI, URL и даты обращения в списке литературы перед отправкой: сначала зафиксировать правила идентификаторов и даты, затем сверить каждый DOI и адрес с фактической страницей и записать сбои и перенаправления</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ru.html</id>
+    <updated>2026-12-28T15:22:42Z</updated>
+    <summary>Ошибка в префиксе или суффиксе DOI, переход DOI не на издательскую версию, а на препринт, обрыв цепочки перенаправлений старой ссылки, пропущенная дата обращения у записи без DOI — всё это мешает рецензенту и редактору найти первоисточник. Короткие ссылки, параметры отслеживания и копии разных версий создают несколько адресов для одной и той же работы. Карта отталкивается от опубликованных правил журнала, примера оформления и согласованного авторами окончательного списка литературы: сначала фиксируются правила идентификаторов и даты обращения, затем по каждому DOI и URL проверяются целевая страница, перенаправления и архивная копия, а недостатки регистрируются по шести позициям.</summary>
+  </entry>
+  <entry>
+    <title>Karta kontroli DOI, URL i daty dostępu w bibliografii przed wysłaniem: najpierw utrwalić zasady identyfikatorów i daty, potem zestawić każdy DOI i adres z faktyczną stroną docelową i zapisać zerwania oraz przekierowania</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-pl.html</id>
+    <updated>2026-12-28T15:22:42Z</updated>
+    <summary>Błędny prefiks lub sufiks DOI, przejście DOI do wersji preprintsowej zamiast wydawniczej, zerwanie łańcucha przekierowań starego adresu, pominięta data dostępu przy pozycji bez DOI — wszystko to utrudnia recenzentowi i redaktorowi dotarcie do źródła. Skrócone linki, parametry śledzące i kopie różnych wersji tworzą kilka adresów dla jednej pozycji. Karta wychodzi od publicznych zasad czasopisma, wzoru bibliografii i potwierdzonego przez autorów ostatecznego wykazu literatury: najpierw utrwala zasady identyfikatorów i daty dostępu, następnie dla każdego DOI i URL sprawdza stronę docelową, przekierowania oraz kopię archiwalną, a braki rejestruje w sześciu miejscach.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 참고문헌 DOI·URL·접근 날짜 도달성 확인 카드: 먼저 식별자 형식과 접근 날짜 요구를 고정하고 각 DOI와 링크를 실제 도착 페이지와 대조해 끊김과 리디렉션을 기록한다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ko.html</id>
+    <updated>2026-12-28T15:22:42Z</updated>
+    <summary>문헌 목록의 DOI 접두사·접미사 오기, DOI가 출판사판이 아니라 프리프린트로 연결되는 경우, 오래된 링크의 리디렉션 끊김, DOI 없는 항목의 접근 날짜 누락은 심사위원과 편집자가 원문을 찾지 못하게 만듭니다. 짧은 링크, 추적 매개변수, 버전별 사본이 같은 문헌에 여러 주소를 만들기도 합니다. 이 카드는 공개된 투고 규정, 양식 예시, 저자가 확인한 확정 원고의 참고문헌표에서 출발해 식별자 형식과 접근 날짜 요구를 고정한 뒤, 각 DOI와 URL의 도착 페이지·리디렉션·보관 기록을 대조하고 여섯 위치에서 누락을 기록합니다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の参考文献 DOI・URL・アクセス日到達性確認カード：まず識別子の書式とアクセス日の要件を固定し、各 DOI とリンクを実際の遷移先と照合して切れ・リダイレクトを記録する</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/doi-url-resolution-r183-ja.html</id>
+    <updated>2026-12-28T15:22:42Z</updated>
+    <summary>文末項目の DOI 接頭辞や接尾辞の書き間違い、DOI が出版社版ではなくプレプリントへ解決されること、古いリンクのリダイレクト切れ、DOI のない項目でのアクセス日書き漏れは、査読者や編集者が原文へたどれなくなる原因です。短縮リンクや追跡パラメータ、版ごとの写しが同じ文献に複数アドレスを生むこともあります。このカードは公開された投稿規定、書式例、著者が確認した確定稿の参考文献表から出発し、識別子の書式とアクセス日の要件を固定してから、各 DOI と URL の遷移先・リダイレクト・保存記録を照合し、六つの位置で不足を記録します。</summary>
+  </entry>
   <entry>
     <title>投稿前參考文獻排序、同作者同年與團體署名排位核對卡：先凍結姓氏字順、後綴標註與團體排位規則，再把每筆文後條目逐項對回排序鍵並登記錯位</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-ordering-r181-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-zh-hant.html</id>
     <updated>2026-12-28T09:20:43Z</updated>
     <summary>參考文獻表裡若有非英文來源，期刊須知與體例頁常規定是否保留原文題名、是否用方括號附譯文、是否註明原文語種、作者與刊名按哪套轉寫方案拼寫、題名大小寫與變音符號如何處理。看似只是文後條目的一行字，卻常在校樣階段集中返工：同一篇非英文文獻在正文引註裡指向一個題名、在文後條目裡寫成另一種譯法，摘要、圖注與補充材料裡的同源引文各用各的寫法，轉寫方案前後不一致。本卡從期刊公開的須知條款、體例頁樣例與作者確認的定稿出發，先凍結非英文來源的著錄與轉寫規則，再把文後條目與正文引註逐處對回並登記缺口。</summary>
-  </entry>
-  <entry>
-    <title>投稿前非英文文献原文题名、译文标注与转写体例核对卡：先冻结期刊须知对非英文来源的著录规则，再把文后条目与正文引注逐处对回并登记缺口</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-zh-hans.html</id>
-    <updated>2026-12-28T09:20:43Z</updated>
-    <summary>参考文献表里若有非英文来源，期刊须知与体例页常规定是否保留原文题名、是否用方括号附译文、是否注明原文语种、作者与刊名按哪套转写方案拼写、题名大小写与变音符号如何处理。看似只是文后条目的一行字，却常在校样阶段集中返工：同一篇非英文文献在正文引注里指向一个题名、在文后条目里写成另一种译法，摘要、图注与补充材料里的同源引文各用各的写法，转写方案前后不一致。本卡从期刊公开的须知条款、体例页样例与作者确认的定稿出发，先冻结非英文来源的著录与转写规则，再把文后条目与正文引注逐处对回并登记缺口。</summary>
-  </entry>
-  <entry>
-    <title>Карточка проверки перед подачей: оригинальное заглавие иноязычных источников, пометка перевода и правила транскрипции — сначала зафиксируйте требования правил журнала, затем сверьте список литературы и внутритекстовые ссылки по каждому месту и запишите пробелы</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-ru.html</id>
-    <updated>2026-12-28T09:20:43Z</updated>
-    <summary>Когда в списке литературы есть источники не на языке статьи, правила журнала или страница оформления часто определяют, сохранять ли заглавие на языке оригинала, приводить ли перевод в квадратных скобках, указывать ли язык первоисточника, по какой схеме передавать имена авторов и название журнала, как соблюдать регистр и диакритические знаки. То, что выглядит одной строкой в списке литературы, нередко становится причиной правок на стадии корректуры: внутритекстовая ссылка и список литературы указывают на один и тот же источник под разными заглавиями, в аннотации, подписях к рисункам и дополнительных материалах тот же источник записан по-своему, а схема транскрипции меняется от раздела к разделу. Эта карточка отталкивается от опубликованных правил журнала, примеров оформления и окончательного варианта, подтверждённого авторами: сначала фиксируются правила записи и транскрипции иноязычных источников, затем список литературы и внутритекстовые ссылки сверяются построчно, а найденные расхождения регистрируются.</summary>
-  </entry>
-  <entry>
-    <title>Karta kontroli przed zgłoszeniem: oryginalny tytuł literatury nieangielskiej, oznaczenie tłumaczenia i zasady transkrypcji — najpierw utrwal wymogi regulaminu, potem zestaw wykaz literatury i cytowania w tekście punkt po punkcie i zapisz luki</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-pl.html</id>
-    <updated>2026-12-28T09:20:43Z</updated>
-    <summary>Gdy w wykazie literatury znajdują się pozycje nieangielskie, regulamin czasopisma lub strona zasad redakcyjnych często określają, czy zachować tytuł w języku oryginału, czy dodać tłumaczenie w nawiasie kwadratowym, czy oznaczyć język źródła, według jakiego schematu zapisywać nazwiska autorów i tytuł czasopisma oraz jak traktować wielkość liter i znaki diakrytyczne. Różnica widoczna na jednej linii wykazu nierzadko wraca jako poprawka na etapie korekty: cytowanie w tekście i pozycja w wykazie wskazują to samo źródło pod innymi tytułami, w streszczeniu, podpisach pod rycinami i materiałach uzupełniających ten sam przypadek zapisano inaczej, a schemat transkrypcji zmienia się między rozdziałami. Karta wychodzi od opublikowanego regulaminu, przykładów zasad redakcyjnych i ostatecznej wersji potwierdzonej przez autorów: najpierw utrwala zasady zapisu i transkrypcji źródeł nieangielskich, następnie punkt po punkcie zestawia wykaz literatury z cytowaniami w tekście i rejestruje stwierdzone rozbieżności.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 비영어 문헌 원어 제목·번역 표기·전사 규칙 점검 카드: 먼저 투고 규정의 비영어 출처 기재 규칙을 고정하고, 참고문헌 목록과 본문 인용을 하나씩 대조해 빈칸을 기록한다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-ko.html</id>
-    <updated>2026-12-28T09:20:43Z</updated>
-    <summary>참고문헌 목록에 비영어 출처가 들어 있으면, 투고 규정이나 양식 안내에서는 원어 제목을 남기는지, 괄호로 번역 제목을 덧붙이는지, 원어 언어를 밝히는지, 저자명과 학술지명을 어떤 전사 방식으로 적는지, 제목의 대소문자와 악센트 부호를 어떻게 다루는지를 정하는 경우가 많다. 문헌 목록의 한 줄로 보이는 차이가 교정 단계에서 한꺼번에 되돌아오는데, 본문 인용과 문헌 목록이 같은 출처를 서로 다른 제목으로 가리키거나, 요약·그림 설명·보충자료의 같은 출처가 제각기 다른 옮김으로 적히고 전사 방식도 앞뒤로 어긋난다. 이 카드는 공개된 투고 규정, 양식 예시, 저자가 확인한 최종 원고를 출발점으로 삼아 비영어 출처의 기재와 전사 규칙을 고정한 뒤, 문헌 목록과 본문 인용을 조목별로 대조해 빈칸을 기록한다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の非英語文献・原語題名、訳題表記、転写ルール確認カード：まず投稿規程の非英語出典の記載規則を凍結し、文献リストと本文引用を一つずつ突き合わせて不足を記録する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nonenglish-refs-r175-ja.html</id>
-    <updated>2026-12-28T09:20:43Z</updated>
-    <summary>参考文献表に非英語の出典が含まれる場合、投稿規程や書式ページでは、原語の題名を残すか、角括弧で訳題を添えるか、原語の言語を示すか、著者名と雑誌名をどの転写方式で綴るか、題名の大文字小文字やアクセント記号をどう扱うかが定められることがある。文後列表の一行に見える差が、校了段階で集中して差し戻される：本文引用と文献リストで同じ出典の題名が食い違い、要旨・図注・補足資料の同じ出典がそれぞれ別の訳し方になり、転写方式も前後で揺れる。本カードは公開された投稿規程、書式ページの例、著者が確認した確定稿を出発点に、非英語出典の記載と転写ルールを凍結し、文献リストと本文引用を逐条で突き合わせて不足を記録する。</summary>
-  </entry>
-  <entry>
-    <title>投稿前拼寫、專名轉寫與英美變體一致性核對卡：先凍結期刊須知裡的拼寫與轉寫規則，再把全文各處的詞形與專名逐處對回並登記缺口</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/spelling-variant-r173-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/spelling-variant-r173-zh-hant.html</id>
-    <updated>2026-12-28T08:19:30Z</updated>
-    <summary>期刊在投稿須知或排版體例頁裡常對拼寫寫法有明文規定：同一詞採用英式還是美式拼法、複合詞連寫還是分寫、帶變音符號的姓名與地名是否保留原拼寫、非拉丁文字的專名按哪套轉寫方案拼寫、縮寫與商品名的大小寫及詞形是否固定。這類差異看似只是個別字母，卻常在校樣階段集中出現：同一位作者在正文、致謝與參考文獻表裡拼成兩種樣子，正文用英式而摘要用美式，日文與中文稿裡的機構譯名各自轉寫，俄文與波蘭文稿裡的名字在轉檔後丟了變音符號。本卡從期刊公開的須知條款、拼寫體例頁與作者確認的定稿出發，先凍結拼寫要求與定稿版本，再把全文各處的詞形與專名逐處對回並登記缺口。</summary>
   </entry>
 </feed>
