@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-29T05:18:47Z</updated>
+  <updated>2026-12-29T06:24:55Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前資料與序列存檔號、登錄號與資料庫記錄核對卡</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-zh-hant.html</id>
+    <updated>2026-12-29T06:24:55Z</updated>
+    <summary>稿件裡寫「資料已提交，登錄號見下」，正文、表註與補充材料裡的登錄號卻各寫各的；同一個登錄號在資料庫記錄頁上還停在舊版本，樣本名與稿件裡的樣本編號對不上；蛋白結構登錄號抄的是上一版座標，質譜資料只寫了倉庫名沒有資料集編號；資料集用的是審稿匿名連結，稿件裡卻把它當成正式登錄號；倉庫的禁運期已過，記錄仍然沒有公開；資料可用性聲明裡的倉庫與正文裡的登錄號分屬兩個庫。本卡從期刊公開的資料政策與資料可用性要求、資料庫記錄頁的公開條目、作者手上的登錄號清單與提交回執出發，先把登錄號的寫法、版本、樣本對應與公開狀態的口徑固定下來，再把稿件各處的登錄號逐條對回資料庫記錄頁，把對不上的地方登記下來由作者逐條決定。</summary>
+  </entry>
+  <entry>
+    <title>投稿前数据与序列存档号、登录号与数据库记录核对卡</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-zh-hans.html</id>
+    <updated>2026-12-29T06:24:55Z</updated>
+    <summary>稿件里写「数据已提交，登录号见下」，正文、表注与补充材料里的登录号却各写各的；同一个登录号在数据库记录页上还停在旧版本，样本名与稿件里的样本编号对不上；蛋白结构登录号抄的是上一版坐标，质谱数据只写了仓库名没有数据集编号；数据集用的是审稿匿名链接，稿件里却把它当成正式登录号；仓库的禁运期已过，记录仍然没有公开；数据可用性声明里的仓库与正文里的登录号分属两个库。本卡从期刊公开的数据政策与数据可用性要求、数据库记录页的公开条目、作者手上的登录号清单与提交回执出发，先把登录号的写法、版本、样本对应与公开状态的口径固定下来，再把稿件各处的登录号逐条对回数据库记录页，把对不上的地方登记下来由作者逐条决定。</summary>
+  </entry>
+  <entry>
+    <title>Карта сверки регистрационных номеров данных и последовательностей, номеров доступа и записей в базах данных перед подачей</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-ru.html</id>
+    <updated>2026-12-29T06:24:55Z</updated>
+    <summary>В рукописи написано, что данные депонированы и номера указаны ниже, а в тексте, примечаниях к таблицам и дополнительных материалах номера расходятся. Один и тот же номер в записи базы данных остался на старой версии, а название образца не совпадает с номером образца в рукописи. Номер структуры белка переписан из предыдущей версии координат, у данных масс-спектрометрии указано только имя хранилища без номера набора данных. Набор данных дан по анонимной ссылке для рецензирования, а в рукописи её выдают за официальный номер доступа. Срок эмбарго в хранилище истёк, а запись так и не опубликована. Хранилище в заявлении о доступности данных и номер в тексте относятся к разным базам. Карта исходит из открытой политики журнала в отношении данных и требований к заявлению о доступности, открытых записей на страницах баз данных, имеющегося у автора списка номеров и квитанций о подаче: сначала фиксируются правила записи номера, версии, соответствия образцов и статуса публикации, затем номера из всех мест рукописи по одному сверяются с записью в базе данных, а расхождения регистрируются, и автор решает по каждому.</summary>
+  </entry>
+  <entry>
+    <title>Karta zgodności numerów rejestracyjnych danych i sekwencji, numerów dostępu i rekordów w bazach danych przed wysłaniem</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-pl.html</id>
+    <updated>2026-12-29T06:24:55Z</updated>
+    <summary>W rękopisie napisano, że dane zdeponowano, a numery podano poniżej, tymczasem w tekście, przypisach do tabel i materiałach dodatkowych numery się rozchodzą. Ten sam numer w rekordzie bazy danych został przy starej wersji, a nazwa próbki nie zgadza się z numerem próbki w rękopisie. Numer struktury białka przepisano ze starszej wersji współrzędnych, przy danych ze spektrometrii mas podano tylko nazwę repozytorium bez numeru zestawu danych. Zestaw danych udostępniono anonimowym linkiem dla recenzentów, a w rękopisie podaje się go jako oficjalny numer dostępu. Okres embarga w repozytorium minął, a rekord nadal nie jest publiczny. Repozytorium w oświadczeniu o dostępności danych i numer w tekście dotyczą dwóch różnych baz. Karta wychodzi od jawnej polityki czasopisma wobec danych i wymagań dotyczących oświadczenia o dostępności, od jawnych rekordów na stronach baz danych oraz od posiadanej przez autora listy numerów i potwierdzeń zgłoszenia: najpierw utrwala zasady zapisu numeru, wersji, zgodności próbek i statusu publicznego, potem zestawia po kolei każdy numer z wszystkich miejsc rękopisu z rekordem w bazie danych, a rozbieżności rejestruje i autor rozstrzyga każdą z osobna.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 데이터·서열 기탁번호, 등록번호와 데이터베이스 기록 대조 카드</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-ko.html</id>
+    <updated>2026-12-29T06:24:55Z</updated>
+    <summary>원고에는 데이터를 등록했고 등록번호는 아래와 같다고 적었는데 본문·표 주·보충자료의 등록번호가 서로 다릅니다. 같은 등록번호가 데이터베이스 기록 페이지에서는 옛 판본에 머물러 있고, 시료 이름이 원고의 시료 번호와 맞지 않습니다. 단백질 구조 등록번호는 이전 판의 좌표를 그대로 옮겼고, 질량분석 데이터는 저장소 이름만 있고 데이터셋 번호가 없습니다. 데이터셋은 심사용 익명 링크 그대로인데 원고에서는 그것을 정식 등록번호로 다룹니다. 저장소의 공개 유예 기간은 지났는데 기록은 공개되지 않았습니다. 데이터 이용 가능성 진술의 저장소와 본문의 등록번호가 서로 다른 데이터베이스를 가리킵니다. 이 카드는 학술지가 공개한 데이터 정책과 데이터 이용 가능성 요건, 데이터베이스 기록 페이지의 공개 항목, 저자 손에 있는 등록번호 목록과 접수 확인서에서 출발하여 등록번호 표기 방식·판본·시료 대응·공개 상태의 기준을 먼저 고정한 다음, 원고 곳곳의 등록번호를 하나씩 기록 페이지와 대조하고 어긋나는 곳을 등록하여 저자가 하나씩 판단하도록 합니다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前のデータ・配列の登録番号、アクセッション番号とデータベース記録の照合カード</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/accession-deposit-r213-ja.html</id>
+    <updated>2026-12-29T06:24:55Z</updated>
+    <summary>原稿に「データは登録済み、登録番号は以下」と書いてあるのに、本文・表注・補足資料で登録番号がばらばらになっている。同じ登録番号がデータベースの記録ページでは古い版のままで、サンプル名が原稿のサンプル番号と一致しない。タンパク質構造の登録番号は前の版の座標を写しており、質量分析データはリポジトリ名だけでデータセット番号がない。データセットは査読用の匿名リンクのままで、原稿ではそれを正式な登録番号として扱っている。リポジトリの公開猶予期間は過ぎたのに記録が公開されていない。データ可用性声明のリポジトリと本文の登録番号が別のデータベースを指している。本カードは、ジャーナルが公開しているデータポリシーとデータ可用性の要件、データベース記録ページの公開項目、著者手元の登録番号リストと受付控えから出発し、登録番号の書き方・版・サンプルの対応・公開状態の基準を先に固定してから、原稿の各所の登録番号を一件ずつ記録ページに突き合わせ、食い違う箇所を登録して著者が一件ずつ判断する。</summary>
+  </entry>
   <entry>
     <title>投稿前預印本版本、發布歷史與期刊版關係核對卡</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-zh-hant.html</id>
     <updated>2026-12-29T02:29:56Z</updated>
     <summary>稿件裡第一次出現的物種寫的是拉丁雙名還是中文俗名，屬名縮寫後有沒有歧義；基因符號用什麼大小寫、要不要斜體，人類與小鼠的寫法差在哪裡；同一個基因的舊符號與現行符號是不是混著用；蛋白質名與基因名是不是寫成了同一個樣子；突變體、等位基因與品系編號有沒有按體例接在基因名後面；細胞株與菌株有沒有寫清保藏機構的編號；酵素與試劑寫的是通用名還是商品名；序列與結構資料在資料庫裡的登錄號、版本與訪問日期有沒有隨文給出。本卡從期刊投稿須知與命名委員會公開的體例條款、作者逐項確認的名稱對照表、資料庫記錄頁與模式物種來源出發，先固定體例口徑，再把稿件每一處名稱寫法逐處登記、對回原文，把對不上的地方登記下來由作者逐項決定。</summary>
-  </entry>
-  <entry>
-    <title>投稿前物种学名、基因与蛋白质命名体例核对卡：先固定期刊与命名委员会公开的体例条款，再逐处把正文、图表、补充材料与数据库记录里同一名称的写法对回原文</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-zh-hans.html</id>
-    <updated>2026-12-29T02:29:56Z</updated>
-    <summary>稿件里第一次出现的物种写的是拉丁双名还是中文俗名，属名缩写后有没有歧义；基因符号用什么大小写、要不要斜体，人类与小鼠的写法差在哪里；同一个基因的旧符号与现行符号是不是混着用；蛋白质名与基因名是不是写成了同一个样子；突变体、等位基因与品系编号有没有按体例接在基因名后面；细胞系与菌株有没有写清保藏机构的编号；酶与试剂写的是通用名还是商品名；序列与结构数据在数据库里的登录号、版本与访问日期有没有随文给出。本卡从期刊投稿须知与命名委员会公开的体例条款、作者逐项确认的名称对照表、数据库记录页与模式物种来源出发，先固定体例口径，再把稿件每一处名称写法逐处登记、对回原文，把对不上的地方登记下来由作者逐项决定。</summary>
-  </entry>
-  <entry>
-    <title>Карточка проверки номенклатуры видовых названий, генов и белков перед подачей: сначала закрепить правила, опубликованные журналами и номенклатурными комитетами, затем по каждому месту сверить написание одного и того же названия в тексте, таблицах, приложениях и записях баз данных с первоисточником</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ru.html</id>
-    <updated>2026-12-29T02:29:56Z</updated>
-    <summary>Вид, впервые упомянутый в рукописи, назван латинским биноменом или обиходным именем, и не возникает ли двусмысленности после сокращения рода. Символ гена набран прописными или строчными, курсивом или прямым шрифтом и чем написание у человека отличается от написания у мыши. Не смешаны ли в одном тексте старое и действующее обозначение одного гена. Не записаны ли название белка и символ гена одинаково. Стоят ли обозначения мутанта, аллеля и линии по правилам после названия гена. Указаны ли у линии клеток и штамма номера хранилища. Фермент и реактив названы общим или торговым именем. Приведены ли для последовательностей и структур номер доступа в базе данных, версия записи и дата обращения. Карточка исходит из правил журналов и открытых разъяснений номенклатурных комитетов, из таблицы названий, которую автор подтвердил по пунктам, из страниц записей баз данных и источника модельного организма. Сначала закрепляются правила, затем каждое место с названием регистрируется и сверяется с первоисточником, а расхождения записываются, чтобы автор решил по каждому пункту.</summary>
-  </entry>
-  <entry>
-    <title>Karta kontroli nazewnictwa nazw gatunkowych, genów i białek przed zgłoszeniem: najpierw utrwalić zasady podane przez czasopisma i komitety nomenklaturowe, potem miejsce po miejscu porównać zapis tej samej nazwy w tekście, tabelach, materiałach uzupełniających i rekordach baz danych z tekstem źródłowym</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-pl.html</id>
-    <updated>2026-12-29T02:29:56Z</updated>
-    <summary>Gatunek pojawiający się w manuskrypcie po raz pierwszy zapisano nazwą dwuczłonową po łacinie czy nazwą potoczną, a skrót rodzaju nie wprowadza wątpliwości. Symbol genu zapisano wielkimi czy małymi literami, kursywą czy prosto, i czym zapis u człowieka różni się od zapisu u myszy. Czy w jednym tekście nie mieszają się dawny i obecny zapis tego samego genu. Czy nazwa białka i symbol genu nie są zapisane jednakowo. Czy oznaczenie mutanta, allelu i linii stoi zgodnie z zasadami po nazwie genu. Czy przy linii komórkowej i szczepie podano numery kolekcji. Czy enzym i odczynnik nazwano nazwą zwyczajową czy handlową. Czy dla sekwencji i struktur podano numer dostępu w bazie danych, wersję rekordu i datę dostępu. Karta wychodzi od zasad w instrukcjach dla autorów i jawnych objaśnień komitetów nomenklaturowych, od tabeli nazw potwierdzonej punkt po punkcie przez autora, od stron rekordów baz danych oraz od źródła organizmu modelowego. Najpierw utrwala się zasady, potem rejestruje każde miejsce z nazwą i porównuje z tekstem źródłowym, a rozbieżności zapisuje, żeby autor rozstrzygnął każdy punkt.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 생물종 학명·유전자·단백질 명명 규약 점검 카드: 각 학술지와 명명 위원회가 공개한 규약 조항을 먼저 고정한 뒤, 본문·도표·보충 자료·데이터베이스 기록에 있는 같은 명칭의 표기를 한 곳씩 원문과 대조한다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ko.html</id>
-    <updated>2026-12-29T02:29:56Z</updated>
-    <summary>원고에 처음 나오는 생물종은 라틴어 두 접 이름인지 한글 이름인지, 속명을 줄인 뒤 헷갈릴 여지는 없는지. 유전자 기호는 대문자인지 소문자인지, 이탤릭체로 쓰는지, 사람과 생쥐에서 표기가 어떻게 다른지. 같은 유전자의 옛 기호와 현행 기호가 섞여 있지 않은지. 단백질 이름과 유전자 이름이 같은 모양으로 적히지 않았는지. 돌연변이체·대립유전자·계통 번호가 규약대로 유전자 이름 뒤에 붙어 있는지. 세포주와 균주에 보존 기관의 번호가 달려 있는지. 효소와 시약은 일반명인지 상품명인지. 서열과 구조 자료의 데이터베이스 등록 번호, 버전, 접속일이 본문에 밝혀져 있는지. 이 카드는 각 학술지 투고 규정과 명명 위원회가 공개한 규약 조항, 저자가 항목별로 확인한 명칭 대조표, 데이터베이스 기록 페이지, 모델 생물의 출처에서 출발한다. 규약의 기준을 먼저 고정한 다음 원고 곳곳의 명칭 표기를 한 곳씩 등록해 원문과 대조하고, 어긋나는 곳을 기록해 저자가 항목별로 정하게 한다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の生物種学名・遺伝子・タンパク質命名規約チェックカード：各誌と命名委員会が公開する規約の条項を先に固定し、本文・図表・補足資料・データベース記録にある同じ名称の書き方を一箇所ずつ原文に照合する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ja.html</id>
-    <updated>2026-12-29T02:29:56Z</updated>
-    <summary>原稿に初めて出てくる生物種はラテン語の二名か和名か、属名を略したあとに紛らわしさはないか。遺伝子記号は大文字か小文字か、斜体にするのか、ヒトとマウスで書き方がどう違うか。同じ遺伝子の旧記号と現行記号が混在していないか。タンパク質名と遺伝子名が同じ形で書かれていないか。変異体・対立遺伝子・系統の番号が規約どおりに遺伝子名の後ろへ付いているか。細胞株や菌株に保存機関の番号が添えてあるか。酵素や試薬は一般名か商品名か。配列や構造のデータについて、データベースの登録番号・版・閲覧日が本文に示されているか。本カードは各誌の投稿規定と命名委員会が公開する規約の条項、著者が一件ずつ確認した名称対照表、データベースの記録ページ、モデル生物の出所から出発し、規約の口径を先に固定してから、原稿の各所の名称の書き方を一箇所ずつ登録し原文に照合し、食い違う箇所を記録して著者が項目ごとに決める。</summary>
-  </entry>
-  <entry>
-    <title>投稿前補充影片、音訊與互動素材的格式、字幕與相容核對卡：先固定各期刊與儲存庫公開的媒體規格與交付口徑，再逐件把素材清單、匯出台帳與補充材料清單裡對同一檔案的寫法對回原文</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-zh-hant.html</id>
-    <updated>2026-12-29T01:18:55Z</updated>
-    <summary>補充材料裡那段影片用什麼容器與編碼、單件多大、能放多長，期刊投稿須知寫的是上限還是建議值；影片摘要與口試錄影各自允許哪些格式，音訊是否必須附文字轉錄；字幕是壓進畫面還是單獨一條字幕軌，語種與時間軸有沒有對應上；三維模型、可互動圖表與筆記檔在編輯部常用的播放器裡能不能打開；檔名裡能不能帶空格與版本號，補充條目編號與正文引用是否一一對得上；受試者面部、姓名籤可辨識的片段有沒有做遮擋或取得許可，音樂與第三方素材的版權是否可以隨稿提交。本卡從期刊投稿須知與資料儲存庫的公開媒體規格、提交系統上傳頁的說明，以及作者逐件確認的素材清單與匯出參數出發，先固定規格口徑，再把稿件裡每一處媒體提法與匯出紀錄逐件登記、對回原文，把對不上的地方登記下來由作者逐項決定。</summary>
   </entry>
 </feed>
