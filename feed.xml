@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-29T03:13:09Z</updated>
+  <updated>2026-12-29T04:16:33Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前參考文獻卷期、頁碼與文章編號核對卡：先固定期刊對卷、期、頁與文章編號的著錄規則，再把每條文獻的卷期頁逐項對回出版商頁面與文獻識別碼落地頁</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-zh-hant.html</id>
+    <updated>2026-12-29T04:16:33Z</updated>
+    <summary>文獻表裡同一條文獻，正文引用處寫的是卷期加起止頁，文獻表裡只剩下一個文章編號；期刊用文章編號代替頁碼，有人把編號填進了頁碼欄；線上優先出版時只有文章編號沒有卷期，正式出版後卷期補齊卻還在沿用舊年份；增刊與合刊的期號後綴時而保留時而丟掉；圖書章節換了版次，頁碼整體後移但引用還停在上一版；資料庫匯出與出版商頁面給的卷期頁彼此對不上，更正或撤換之後的文章編號已經換了新值。本卡從期刊投稿須知公開的文獻著錄規則、每條文獻對應的出版商頁面與文獻識別碼落地頁、資料庫匯出記錄出發，先把卷、期、頁碼區間、文章編號、線上優先日期與最終卷期的口徑固定下來，再把每一篇文獻在文獻表、正文引用、補充材料與匯出記錄裡的寫法逐條登記、對回原始記錄，把對不上的地方登記下來由作者逐條決定。</summary>
+  </entry>
+  <entry>
+    <title>投稿前参考文献卷期、页码与文章编号核对卡：先固定期刊对卷、期、页与文章编号的著录规则，再把每条文献的卷期页逐项对回出版商页面与文献识别码落地页</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-zh-hans.html</id>
+    <updated>2026-12-29T04:16:33Z</updated>
+    <summary>文献表里同一条文献，正文引用处写的是卷期加起止页，文献表里只剩下一个文章编号；期刊用文章编号代替页码，有人把编号填进了页码栏；在线优先出版时只有文章编号没有卷期，正式出版后卷期补齐却还在沿用旧年份；增刊与合刊的期号后缀时而保留时而丢掉；图书章节换了版次，页码整体后移但引用还停在上一版；数据库导出与出版商页面给的卷期页彼此对不上，更正或撤换之后的文章编号已经换了新值。本卡从期刊投稿须知公开的文献著录规则、每条文献对应的出版商页面与文献识别码落地页、数据库导出记录出发，先把卷、期、页码区间、文章编号、在线优先日期与最终卷期的口径固定下来，再把每一篇文献在文献表、正文引用、补充材料与导出记录里的写法逐条登记、对回原始记录，把对不上的地方登记下来由作者逐条决定。</summary>
+  </entry>
+  <entry>
+    <title>Карточка проверки перед подачей: том, выпуск, страницы и номер статьи в списке литературы — сначала закрепите открытые правила журнала о записи тома, выпуска, страниц и номера статьи, затем сверьте каждую ссылку по позициям с издательской страницей и посадочной страницей идентификатора</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-ru.html</id>
+    <updated>2026-12-29T04:16:33Z</updated>
+    <summary>В одной и той же ссылке в тексте указаны том, выпуск и страницы от начала до конца, а в самом списке литературы остался только номер статьи; журнал использует номер статьи вместо страниц, и кто-то вписал этот номер в поле страниц; при досрочной сетевой публикации есть только номер статьи и нет тома с выпуском, а после выхода номера том и выпуск добавились, но в ссылке остался прежний год; суффикс выпуска у приложения и объединённого выпуска то сохраняется, то пропадает; у главы книги сменилось издание, страницы целиком сдвинулись, а ссылка осталась на прежнее издание; выгрузка из базы данных и издательская страница дают разные том, выпуск и страницы, а после исправления или замены номер статьи уже новый. Карточка исходит из открытых правил журнала о записи тома, выпуска, страниц и номера статьи, из издательской страницы и посадочной страницы идентификатора для каждой ссылки, из выгрузки базы данных: сначала закрепляются том, выпуск, диапазон страниц, номер статьи, дата досрочной публикации и окончательный том с выпуском, затем по каждой ссылке регистрируется, как она записана в списке литературы, в тексте, в дополнительных материалах и в выгрузке, и сверяется с исходной записью; расхождения записываются, а решение по каждой позиции остаётся за автором.</summary>
+  </entry>
+  <entry>
+    <title>Karta kontroli przed zgłoszeniem: tom, numer, strony i numer artykułu w bibliografii — najpierw utrwal zasady czasopisma dotyczące zapisu tomu, numeru, stron i numeru artykułu, potem zderz każdy odsyłacz pozycja po pozycji ze stroną wydawcy i stroną docelową identyfikatora</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-pl.html</id>
+    <updated>2026-12-29T04:16:33Z</updated>
+    <summary>Ta sama pozycja w tekście ma tom, numer i strony od pierwszej do ostatniej, a w bibliografii został tylko numer artykułu; czasopismo używa numeru artykułu zamiast stron, a ktoś wpisał ten numer w rubrykę stron; przy publikacji on-line przed drukiem jest tylko numer artykułu i nie ma tomu z numerem, a po wyjściu numeru tom i numer się dopełniły, lecz odsyłacz nadal ma stary rok; przy suplemencie i numerze łączonym przyrostek numeru raz zostaje, raz znika; rozdział książki zmienił wydanie, strony przesunęły się w całości, a odsyłacz został przy poprzednim wydaniu; eksport z bazy danych i strona wydawcy podają różne tom, numer i strony, a po sprostowaniu lub wymianie numer artykułu jest już nowy. Karta wychodzi od otwartych zasad czasopisma dotyczących zapisu tomu, numeru, stron i numeru artykułu, od strony wydawcy i strony docelowej identyfikatora dla każdego odsyłacza, od eksportu z bazy danych: najpierw utrwala tom, numer, zakres stron, numer artykułu, datę publikacji on-line przed drukiem i ostateczny tom z numerem, potem dla każdego odsyłacza rejestruje, jak zapisano go w bibliografii, w tekście, w materiałach dodatkowych i w eksporcie, i zderza z zapisem źródłowym; rozbieżności są zapisywane, a decyzję w każdej pozycji podejmuje autor.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 참고문헌 권·호·쪽수·논문 번호 점검 카드: 먼저 학술지가 정한 권·호·쪽수·논문 번호 기재 규칙을 고정하고, 그다음 각 문헌의 권·호·쪽수를 출판사 페이지와 문헌 식별자 착지 페이지에 항목별로 대조한다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-ko.html</id>
+    <updated>2026-12-29T04:16:33Z</updated>
+    <summary>참고문헌 목록의 같은 문헌이 본문 인용에서는 권호와 시작·끝 쪽으로 적혀 있는데 목록에는 논문 번호만 남아 있다. 학술지가 쪽수 대신 논문 번호를 쓰는데 누군가 그 번호를 쪽수 칸에 적어 넣는다. 온라인 우선 공개 때는 논문 번호만 있고 권호가 없으며, 정식 공개 뒤 권호가 채워져도 옛 연도를 그대로 쓴다. 증간호와 합본호의 호 접미사가 남았다가 사라진다. 도서의 장은 판이 바뀌어 쪽수가 통째로 뒤로 밀렸는데 인용은 이전 판에 머물러 있다. 데이터베이스 내보내기와 출판사 페이지가 알려 주는 권호와 쪽수가 서로 맞지 않고, 정정이나 교체 뒤에 논문 번호가 새 값으로 바뀌어 있다. 이 카드는 학술지 투고 규정이 공개한 문헌 기재 규칙, 각 문헌에 해당하는 출판사 페이지와 문헌 식별자 착지 페이지, 데이터베이스 내보내기 기록에서 출발하여 먼저 권·호·쪽수 범위·논문 번호·온라인 우선 공개일·최종 권호의 기준을 고정하고, 그다음 각 문헌을 참고문헌 목록·본문 인용·보충 자료·내보내기 기록의 어디에 어떻게 적었는지 항목별로 등록해 원래 기록에 되맞추며, 어긋나는 곳을 기록하여 저자가 항목별로 정하게 한다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の参考文献 巻・号・ページ・論文番号 確認カード：まず学術誌が定める巻・号・ページ・論文番号の記載ルールを固定し、そのうえで各文献の巻・号・ページを出版社ページと文献識別子の着地ページに一項目ずつ突き合わせる</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-ja.html</id>
+    <updated>2026-12-29T04:16:33Z</updated>
+    <summary>文献表の同じ一件について、本文の引用箇所は巻号と開始・終了ページで書き、文献表には論文番号だけが残っている。学術誌がページの代わりに論文番号を使い、その番号をページ欄に書き込む人がいる。オンライン先行公開のときは論文番号だけで巻号がなく、正式公開後に巻号が揃っても古い年を書き続けている。増刊や合併号の号の接尾辞が残ったり消えたりする。図書の章は版が変わってページが全体に後ろへずれても、引用は前の版のままだ。データベースの書き出しと出版社ページが示す巻号ページが食い違い、訂正や差し替えのあとで論文番号が新しい値になっている。本カードは学術誌の投稿規定が公開する文献記載ルール、各文献に対応する出版社ページと文献識別子の着地ページ、データベースの書き出し記録を出発点に、まず巻・号・ページ範囲・論文番号・オンライン先行公開日・最終巻号の口径を固定し、そのうえで各文献を文献表・本文の引用・補充材料・書き出し記録のどこでどう書いたかを一件ずつ登録して元の記録に突き合わせ、食い違う箇所を記録して著者が一件ずつ決める。</summary>
+  </entry>
   <entry>
     <title>投稿前資料字典、變數編碼與缺失值約定核對卡：先固定期刊與資料倉庫公開的欄位說明要求，再把資料表、資料字典、補充材料與正文裡的同一個變數逐處對回去</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-zh-hant.html</id>
     <updated>2026-12-29T00:15:25Z</updated>
     <summary>方法節裡寫的「檢索了若干資料庫」，究竟用了哪些庫、涵蓋哪一年到哪一年、檢索式原文長什麼樣，讀者能不能照著再跑一遍；同義詞、主題詞與截詞符有沒有逐字保留；語種、文獻類型與年份的限定寫在正文還是只在庫裡勾選過；最後一次檢索是哪一天，從首次檢索到投稿之間有沒有補檢；從初檢命中、去重、題錄篩選、全文複核到最終納入，每一段的條數能不能與匯出記錄對上；完整檢索式是放在補充材料裡，還是根本沒有寫。本卡從期刊投稿須知、綜述方法學的報告規範與各資料庫公開的收錄範圍、檢索語法說明，以及各庫匯出的檢索歷史出發，先固定檢索口徑，再把稿件裡每一處檢索表述逐一登記、對回匯出記錄，把對不上的地方登記下來由作者逐項決定。</summary>
-  </entry>
-  <entry>
-    <title>投稿前文献检索策略、数据库与检索日期留痕核对卡：先固定各数据库的检索规则与检索口径，再逐条把方法节、补充材料与检索记录里的同一检索过程对回原文</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-zh-hans.html</id>
-    <updated>2026-12-29T00:15:25Z</updated>
-    <summary>方法节里写的「检索了若干数据库」，究竟用了哪些库、覆盖哪一年到哪一年、检索式原文长什么样，读者能不能照着再跑一遍；同义词、主题词与截词符有没有逐字保留；语种、文献类型与年份的限定写在正文还是只在库里勾选过；最后一次检索是哪一天，从首次检索到投稿之间有没有补检；从初检命中、去重、题录筛选、全文复核到最终纳入，每一段的条数能不能与导出记录对上；完整检索式是放在补充材料里，还是根本没有写。本卡从期刊投稿须知、综述方法学的报告规范与各数据库公开的收录范围、检索语法说明，以及各库导出的检索历史出发，先固定检索口径，再把稿件里每一处检索表述逐一登记、对回导出记录，把对不上的地方登记下来由作者逐项决定。</summary>
-  </entry>
-  <entry>
-    <title>Карта сверки поисковой стратегии, баз данных и дат поиска перед подачей: сначала закрепить правила поиска и его основу по каждой базе, затем постатейно сверить один и тот же поисковый процесс в разделе методов, дополнительных материалах и записях поиска с первоисточником</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-ru.html</id>
-    <updated>2026-12-29T00:15:25Z</updated>
-    <summary>В разделе методов написано, что поиск велся в нескольких базах данных. В каких именно, за какие годы, каким запросом и так, чтобы читатель мог повторить поиск, там сказано? Сохранены ли дословно синонимы, контролируемые термины и усечение; указаны ли ограничения по языку, типу публикации и году в тексте или они были только отмечены в базе; какова дата последнего поиска и был ли дополнительный поиск между первым проходом и подачей; можно ли сверить с выгрузкой числа на каждом этапе от первичной выдачи и удаления дубликатов до отбора по библиографическим записям, проверки полного текста и окончательного включения; есть ли полный поисковый запрос в дополнительных материалах или его нет вовсе. Карта исходит из инструкции для авторов, рекомендаций по отчетности о методологии обзоров, открытых описаний охвата и синтаксиса поиска каждой базы, а также выгрузок истории поиска; сначала закрепляется основа поиска, затем каждое упоминание поиска в рукописи регистрируется постатейно, сверяется с выгрузкой, а расхождения записываются и решение принимает автор.</summary>
-  </entry>
-  <entry>
-    <title>Karta zestawienia strategii wyszukiwania, baz danych i dat wyszukiwania przed zgłoszeniem: najpierw ustalić zasady wyszukiwania i jego podstawę dla każdej bazy, potem punkt po punkcie zestawić ten sam przebieg wyszukiwania w sekcji metod, materiałach dodatkowych i zapisach wyszukiwania z pierwowzorem</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-pl.html</id>
-    <updated>2026-12-29T00:15:25Z</updated>
-    <summary>W sekcji metod napisano, że przeszukano kilka baz danych. Jakich, za jakie lata, jakim zapytaniem i tak, by czytelnik mógł powtórzyć wyszukiwanie? Czy synonimy, terminy kontrolowane i obcięcie zachowano dosłownie; czy ograniczenia językowe, rodzaju publikacji i roku zapisano w tekście, czy tylko zaznaczono w bazie; jaka jest data ostatniego wyszukiwania i czy między pierwszym przebiegiem a zgłoszeniem wykonano wyszukiwanie uzupełniające; czy liczby na każdym etapie od pierwotnej listy przez usunięcie duplikatów, selekcję bibliograficzną, sprawdzenie pełnych tekstów i ostateczne uwzględnienie można uzgodnić z eksportem; czy pełne zapytanie jest w materiałach dodatkowych, czy go w ogóle nie ma. Karta wychodzi od instrukcji dla autorów, zaleceń raportowania metodologii przeglądów, jawnych opisów zakresu i składni wyszukiwania każdej bazy oraz eksportów historii wyszukiwania: najpierw ustala podstawę wyszukiwania, potem punkt po punkcie rejestruje każde wspomnienie o wyszukiwaniu w rękopisie, zestawia je z eksportem, a rozbieżności zapisuje i decyzję zostawia autorowi.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 문헌 검색 전략·데이터베이스·검색일 기록 대조 카드: 먼저 각 데이터베이스의 검색 규칙과 검색 기준을 굳히고, 방법 절·보충 자료·검색 기록에 있는 같은 검색 과정을 원문에 하나씩 비추어 본다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-ko.html</id>
-    <updated>2026-12-29T00:15:25Z</updated>
-    <summary>방법 절에 적힌 &quot;여러 데이터베이스를 검색했다&quot;는 문장이 실제로 어느 데이터베이스를, 어느 해부터 어느 해까지, 어떤 검색식으로 검색했는지 독자가 그대로 다시 실행할 수 있는 형태로 적혀 있는지 살핀다. 동의어와 통제어, 절단기호가 글자 그대로 남아 있는지, 언어·문헌 유형·연도 제한이 본문에 적혀 있는지 아니면 데이터베이스에서 고르기만 했는지, 마지막 검색일이 언제이고 처음 검색과 투고 사이에 추가 검색을 했는지, 처음 검색 결과에서 중복 제거, 서지 선별, 전문 확인, 최종 채택까지 각 단계 건수를 내려받은 기록과 다시 맞춰 볼 수 있는지, 전체 검색식이 보충 자료에 있는지 아예 없는지를 본다. 이 카드는 투고 규정, 리뷰 방법론의 보고 규범, 각 데이터베이스가 공개한 수록 범위와 검색 문법 설명, 각 데이터베이스에서 내려받은 검색 이력에서 출발하여 검색 기준을 굳힌 뒤, 원고의 검색 서술을 하나씩 등록해 내려받은 기록에 비추고, 맞지 않는 곳을 기록하여 저자가 정하도록 둔다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の文献検索戦略・データベース・検索日付の記録照合カード：まず各データベースの検索ルールと検索の基準を固め、方法節・補足資料・検索記録にある同じ検索手順を一件ずつ原文に照らす</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-ja.html</id>
-    <updated>2026-12-29T00:15:25Z</updated>
-    <summary>方法節に「複数のデータベースを検索した」とあるが、どのデータベースを、どの年からどの年まで、どんな検索式で検索したのか、読者が同じ手順を再実行できる形で書かれているか。同義語・統制語・切捨て記号は一字一句残っているか。言語・文献種別・年の絞り込みは本文に書かれているか、データベース上で選んだだけか。最後の検索日はいつで、初回検索から投稿までの間に追加検索をしたか。初回ヒット、重複除去、書誌スクリーニング、全文確認、最終採用の各段階の件数は書き出し記録と突き合わせられるか。完全な検索式は補足資料にあるか、そもそも書かれていないか。本カードは投稿規定、レビュー方法論の報告規範、各データベースが公開する収録範囲と検索構文の説明、各データベースから書き出した検索履歴から出発し、検索の基準を固めたうえで、原稿の検索に関する記述を一件ずつ登録して書き出し記録に照らし、合わない箇所を記録して著者が決める。</summary>
-  </entry>
-  <entry>
-    <title>投稿前軟體、資料集與程式碼倉庫引用核對卡：先固定期刊與倉庫公開的引用規則和版本口徑，再逐條把方法節、聲明與參考文獻表裡提到的物件對回記錄頁</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-zh-hant.html</id>
-    <updated>2026-12-28T23:17:36Z</updated>
-    <summary>方法節裡寫的統計軟體、分析腳本、問卷資料集與公開程式碼倉庫，究竟哪些應當作為可引用成果進入參考文獻表，哪些只需寫進資料可用性聲明；引用的版本號是分析時實際使用的那一版，還是隨手抄來的「最新版」；倉庫位址指向的是當時的快照還是仍在變動的預設分支；同一套軟體的責任者該寫開發者團隊還是專案名；授權條款與引用寫法之間是什麼關係；同一物件在方法節、補充材料與聲明裡的名稱、版本與責任者是否一致。本卡從期刊投稿須知與資料倉庫、程式碼託管平台公開的推薦引用說明、各物件的記錄頁和作者逐項確認的清單出發，先固定引用規則與版本口徑，再把全文每一處提及逐一登記、對回記錄頁，把對不上的地方登記下來由作者逐項決定。</summary>
   </entry>
 </feed>
