@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-29T01:18:55Z</updated>
+  <updated>2026-12-29T02:29:56Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前物種學名、基因與蛋白質命名體例核對卡：先固定期刊與命名委員會公開的體例條款，再逐處把正文、圖表、補充材料與資料庫記錄裡同一名稱的寫法對回原文</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-zh-hant.html</id>
+    <updated>2026-12-29T02:29:56Z</updated>
+    <summary>稿件裡第一次出現的物種寫的是拉丁雙名還是中文俗名，屬名縮寫後有沒有歧義；基因符號用什麼大小寫、要不要斜體，人類與小鼠的寫法差在哪裡；同一個基因的舊符號與現行符號是不是混著用；蛋白質名與基因名是不是寫成了同一個樣子；突變體、等位基因與品系編號有沒有按體例接在基因名後面；細胞株與菌株有沒有寫清保藏機構的編號；酵素與試劑寫的是通用名還是商品名；序列與結構資料在資料庫裡的登錄號、版本與訪問日期有沒有隨文給出。本卡從期刊投稿須知與命名委員會公開的體例條款、作者逐項確認的名稱對照表、資料庫記錄頁與模式物種來源出發，先固定體例口徑，再把稿件每一處名稱寫法逐處登記、對回原文，把對不上的地方登記下來由作者逐項決定。</summary>
+  </entry>
+  <entry>
+    <title>投稿前物种学名、基因与蛋白质命名体例核对卡：先固定期刊与命名委员会公开的体例条款，再逐处把正文、图表、补充材料与数据库记录里同一名称的写法对回原文</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-zh-hans.html</id>
+    <updated>2026-12-29T02:29:56Z</updated>
+    <summary>稿件里第一次出现的物种写的是拉丁双名还是中文俗名，属名缩写后有没有歧义；基因符号用什么大小写、要不要斜体，人类与小鼠的写法差在哪里；同一个基因的旧符号与现行符号是不是混着用；蛋白质名与基因名是不是写成了同一个样子；突变体、等位基因与品系编号有没有按体例接在基因名后面；细胞系与菌株有没有写清保藏机构的编号；酶与试剂写的是通用名还是商品名；序列与结构数据在数据库里的登录号、版本与访问日期有没有随文给出。本卡从期刊投稿须知与命名委员会公开的体例条款、作者逐项确认的名称对照表、数据库记录页与模式物种来源出发，先固定体例口径，再把稿件每一处名称写法逐处登记、对回原文，把对不上的地方登记下来由作者逐项决定。</summary>
+  </entry>
+  <entry>
+    <title>Карточка проверки номенклатуры видовых названий, генов и белков перед подачей: сначала закрепить правила, опубликованные журналами и номенклатурными комитетами, затем по каждому месту сверить написание одного и того же названия в тексте, таблицах, приложениях и записях баз данных с первоисточником</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ru.html</id>
+    <updated>2026-12-29T02:29:56Z</updated>
+    <summary>Вид, впервые упомянутый в рукописи, назван латинским биноменом или обиходным именем, и не возникает ли двусмысленности после сокращения рода. Символ гена набран прописными или строчными, курсивом или прямым шрифтом и чем написание у человека отличается от написания у мыши. Не смешаны ли в одном тексте старое и действующее обозначение одного гена. Не записаны ли название белка и символ гена одинаково. Стоят ли обозначения мутанта, аллеля и линии по правилам после названия гена. Указаны ли у линии клеток и штамма номера хранилища. Фермент и реактив названы общим или торговым именем. Приведены ли для последовательностей и структур номер доступа в базе данных, версия записи и дата обращения. Карточка исходит из правил журналов и открытых разъяснений номенклатурных комитетов, из таблицы названий, которую автор подтвердил по пунктам, из страниц записей баз данных и источника модельного организма. Сначала закрепляются правила, затем каждое место с названием регистрируется и сверяется с первоисточником, а расхождения записываются, чтобы автор решил по каждому пункту.</summary>
+  </entry>
+  <entry>
+    <title>Karta kontroli nazewnictwa nazw gatunkowych, genów i białek przed zgłoszeniem: najpierw utrwalić zasady podane przez czasopisma i komitety nomenklaturowe, potem miejsce po miejscu porównać zapis tej samej nazwy w tekście, tabelach, materiałach uzupełniających i rekordach baz danych z tekstem źródłowym</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-pl.html</id>
+    <updated>2026-12-29T02:29:56Z</updated>
+    <summary>Gatunek pojawiający się w manuskrypcie po raz pierwszy zapisano nazwą dwuczłonową po łacinie czy nazwą potoczną, a skrót rodzaju nie wprowadza wątpliwości. Symbol genu zapisano wielkimi czy małymi literami, kursywą czy prosto, i czym zapis u człowieka różni się od zapisu u myszy. Czy w jednym tekście nie mieszają się dawny i obecny zapis tego samego genu. Czy nazwa białka i symbol genu nie są zapisane jednakowo. Czy oznaczenie mutanta, allelu i linii stoi zgodnie z zasadami po nazwie genu. Czy przy linii komórkowej i szczepie podano numery kolekcji. Czy enzym i odczynnik nazwano nazwą zwyczajową czy handlową. Czy dla sekwencji i struktur podano numer dostępu w bazie danych, wersję rekordu i datę dostępu. Karta wychodzi od zasad w instrukcjach dla autorów i jawnych objaśnień komitetów nomenklaturowych, od tabeli nazw potwierdzonej punkt po punkcie przez autora, od stron rekordów baz danych oraz od źródła organizmu modelowego. Najpierw utrwala się zasady, potem rejestruje każde miejsce z nazwą i porównuje z tekstem źródłowym, a rozbieżności zapisuje, żeby autor rozstrzygnął każdy punkt.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 생물종 학명·유전자·단백질 명명 규약 점검 카드: 각 학술지와 명명 위원회가 공개한 규약 조항을 먼저 고정한 뒤, 본문·도표·보충 자료·데이터베이스 기록에 있는 같은 명칭의 표기를 한 곳씩 원문과 대조한다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ko.html</id>
+    <updated>2026-12-29T02:29:56Z</updated>
+    <summary>원고에 처음 나오는 생물종은 라틴어 두 접 이름인지 한글 이름인지, 속명을 줄인 뒤 헷갈릴 여지는 없는지. 유전자 기호는 대문자인지 소문자인지, 이탤릭체로 쓰는지, 사람과 생쥐에서 표기가 어떻게 다른지. 같은 유전자의 옛 기호와 현행 기호가 섞여 있지 않은지. 단백질 이름과 유전자 이름이 같은 모양으로 적히지 않았는지. 돌연변이체·대립유전자·계통 번호가 규약대로 유전자 이름 뒤에 붙어 있는지. 세포주와 균주에 보존 기관의 번호가 달려 있는지. 효소와 시약은 일반명인지 상품명인지. 서열과 구조 자료의 데이터베이스 등록 번호, 버전, 접속일이 본문에 밝혀져 있는지. 이 카드는 각 학술지 투고 규정과 명명 위원회가 공개한 규약 조항, 저자가 항목별로 확인한 명칭 대조표, 데이터베이스 기록 페이지, 모델 생물의 출처에서 출발한다. 규약의 기준을 먼저 고정한 다음 원고 곳곳의 명칭 표기를 한 곳씩 등록해 원문과 대조하고, 어긋나는 곳을 기록해 저자가 항목별로 정하게 한다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の生物種学名・遺伝子・タンパク質命名規約チェックカード：各誌と命名委員会が公開する規約の条項を先に固定し、本文・図表・補足資料・データベース記録にある同じ名称の書き方を一箇所ずつ原文に照合する</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ja.html</id>
+    <updated>2026-12-29T02:29:56Z</updated>
+    <summary>原稿に初めて出てくる生物種はラテン語の二名か和名か、属名を略したあとに紛らわしさはないか。遺伝子記号は大文字か小文字か、斜体にするのか、ヒトとマウスで書き方がどう違うか。同じ遺伝子の旧記号と現行記号が混在していないか。タンパク質名と遺伝子名が同じ形で書かれていないか。変異体・対立遺伝子・系統の番号が規約どおりに遺伝子名の後ろへ付いているか。細胞株や菌株に保存機関の番号が添えてあるか。酵素や試薬は一般名か商品名か。配列や構造のデータについて、データベースの登録番号・版・閲覧日が本文に示されているか。本カードは各誌の投稿規定と命名委員会が公開する規約の条項、著者が一件ずつ確認した名称対照表、データベースの記録ページ、モデル生物の出所から出発し、規約の口径を先に固定してから、原稿の各所の名称の書き方を一箇所ずつ登録し原文に照合し、食い違う箇所を記録して著者が項目ごとに決める。</summary>
+  </entry>
   <entry>
     <title>投稿前補充影片、音訊與互動素材的格式、字幕與相容核對卡：先固定各期刊與儲存庫公開的媒體規格與交付口徑，再逐件把素材清單、匯出台帳與補充材料清單裡對同一檔案的寫法對回原文</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-zh-hant.html</id>
     <updated>2026-12-28T22:12:48Z</updated>
     <summary>文中引用自己或本團隊的先前論文，哪幾條是論證必需、哪幾條只是順手帶上；自引在參考文獻表裡佔了多少、是否集中在引言與討論；同團隊不同署名的著作有沒有被漏算成他引；同一項先前工作引的是會議摘要、預印本還是正式期刊論文；句子裡寫自己先前的工作是否寫得太滿。本卡從期刊公開的自我引用規定與投稿須知、參考文獻表著錄記錄與作者逐條確認的自引清單出發，先定清自引口徑與佔比算法，再把文內每一處自引對回作者自己的先前著作與引用理由，把對不上的地方登記下來由作者逐項決定取捨。</summary>
-  </entry>
-  <entry>
-    <title>投稿前自我引用与自引占比核对卡：先固定期刊对自引的公开规定与本刊口径，再逐条把文内自引对回作者自己的先前著作</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-zh-hans.html</id>
-    <updated>2026-12-28T22:12:48Z</updated>
-    <summary>文中引用自己或本团队的先前论文，哪几条是论证必需、哪几条只是顺手带上；自引在参考文献表里占了多少、是否集中在引言与讨论；同团队不同署名的著作有没有被漏算成他引；同一项先前工作引的是会议摘要、预印本还是正式期刊论文；句子里写自己先前的工作是否写得太满。本卡从期刊公开的自我引用规定与投稿须知、参考文献表著录记录与作者逐条确认的自引清单出发，先定清自引口径与占比算法，再把文内每一处自引对回作者自己的先前著作与引用理由，把对不上的地方登记下来由作者逐项决定取舍。</summary>
-  </entry>
-  <entry>
-    <title>Сверка самоцитирования и его доли перед подачей: сначала закрепить открытые правила журнала о самоцитировании и его мерку, затем построчно сверить каждое самоцитирование в тексте с прежними работами автора</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-ru.html</id>
-    <updated>2026-12-28T22:12:48Z</updated>
-    <summary>В тексте цитируются свои работы или работы своей группы — какие из них нужны для доказательства, а какие добавлены попутно; какую долю занимает самоцитирование в списке литературы и не собрано ли оно во введении и обсуждении; не посчитаны ли работы той же группы с другим авторством как чужие; какое издание одной и той же прежней работы указано — тезисы конференции, препринт или итоговая статья; не сказано ли в тексте о своей прежней работе больше, чем в ней самой. Карта исходит из открытых правил журнала о самоцитировании и указаний для авторов, из библиографической записи списка литературы и из перечня самоцитирования, постатейно подтверждённого автором: сначала закрепляется счёт самоцитирования и способ расчёта доли, затем каждое самоцитирование в тексте сверяется с прежней работой автора и причиной ссылки, расхождения записываются, а оставлять ли ссылку, решает автор.</summary>
-  </entry>
-  <entry>
-    <title>Sprawdzenie cytowań własnych i ich udziału przed wysłaniem: najpierw ustalić jawne zasady czasopisma o cytowaniach własnych i jego miarę, potem zestawić po kolei każde cytowanie własne w tekście z wcześniejszymi pracami autora</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-pl.html</id>
-    <updated>2026-12-28T22:12:48Z</updated>
-    <summary>W tekście cytuje się własne prace lub prace własnego zespołu — które są potrzebne dla dowodu, a które dopisane mimochodem; jaki udział mają cytowania własne w spisie literatury i czy nie skupiają się we wstępie i dyskusji; czy prace tego samego zespołu z innym autorstwem nie zostały policzone jako cudze; które wydanie tej samej wcześniejszej pracy podano — streszczenie konferencyjne, preprint czy artykuł finalny; czy w tekście nie powiedziano o własnej wcześniejszej pracy więcej niż w niej samej. Karta wychodzi od jawnych zasad czasopisma o cytowaniach własnych i wskazówek dla autorów, od zapisu bibliograficznego spisu literatury oraz od wykazu cytowań własnych potwierdzonego punkt po punkcie przez autora: najpierw utrwala się liczenie cytowań własnych i sposób obliczania udziału, potem każde cytowanie własne w tekście zestawia się z wcześniejszą pracą autora i powodem odsyłacza, rozbieżności się zapisuje, a o pozostawieniu odsyłacza decyduje autor.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 자기 인용과 자기 인용 비율 점검 카드: 먼저 투고 규정에서 자기 인용에 관한 공개 규정과 이 학술지의 기준을 굳히고, 본문의 자기 인용을 저자 자신의 이전 논문과 하나씩 대조한다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-ko.html</id>
-    <updated>2026-12-28T22:12:48Z</updated>
-    <summary>본문에서 자신이나 자기 연구팀의 이전 논문을 인용할 때, 어느 것이 논증에 꼭 필요한 자기 인용이고 어느 것이 습관적으로 덧붙인 것인지. 참고문헌 목록에서 자기 인용이 얼마나 차지하고 서론이나 고찰에 몰려 있는지. 같은 팀이지만 저자가 다른 논문이 다른 사람의 논문으로 잘못 세어지지 않았는지. 같은 연구를 학회 초록, 프리프린트, 정식 논문 중 어느 판으로 인용하는지. 본문에서 자신의 이전 연구를 지나치게 강하게 쓰지 않았는지. 이 카드는 투고 규정과 투고 안내에 공개된 자기 인용 규정, 참고문헌 목록의 서지 기록, 저자가 하나씩 확인한 자기 인용 목록에서 출발하여 먼저 자기 인용의 세는 법과 비율 산출 기준을 굳히고, 다음으로 본문의 자기 인용을 하나씩 저자 자신의 이전 논문과 인용 이유에 비추어 맞지 않는 곳을 기록하며, 남길지 말지는 저자가 정한다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の自己引用と自己引用率チェックカード：まず投稿規定で自己引用の公開ルールと本誌の基準を固め、本文中の自己引用を著者自身の既往論文と一件ずつ照合する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-ja.html</id>
-    <updated>2026-12-28T22:12:48Z</updated>
-    <summary>本文で自分や自チームの既往論文を引くとき、どれが論証に必要な自己引用で、どれがついでに添えただけなのか。参考文献表の中で自己引用がどれだけを占め、序論や考察に偏っていないか。同じチームでも署名が違う論文が他人の論文として数えられていないか。同じ仕事について会議抄録、プレプリント、本論文のどれを引いているか。自分の既往研究を本文で書きすぎていないか。本カードは、投稿規定と投稿要領に公開された自己引用のルール、参考文献表の書誌記録、著者が一件ずつ確認した自己引用リストから出発し、まず自己引用の数え方と占有率の算出基準を固め、次に本文の自己引用を一件ずつ著者自身の既往論文と引用の理由に照らし、合わない箇所を記録して取捨は著者が決める。</summary>
-  </entry>
-  <entry>
-    <title>投稿前時態與語態一致性核對卡：先固定期刊對摘要、正文各節與人稱的時態語態規定，再逐節比對每一處動詞的寫法</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/tense-voice-r195-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/tense-voice-r195-zh-hant.html</id>
-    <updated>2026-12-28T21:18:04Z</updated>
-    <summary>摘要裡寫「本研究評估」用現在時，到了方法節又改成過去時；結果節描述本研究資料用過去時，討論別處結論又變回現在時；同一節裡主動語態和被動語態來回切換；圖表說明和正文提到的時態對不上。本卡從期刊公開的寫作規範、學科通行的時態慣例與作者逐節確認的定稿出發，先定清每一節該用哪種時態、語態與人稱，再逐節逐段比對，把對不上的地方登記下來由作者逐項修訂。</summary>
   </entry>
 </feed>
