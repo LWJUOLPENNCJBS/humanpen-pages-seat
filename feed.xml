@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-29T04:16:33Z</updated>
+  <updated>2026-12-29T05:18:47Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前預印本版本、發布歷史與期刊版關係核對卡</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-zh-hant.html</id>
+    <updated>2026-12-29T05:18:47Z</updated>
+    <summary>參考文獻表裡同一條文獻，正文引用處寫的是卷期加起止頁，參考文獻表裡只剩下一個記錄標識；期刊用記錄標識代替頁碼，有人把編號填進了頁碼欄；線上優先出版時只有記錄標識沒有卷期，正式出版後卷期補齊卻還在沿用舊年份；增補記錄與合併版本的期次後綴時而保留時而丟掉；圖書章節換了版次，頁碼整體後移但引用還停在上一版；數據庫導出與出版商頁面給的卷期頁彼此對不上，更正或撤換之後的記錄標識已經換了新值。本卡從期刊投稿須知公開的文獻著錄規則、每條文獻對應的出版商頁面與記錄標識符落地頁、數據庫導出記錄出發，先把卷、期、頁碼區間、記錄標識、線上優先日期與最終卷期的口徑固定下來，再把每一篇文獻在參考文獻表、正文引用、補充材料與導出記錄裡的寫法逐條登記、對回原始記錄，把對不上的地方登記下來由作者逐條決定。</summary>
+  </entry>
+  <entry>
+    <title>投稿前预印本版本、发布历史与期刊版关系核对卡</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-zh-hans.html</id>
+    <updated>2026-12-29T05:18:47Z</updated>
+    <summary>参考文献表里同一条文献，正文引用处写的是卷期加起止页，参考文献表里只剩下一个文章编号；期刊用文章编号代替页码，有人把编号填进了页码栏；在线优先出版时只有文章编号没有卷期，正式出版后卷期补齐却还在沿用旧年份；增补记录与合并版本的期次后缀时而保留时而丢掉；图书章节换了版次，页码整体后移但引用还停在上一版；数据库导出与出版商页面给的卷期页彼此对不上，更正或撤换之后的文章编号已经换了新值。本卡从期刊投稿须知公开的文献著录规则、每条文献对应的出版商页面与文献识别码落地页、数据库导出记录出发，先把卷、期、页码区间、文章编号、在线优先日期与最终卷期的口径固定下来，再把每一篇文献在参考文献表、正文引用、补充材料与导出记录里的写法逐条登记、对回原始记录，把对不上的地方登记下来由作者逐条决定。</summary>
+  </entry>
+  <entry>
+    <title>Карта сверки версий препринта, истории размещения и связи с журнальной версией перед подачей</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-ru.html</id>
+    <updated>2026-12-29T05:18:47Z</updated>
+    <summary>В одной и той же ссылке в тексте указаны номер версии, выпуск и даты от начала до конца, а в самом списке литературы остался только номер статьи; журнал использует номер статьи вместо дат, и кто-то вписал этот номер в поле дат; при досрочной сетевой публикации есть только номер статьи и нет номер версииа с выпуском, а после выхода номера номер версии и выпуск добавились, но в ссылке остался прежний год; суффикс выпуска у приложения и объединённого выпуска то сохраняется, то пропадает; у главы книги сменилось издание, даты целиком сдвинулись, а ссылка осталась на прежнее издание; выгрузка из базы данных и издательская дата дают разные номер версии, выпуск и даты, а после исправления или замены номер статьи уже новый. Карточка исходит из открытых правил журнала о записи версий, истории размещения и связи с журнальной версией, из издательской даты и посадочной даты идентификатора записи для каждой ссылки, из выгрузки базы данных: сначала закрепляются номер версии, выпуск, диапазон дат, номер статьи, дата досрочной публикации и окончательный номер версии с выпуском, затем по каждой ссылке регистрируется, как она записана в списке литературы, в тексте, в дополнительных материалах и в выгрузке, и сверяется с исходной записью; расхождения записываются, а решение по каждой позиции остаётся за автором.</summary>
+  </entry>
+  <entry>
+    <title>Karta kontroli wersji preprintów, historii udostępnienia i relacji z wersją w czasopiśmie przed zgłoszeniem</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-pl.html</id>
+    <updated>2026-12-29T05:18:47Z</updated>
+    <summary>Ta sama pozycja w tekście ma tom, numer i daty od pierwszej do ostatniej, a w bibliografii został tylko numer artykułu; czasopismo używa identyfikatora zapisu zapisu zamiast dat, a ktoś wpisał ten numer w rubrykę dat; przy publikacji on-line przed drukiem jest tylko numer artykułu i nie ma numeru wersji z numerem, a po wyjściu numeru tom i numer się dopełniły, lecz odsyłacz nadal ma stary rok; przy suplemencie i numerze łączonym przyrostek numeru raz zostaje, raz znika; rozdział książki zmienił wydanie, daty przesunęły się w całości, a odsyłacz został przy poprzednim wydaniu; eksport z bazy danych i data wydawcy podają różne tom, numer i daty, a po sprostowaniu lub wymianie numer artykułu jest już nowy. Karta wychodzi od otwartych zasad czasopisma dotyczących zapisu wersji, historii udostępnienia i relacji z wersją w czasopiśmie, od daty wydawcy i daty docelowej identyfikatora zapisu dla każdego odsyłacza, od eksportu z bazy danych: najpierw utrwala tom, numer, zakres dat, numer artykułu, datę publikacji on-line przed drukiem i ostateczny tom z numerem, potem dla każdego odsyłacza rejestruje, jak zapisano go w bibliografii, w tekście, w materiałach dodatkowych i w eksporcie, i zderza z zapisem źródłowym; rozbieżności są zapisywane, a decyzję w każdej pozycji podejmuje autor.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 예인본 버전, 공개 이력 및 학술지본 관계 확인 카드</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-ko.html</id>
+    <updated>2026-12-29T05:18:47Z</updated>
+    <summary>예인본 목록의 같은 문헌이 본문 인용에서는 버전 번호와 시작·끝 쪽으로 적혀 있는데 목록에는 기록 식별자만 남아 있다. 학술지가 쪽수 대신 기록 식별자를 쓰는데 누군가 그 번호를 쪽수 칸에 적어 넣는다. 온라인 우선 공개 때는 기록 식별자만 있고 버전 번호가 없으며, 정식 공개 뒤 버전 번호가 채워져도 옛 연도를 그대로 쓴다. 추가 기록와 합본호의 호 접미사가 남았다가 사라진다. 도서의 장은 판이 바뀌어 쪽수가 통째로 뒤로 밀렸는데 인용은 이전 판에 머물러 있다. 데이터베이스 내보내기와 서버 기록 페이지가 알려 주는 버전 번호와 쪽수가 서로 맞지 않고, 정정이나 교체 뒤에 기록 식별자가 새 값으로 바뀌어 있다. 이 카드는 학술지 투고 안내이 공개한 문헌 기재 규칙, 각 문헌에 해당하는 서버 기록 페이지와 문헌 식별자 착지 페이지, 데이터베이스 내보내기 기록에서 출발하여 먼저 권·호·쪽수 범위·기록 식별자·온라인 우선 공개일·최종 버전 번호의 기준을 고정하고, 그다음 각 문헌을 예인본 목록·본문 인용·보충 자료·내보내기 기록의 어디에 어떻게 적었는지 항목별로 등록해 원래 기록에 되맞추며, 어긋나는 곳을 기록하여 저자가 항목별로 정하게 한다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前のプレプリント 版・公開履歴・ジャーナル版 確認カード</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/preprint-version-r211-ja.html</id>
+    <updated>2026-12-29T05:18:47Z</updated>
+    <summary>参考文献表の同じ一件について、本文の引用箇所は版番号と初回公開日と後続版で書き、参考文献表には記録識別子だけが残っている。学術誌がページの代わりに記録識別子を使い、その番号をページ欄に書き込む人がいる。オンライン先行公開のときは記録識別子だけで版番号がなく、正式公開後に版番号が揃っても古い年を書き続けている。追加記録や統合記録の号の接尾辞が残ったり消えたりする。図書の章は版が変わってページが全体に後ろへずれても、引用は前の版のままだ。データベースの書き出しとサーバー記録ページが示す版関係が相違、訂正や差し替えのあとで記録識別子が新しい値になっている。本カードは学術誌の投稿ガイドが公開する文献記載ルール、各文献に対応するサーバー記録ページと記録識別子の着地ページ、データベースの書き出し記録を出発点に、まず巻・号・日付範囲・記録識別子・オンライン先行公開日・最終版番号の口径を固定し、そのうえで各文献を参考文献表・本文の引用・補充材料・書き出し記録のどこでどう書いたかを項目ごと登録して元の記録に突き合わせ、食い違う箇所を記録して著者が項目ごと決める。</summary>
+  </entry>
   <entry>
     <title>投稿前參考文獻卷期、頁碼與文章編號核對卡：先固定期刊對卷、期、頁與文章編號的著錄規則，再把每條文獻的卷期頁逐項對回出版商頁面與文獻識別碼落地頁</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/ref-biblio-r209-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-zh-hant.html</id>
     <updated>2026-12-29T01:18:55Z</updated>
     <summary>補充材料裡那段影片用什麼容器與編碼、單件多大、能放多長，期刊投稿須知寫的是上限還是建議值；影片摘要與口試錄影各自允許哪些格式，音訊是否必須附文字轉錄；字幕是壓進畫面還是單獨一條字幕軌，語種與時間軸有沒有對應上；三維模型、可互動圖表與筆記檔在編輯部常用的播放器裡能不能打開；檔名裡能不能帶空格與版本號，補充條目編號與正文引用是否一一對得上；受試者面部、姓名籤可辨識的片段有沒有做遮擋或取得許可，音樂與第三方素材的版權是否可以隨稿提交。本卡從期刊投稿須知與資料儲存庫的公開媒體規格、提交系統上傳頁的說明，以及作者逐件確認的素材清單與匯出參數出發，先固定規格口徑，再把稿件裡每一處媒體提法與匯出紀錄逐件登記、對回原文，把對不上的地方登記下來由作者逐項決定。</summary>
-  </entry>
-  <entry>
-    <title>投稿前补充视频、音频与交互材料的格式、字幕与兼容核对卡：先固定各期刊与存储库公开的媒体规格与交付口径，再逐件把素材清单、导出台账与补充材料清单里对同一文件的写法对回原文</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-zh-hans.html</id>
-    <updated>2026-12-29T01:18:55Z</updated>
-    <summary>补充材料里那段视频用什么容器和编码、单件多大、能放多长，期刊投稿须知写的是上限还是建议值；视频摘要与答辩录像各自允许哪些格式，音频是否必须附文字转录；字幕是压进画面还是单独一条字幕轨，语种与时间轴有没有对应上；三维模型、可交互图表与笔记本文件在编辑部常用的播放器里能不能打开；文件名里能不能带空格与版本号，补充条目编号与正文引用是否一一对得上；患者面部、姓名签可辨识的片段有没有做遮挡或取得许可，音乐与第三方素材的版权是否可以随稿提交。本卡从期刊投稿须知与数据存储库的公开媒体规格、提交系统上传页的说明，以及作者逐件确认的素材清单与导出参数出发，先固定规格口径，再把稿件里每一处媒体提法与导出记录逐件登记、对回原文，把对不上的地方登记下来由作者逐项决定。</summary>
-  </entry>
-  <entry>
-    <title>Карточка проверки формата, субтитров и совместимости дополнительных видео-, аудио- и интерактивных материалов перед подачей: сначала закрепить опубликованные требования журналов и хранилищ к медиафайлам и порядку сдачи, затем сверить по одному файлу то, как один и тот же материал описан в перечне материалов, в журнале экспорта и в списке дополнительных файлов</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-ru.html</id>
-    <updated>2026-12-29T01:18:55Z</updated>
-    <summary>В каком контейнере и каким кодеком закодировано видео в дополнительных материалах, каков предельный размер одного файла и сколько он может длиться, что именно указано в правилах журнала — верхний предел или рекомендация; какие форматы допускаются для видеореферата и записи доклада, нужна ли к аудио текстовая расшифровка; субтитры впечатаны в изображение или идут отдельной дорожкой, совпадают ли пометка языка и шкала времени; открываются ли трёхмерные модели, интерактивные диаграммы и файлы блокнотов в проигрывателях, которыми пользуется редакция; допустимы ли в имени файла пробелы и номер версии, совпадают ли номера дополнительных пунктов с упоминаниями в тексте; скрыты ли лица и бейджи участников или получено согласие, можно ли передать вместе с рукописью права на музыку и чужие материалы. Карточка исходит из опубликованных требований журналов и хранилищ данных к медиафайлам, пояснений на странице загрузки в системе подачи, а также из перечня материалов и параметров экспорта, которые автор подтвердил по каждому файлу: сначала фиксируются правила, затем каждое упоминание медиаматериалов в рукописи поштучно сопоставляется с журналом экспорта и требованиями, расхождения записываются, а решение по каждому пункту принимает автор.</summary>
-  </entry>
-  <entry>
-    <title>Karta kontroli formatu, napisów i zgodności odtwarzania dodatkowych materiałów wideo, audio i interaktywnych przed zgłoszeniem: najpierw ustal opublikowane wymagania czasopism i repozytoriów co do plików multimedialnych i sposobu ich przekazania, potem porównaj plik po pliku to, jak ten sam materiał opisano w wykazie materiałów, w rejestrze eksportu i w wykazie materiałów dodatkowych</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-pl.html</id>
-    <updated>2026-12-29T01:18:55Z</updated>
-    <summary>W jakim kontenerze i jakim kodekiem zakodowano wideo w materiałach dodatkowych, ile wynosi limit rozmiaru jednego pliku i jak długi może być materiał, czy w regulaminie czasopisma podano wartość graniczną czy zalecenie; jakie formaty dopuszcza się dla streszczenia wideo i nagrania wystąpienia, czy do audio trzeba dołączyć transkrypcję; czy napisy są wtłoczone w obraz, czy idą osobną ścieżką, czy oznaczenie języka i os czasu zgadzają się z mową; czy modele trójwymiarowe, interaktywne wykresy i pliki notatników otwierają się w odtwarzaczach używanych w redakcji; czy w nazwie pliku mogą być spacje i numer wersji, czy numery punktów dodatkowych odpowiadają odwołaniom w tekście; czy twarze i identyfikatory uczestników są zasłonięte albo czy uzyskano zgodę, czy prawa do muzyki i materiałów osób trzecich da się przekazać razem z rękopisem. Karta wychodzi od opublikowanych wymagań czasopism i repozytoriów danych dotyczących plików multimedialnych, od objaśnień na stronie przesyłania w systemie zgłoszeń oraz od wykazu materiałów i parametrów eksportu potwierdzonych przez autora dla każdego pliku: najpierw ustala się zasady, potem każde wzmiankę o materiałach multimedialnych w rękopisie porównuje się plik po pliku z rejestrem eksportu i wymaganiami, rozbieżności się zapisuje, a decyzję w każdym punkcie podejmuje autor.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 보충 영상·음성·상호작용 자료의 형식·자막·재생 호환 점검 카드: 각 학술지와 저장소가 공개한 미디어 규격과 제출 기준을 먼저 고정한 뒤, 자료 목록·내보내기 대장·보충자료 목록에 적힌 같은 파일의 표기를 하나씩 원문과 대조한다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-ko.html</id>
-    <updated>2026-12-29T01:18:55Z</updated>
-    <summary>보충자료의 영상은 어떤 용기와 부호화 방식으로 만들었고 한 건의 크기는 얼마이며 길이는 어디까지 허용되는가. 투고 규정에 적힌 것이 상한인지 권장값인지, 영상 초록에 허용되는 형식은 무엇이고 음성에는 받아쓰기가 붙어야 하는지. 자막은 화면에 구워 넣는지 별도의 자막 트랙인지, 언어 표시와 시간축이 음성과 맞는지. 파일 이름에 공백이나 판 번호를 넣어도 되는지, 보충 항목 번호와 본문의 언급이 하나씩 맞는지. 참여자의 얼굴이나 이름표가 알아볼 수 있게 나오는 장면에 가림 처리를 했거나 동의를 받았는지, 배경 음악과 제삼자 자료의 권리를 원고와 함께 제출할 수 있는지. 이 카드는 투고 규정과 저장소의 공개 규격, 업로드 화면 설명, 저자가 확인한 자료 목록과 내보내기 설정에서 출발해 기준을 먼저 고정하고, 원고의 관련 서술을 내보내기 기록과 한 건씩 대조해 어긋나는 곳을 등록하고 저자가 정하도록 정리한다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前の補足動画・音声・インタラクティブ素材の形式・字幕・再生互換チェックカード：各誌とリポジトリが公開しているメディア仕様と受入手順を先に固定し、素材一覧・書き出し台帳・補足資料一覧の同じファイルに対する書き方を一件ずつ原文に照合する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-ja.html</id>
-    <updated>2026-12-29T01:18:55Z</updated>
-    <summary>補足資料の動画はどのコンテナと符号化方式で、一件あたりの容量はどれくらい、長さはどこまで許されるのか。投稿規定に書かれているのは上限か推奨値か。動画要旨や発表録画で認められている形式は何か、音声には文字起こしが必須か。字幕は映像に焼き込むのか別立ての字幕トラックなのか、言語表記とタイムラインは合っているか。三次元モデルや操作できる図表、ノートブック形式のファイルは編集部で使われる再生環境で開けるのか。ファイル名に空白や版番号を入れてよいのか、補足項目の番号と本文中の言及は一対一で対応しているか。被験者の顔や名札が判別できる場面にぼかしや同意があるか、音楽や第三者が作った素材の権利は原稿とともに提出できるのか。本カードは投稿規定とデータリポジトリが公開しているメディア仕様、投稿システムのアップロード画面の説明、著者が一件ずつ確認した素材一覧と書き出し設定から出発し、仕様の口径を先に固定してから、原稿のメディアに関する記述を書き出し記録と一件ずつ突き合わせ、食い違う箇所を登録して著者が項目ごとに決める形にまとめる。</summary>
-  </entry>
-  <entry>
-    <title>投稿前文獻檢索策略、資料庫與檢索日期留痕核對卡：先固定各資料庫的檢索規則與檢索口徑，再逐條把方法節、補充材料與檢索記錄裡的同一檢索過程對回原文</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-zh-hant.html</id>
-    <updated>2026-12-29T00:15:25Z</updated>
-    <summary>方法節裡寫的「檢索了若干資料庫」，究竟用了哪些庫、涵蓋哪一年到哪一年、檢索式原文長什麼樣，讀者能不能照著再跑一遍；同義詞、主題詞與截詞符有沒有逐字保留；語種、文獻類型與年份的限定寫在正文還是只在庫裡勾選過；最後一次檢索是哪一天，從首次檢索到投稿之間有沒有補檢；從初檢命中、去重、題錄篩選、全文複核到最終納入，每一段的條數能不能與匯出記錄對上；完整檢索式是放在補充材料裡，還是根本沒有寫。本卡從期刊投稿須知、綜述方法學的報告規範與各資料庫公開的收錄範圍、檢索語法說明，以及各庫匯出的檢索歷史出發，先固定檢索口徑，再把稿件裡每一處檢索表述逐一登記、對回匯出記錄，把對不上的地方登記下來由作者逐項決定。</summary>
   </entry>
 </feed>
