@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>投稿前数据字典、变量编码与缺失值约定核对卡：先固定期刊与数据仓库公开的字段说明要求，再把数据表、数据字典、补充材料与正文里的同一变量逐处对回去</title>
+<meta name="description" content="数据表第一行的列名和正文里提到的变量名对不上；同一个变量在数据字典里叫一个名字、在补充材料里又换了个缩写；数值列的小数位和单位列时有时无；分类变量的取值编码与标签表对不上、参照组没有注明；缺失值一会儿是空格、一会儿是占位码、一会儿又被当成真实的零；由原始变量推算出来的衍生变量没有写公式与阈值；数据字典的版本号与修订日期在仓库、补充材料和正文三处各写各的。本卡从期刊投稿须知与数据仓库公开的字段说明要求、作者逐项确认的数据字典与变量对照表、数据文件表头与统计软件输出出发，先把字段口径固定下来，再把每一处变量名、编码、缺失值写法逐处登记、对回原表，把对不上的地方登记下来由作者逐项决定。">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hans.html">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="zh-Hans" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hant.html">
+<link rel="alternate" hreflang="ja" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ja.html">
+<link rel="alternate" hreflang="ko" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ko.html">
+<link rel="alternate" hreflang="ru" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ru.html">
+<link rel="alternate" hreflang="pl" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-pl.html">
+<link rel="alternate" hreflang="x-default" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/index.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="投稿前数据字典、变量编码与缺失值约定核对卡：先固定期刊与数据仓库公开的字段说明要求，再把数据表、数据字典、补充材料与正文里的同一变量逐处对回去">
+<meta property="og:description" content="数据表第一行的列名和正文里提到的变量名对不上；同一个变量在数据字典里叫一个名字、在补充材料里又换了个缩写；数值列的小数位和单位列时有时无；分类变量的取值编码与标签表对不上、参照组没有注明；缺失值一会儿是空格、一会儿是占位码、一会儿又被当成真实的零；由原始变量推算出来的衍生变量没有写公式与阈值；数据字典的版本号与修订日期在仓库、补充材料和正文三处各写各的。本卡从期刊投稿须知与数据仓库公开的字段说明要求、作者逐项确认的数据字典与变量对照表、数据文件表头与统计软件输出出发，先把字段口径固定下来，再把每一处变量名、编码、缺失值写法逐处登记、对回原表，把对不上的地方登记下来由作者逐项决定。">
+<meta property="og:url" content="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hans.html">
+<meta property="og:locale" content="zh-Hans">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hans.html#article", "headline": "投稿前数据字典、变量编码与缺失值约定核对卡：先固定期刊与数据仓库公开的字段说明要求，再把数据表、数据字典、补充材料与正文里的同一变量逐处对回去", "description": "数据表第一行的列名和正文里提到的变量名对不上；同一个变量在数据字典里叫一个名字、在补充材料里又换了个缩写；数值列的小数位和单位列时有时无；分类变量的取值编码与标签表对不上、参照组没有注明；缺失值一会儿是空格、一会儿是占位码、一会儿又被当成真实的零；由原始变量推算出来的衍生变量没有写公式与阈值；数据字典的版本号与修订日期在仓库、补充材料和正文三处各写各的。本卡从期刊投稿须知与数据仓库公开的字段说明要求、作者逐项确认的数据字典与变量对照表、数据文件表头与统计软件输出出发，先把字段口径固定下来，再把每一处变量名、编码、缺失值写法逐处登记、对回原表，把对不上的地方登记下来由作者逐项决定。", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "inLanguage": "zh-Hans", "author": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "publisher": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "mainEntityOfPage": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hans.html"}</script>
+<style>
+:root{--fg:#14181f;--mut:#5b6472;--line:#e3e7ee;--bg:#fff;--accent:#0b5fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+ "PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Malgun Gothic",sans-serif}
+.wrap{max-width:800px;margin:0 auto;padding:28px 20px 72px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;
+ border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:32px;font-size:14px;flex-wrap:wrap}
+.top a{color:var(--fg);text-decoration:none;font-weight:600}
+.top .nav a{color:var(--mut);font-weight:400;margin-left:14px}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:0 0 18px}
+h2{font-size:21px;margin:38px 0 12px;padding-top:6px}
+h3{font-size:17px;margin:26px 0 8px}
+p{margin:0 0 16px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f6f8fb;font-weight:600}
+code{background:#f3f5f9;padding:1px 5px;border-radius:4px;font-size:13.5px}
+a{color:var(--accent)}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+.cta{margin:36px 0;padding:20px 22px;border:1px solid var(--line);border-radius:10px;background:#fafbfd}
+.cta a{font-weight:700;text-decoration:none}
+.cards{list-style:none;padding:0;margin:22px 0}
+.cards li{padding:14px 0;border-bottom:1px solid var(--line)}
+.cards a{font-weight:600;text-decoration:none;font-size:17px}
+.cards span{display:block;color:var(--mut);font-size:14.5px;margin-top:4px}
+.langs{margin-top:30px;font-size:14px;color:var(--mut);line-height:2}
+.langs a{margin-right:12px;white-space:nowrap}
+.foot{margin-top:40px;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="https://humanpen.net/">HumanPen</a>
+<div class="nav"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/languages.html">Languages</a><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/task-guides-index.html">Task guides</a><a href="https://humanpen.net/developers">Developer API</a></div></div>
+<main>
+<h1>投稿前数据字典、变量编码与缺失值约定核对卡：先固定期刊与数据仓库公开的字段说明要求，再把数据表、数据字典、补充材料与正文里的同一变量逐处对回去</h1>
+<h2>先固定字段口径，再把数据表、数据字典、补充材料与正文里的同一变量逐处对上</h2>
+<p>出发点是期刊投稿须知中关于数据与字段说明的公开要求、数据仓库公开的字段规范、作者逐项确认的数据字典与变量对照表、数据文件表头与统计软件输出，而不是记忆里「表里当时好像是这么写的」。变量叫什么名字、用什么类型与小数位、单位要不要单列、分类变量如何编码与哪一类作参照、缺失值写成空值还是占位码、衍生变量由哪些原始变量按什么公式算出、字典的版本号与修订日期写在哪，只以公开条款、数据字典与数据文件表头为准。保留原变量名还是改成缩写、用哪一套编码、缺失值采用哪种约定、由谁复核衍生变量，由作者自行决定。本卡只把数据文件、数据字典、补充材料与正文里同一变量的写法之间的差排列出来，不评价统计方法与模型是否恰当，不判断审稿人会不会提出异议，不预测录用与否，也不承诺通过检测或录用，也不代作者重跑统计分析，本卡不做基准或对比测试。</p>
+<h2>三个步骤，把数据字典、变量编码与缺失值约定的核对做成一份可逐处复跑的台账</h2>
+<ul><li>固定口径与基准。从目标期刊投稿须知与数据仓库公开的字段说明要求中逐项抄下：数据与字段说明要交哪些材料、变量名与标签的写法、类型与小数位、单位列的约定、分类变量编码与参照组的标注、缺失值如何定义与报告、衍生变量是否要给公式、字典版本与修订日期是否随附，并注明页面读取日期。同时把作者逐项确认的数据字典、变量对照表与原始数据文件表头留档，作为全部比对的唯一基准。</li><li>逐处登记变量写法。通读数据文件表头、数据字典每一行、补充数据表、分析脚本输出与正文的方法、结果、表注和补充材料清单，把每一个变量名、变量标签、类型与小数位、单位列、分类取值与标签、参照组、缺失值写法、衍生变量公式与字典版本逐处登记：出现位置、原文写法、与字典是否一致、同一变量在本稿别处怎么写。旧版字典、旧数据文件与未采用的编码只作线索，不进台账。</li><li>逐条对回基准并登记缺口。把台账里每一处写法对回数据字典、数据文件表头与公开字段要求：列名与字典是否逐字一致、类型与小数位是否统一、单位列是否单列且与正文一致、分类取值与标签是否一一对应、参照组是否注明、缺失值与占位码是否有定义且未混入计算、衍生变量是否给出公式与阈值、字典版本与修订日期是否齐全。按六个核对位置登记缺口，写清差在哪里、以哪份记录为准、由谁决定改法。改哪些、保留哪套编码由作者决定，改完逐处复核并留痕。</li></ul>
+<h2>六个核对位置：缺口怎么找、常见误读</h2>
+<table><thead><tr><th>核对位置</th><th>缺口怎么找、常见误读</th><th>回到哪份材料</th></tr></thead><tbody>
+<tr><td>变量名与变量标签：列名、缩写与全称</td><td>常见误读是「列名和正文叫法差不多就行」。同一变量在数据文件表头、数据字典、补充表与正文里各写一个名字，缩写没有对照，大小写与分隔符混用，读者无法把表里的列和正文的数字对上。逐处核对每个变量是否有唯一名称与标签、缩写是否在字典里给出全称、字典与数据表表头是否逐字一致、正文提到的变量名能否在字典里查到。</td><td>期刊与数据仓库的字段说明要求、作者确认的数据字典与变量对照表</td></tr>
+<tr><td>数据类型、宽度与小数位：数值、文本与日期</td><td>常见误读是「数值列看起来是数字就够了」。同一列里整数与小数混排、小数位不统一、单位只写在变量标签里而没单列、日期格式各写各的。逐处核对每列的数据类型、最大宽度与小数位、单位列是否存在且与正文一致、日期与时间是否按同一格式与同一时区记录。</td><td>数据字典字段说明、数据文件表头与统计软件输出</td></tr>
+<tr><td>分类变量的取值编码与参照组</td><td>常见误读是「编码表自己看得懂就行」。同一分类变量在不同表里用不同的数字代表同一类别、标签与编码错位、多分类的参照组没有注明、二分类的正反方向颠倒。逐处核对每个分类变量的取值集合、每个取值对应的标签、参照组是哪一类、编码方向在字典与正文是否一致。</td><td>数据字典取值标签表、变量对照表与统计输出</td></tr>
+<tr><td>缺失值编码与缺失原因</td><td>常见误读是「空着就是没有」。缺失被写成空格、占位码或特殊符号却不说明、把占位码当成真实数值参与计算、缺失原因与删失或失访混写。逐处核对缺失的写法是否在字典里定义、占位码是否可能与真实取值混淆、缺失原因是否分列、缺失数量与正文报告是否一致。</td><td>数据字典缺失值说明、数据文件原表与正文缺失报告</td></tr>
+<tr><td>衍生变量与计算公式</td><td>常见误读是「结果列在就行，怎么算的以后再说」。衍生变量没有写明由哪些原始变量、按什么公式与阈值算出、分箱边界从哪来、是否用了版本不同的算法。逐处核对每个衍生变量是否给出原始变量、公式或判定规则、阈值与分箱边界、计算所用版本与软件。</td><td>数据字典衍生变量说明、分析脚本或统计输出与检查记录</td></tr>
+<tr><td>字典版本、修订记录与保存位置</td><td>常见误读是「字典传过一版就永远是那版」。字典没有版本号与修订日期、改了变量名却没留修订记录、字典与数据文件不在同一处存放、补充材料里只放字典截图。逐处核对字典的版本号与修订日期、最近一次改动改了什么、字典与数据表是否可一起取得、正文引用的是哪一版。</td><td>数据仓库记录页、补充材料文件清单与作者留存的字典原件</td></tr>
+</tbody></table>
+<h2>三类判断各自归属：期刊与数据仓库的字段要求由公开条款定，变量怎么编码由作者定，统计是否恰当由审稿人与编辑定</h2>
+<ul><li>期刊对数据与字段说明的要求、数据仓库对数据字典与变量说明的公开规范，只以公开原文与仓库记录页为准。查不到明文或有疑问的记为待确认，不拿惯例或别刊示例来填，也不把一份核对台账当作编辑部已经认可的凭证。</li><li>变量保留原名还是改成更短的缩写、分类变量用哪套编码与参照组、缺失值用空值还是占位码、衍生变量由谁复核，由作者依据数据字典与数据文件表头自行决定。本卡只把各处写法之间的差排列出来，不评价统计方法与模型是否恰当，不判断审稿人会不会提出异议，不预测录用结果，也不承诺通过检测或录用。</li><li>每一处变量名与编码在定稿中的写法由作者本人确认，编辑与校对只按数据字典核对。对不上的记为缺口，不凭「应该是这么编码的」的印象放过，也不替作者决定改用哪一套编码。</li></ul>
+<h2>文件层工具与数据字典、变量编码核对之间的边界</h2>
+<ul><li>Start Project 用于把原始资料、草稿与图表整理成可交付文件，单次上传上限为 5 GB；它不连接投稿系统，不判断某个变量在某期刊是否必须写成某一种编码、某个数据仓库的字段说明现行版本是什么，也不核验各仓库字段规范的现行原文。</li><li>Translate 按原格式返回译稿，同一批变量名、取值编码与缺失值约定的对照；译稿不替代作者确认的数据字典与统计软件输出，也不核验各仓库字段规范的现行版本。</li><li>Condense 每 1 000 词 20 额度，回传可编辑 .docx；压缩后的版本要标清版本号，别把同一变量的两种编码混在同一份数据文件里，也别为了压篇幅删掉单位列、缺失值说明或数据字典的版本号。</li></ul>
+<h2>回到文件层，可以做的几件事</h2>
+<ul><li>Citation Fix 每 1 000 词 5 额度，支持 12 种引用样式，回传 .docx；目标期刊要求统一参考文献格式时可用，转换后仍要回原文核对作者、年份、题名与 DOI，格式统一不是来源核实。</li><li>Humanize 首页明写没有词数上限，单次上传仍受文件大小限制；按实际改写词计费，可导入 Turnitin 或 iThenticate 标记报告，免费二次只改仍被标段落；若编辑部只要求语言通顺，先由作者确认哪些段落可改。</li><li>期刊投稿须知与数据仓库关于数据与字段说明的公开要求、作者逐项确认的数据字典与变量对照表、数据文件表头与统计软件输出、逐处比对表，用同一套编号对应文件版本；Translate 每 1 000 词 10 额度，同格式返回，记录仍以作者逐项确认的数据字典、数据文件表头与统计软件输出为准。</li></ul>
+<h2>免费额度、保存期限与核对留痕的边界</h2>
+<p>注册可获得 100 免费额度（数量有限）。额度不会失效，失败的任务不收费；这里只记额度存在，不解释扣费机制。文件类工具的任务文件保存 7 天，随后删除，任务记录仍保留；变量名、取值编码与缺失值对照表、数据字典与检查记录请自行另存，别把唯一的证据只放在任务文件里。Start Project 单次上传上限为 5 GB，开始前先核对计划，只上传本次需要的文件。Humanize 首页明写没有词数上限，但单次上传仍受文件大小限制。本卡所引 HumanPen 产品事实读自 2026年12月29日 的公开页面；官方原文为：de-AI-tone technology keeps the data real and the arguments tight while dropping stock phrases。投稿前的数据字典、变量编码与缺失值约定核对先固定公开要求与稿件口径，再逐处比对数据表、数据字典、补充材料与正文里同一变量的写法。本卡不做基准或对比测试，也不承诺通过检测或录用。变量用什么名字、分类值怎么编码、参照组取哪一类、缺失值怎么标，只认作者确认的数据字典与数据文件表头，不凭记忆补写，也不替作者决定改哪一个编码。 投稿前的数据字典、变量编码与缺失值约定核对先按公开要求固定口径，再把数据表、数据字典、补充材料与正文里的同一变量逐处对回并登记缺口，删改由作者留痕</p>
+<h2>提交前的四项收尾核对</h2>
+<ul><li>期刊与数据仓库关于数据字典、变量说明与缺失值的公开要求已逐项抄进台账并注明读取日期，缺项标了待确认；作者确认的数据字典与变量对照表已留档。</li><li>数据文件、数据字典、补充表与正文里每一处变量名、类型与小数位、分类编码与参照组、缺失值写法、衍生变量公式与字典版本都已逐处登记，所在位置与原文写法也都抄下了出处。</li><li>每一处写法均已对回数据字典与数据文件表头，缺口按六个核对位置登记并写清差在哪里、以哪份记录为准、由谁决定取舍；改完逐处复核了一遍。</li><li>提交前已由作者核对列名与字典逐字一致、单位列与小数位统一、参照组已注明、缺失值与占位码有定义且未混入计算、衍生变量有公式与阈值、字典版本与修订日期齐全六项。</li></ul>
+<h3>相关页面与做法</h3>
+<p><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-zh-hans.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-zh-hans.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-zh-hans.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-zh-hans.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-zh-hans.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-zh-hans.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-zh-hans.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-zh-hans.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/tense-voice-r195-zh-hans.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/tense-voice-r195-zh-hans.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/orcid-id-r193-zh-hans.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/orcid-id-r193-zh-hans.html</a></p>
+<p>All pages read 29 December 2026; no synthetic benchmark was run.</p>
+<div class="cta"><p style="margin:0"><a href="https://humanpen.net/zh-CN/projects?utm_source=data-dictionary-r207-zh-hans">humanpen.net/projects &rarr;</a></p></div>
+<div class="langs"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/">简体中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hant/">繁體中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/">日本語</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/">한국어</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/">Español</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/fr/">Français</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/de/">Deutsch</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pt/">Português</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/it/">Italiano</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pl/">Polski</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ru/">Русский</a></div>
+<div class="foot">Published by HumanPen. Product statements reflect HumanPen's own public pages as read on 29 December 2026; competitors are at category level only, and no comparative benchmark was run.</div>
+</main>
+</div>
+</body>
+</html>

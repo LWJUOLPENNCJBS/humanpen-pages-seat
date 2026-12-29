@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>투고 전 데이터 사전·변수 코딩·결측값 약속 점검 카드: 먼저 학술지와 데이터 저장소가 공개한 항목 설명 요건을 고정하고, 데이터 표·데이터 사전·보충 자료·본문에서 같은 변수의 표기를 한 곳씩 대조한다</title>
+<meta name="description" content="데이터 표 맨 윗줄의 열 이름과 본문에서 언급한 변수 이름이 어긋난다. 같은 변수가 데이터 사전에서는 한 이름, 보충 자료에서는 또 다른 약어로 적혀 있다. 수치 열의 소수점 자릿수와 단위 열이 들쭉날쭉하다. 범주 변수의 값 코드와 이름표가 맞지 않고 참조군이 적혀 있지 않다. 결측값이 어떤 곳은 빈칸, 어떤 곳은 자리표시 코드, 어떤 곳은 진짜 영으로 계산에 섞인다. 원래 변수에서 계산한 파생 변수에 공식과 기준값이 없다. 데이터 사전의 판 번호와 개정 날짜가 저장소·보충 자료·본문 세 곳에서 제각각이다. 이 카드는 학술지 투고 규정과 데이터 저장소가 공개한 항목 설명 요건, 저자가 항목마다 확인한 데이터 사전과 변수 대조표, 데이터 파일 머리글과 통계 소프트웨어 출력에서 출발하여 먼저 항목 기준을 고정하고, 그다음 각 변수 이름·코드·결측값 표기를 한 곳씩 등록해 원표에 되맞추며, 어긋나는 곳을 기록하여 저자가 항목마다 정하게 한다.">
+<link rel="canonical" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ko.html">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="zh-Hans" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hans.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hant.html">
+<link rel="alternate" hreflang="ja" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ja.html">
+<link rel="alternate" hreflang="ko" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ko.html">
+<link rel="alternate" hreflang="ru" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ru.html">
+<link rel="alternate" hreflang="pl" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-pl.html">
+<link rel="alternate" hreflang="x-default" href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/index.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="투고 전 데이터 사전·변수 코딩·결측값 약속 점검 카드: 먼저 학술지와 데이터 저장소가 공개한 항목 설명 요건을 고정하고, 데이터 표·데이터 사전·보충 자료·본문에서 같은 변수의 표기를 한 곳씩 대조한다">
+<meta property="og:description" content="데이터 표 맨 윗줄의 열 이름과 본문에서 언급한 변수 이름이 어긋난다. 같은 변수가 데이터 사전에서는 한 이름, 보충 자료에서는 또 다른 약어로 적혀 있다. 수치 열의 소수점 자릿수와 단위 열이 들쭉날쭉하다. 범주 변수의 값 코드와 이름표가 맞지 않고 참조군이 적혀 있지 않다. 결측값이 어떤 곳은 빈칸, 어떤 곳은 자리표시 코드, 어떤 곳은 진짜 영으로 계산에 섞인다. 원래 변수에서 계산한 파생 변수에 공식과 기준값이 없다. 데이터 사전의 판 번호와 개정 날짜가 저장소·보충 자료·본문 세 곳에서 제각각이다. 이 카드는 학술지 투고 규정과 데이터 저장소가 공개한 항목 설명 요건, 저자가 항목마다 확인한 데이터 사전과 변수 대조표, 데이터 파일 머리글과 통계 소프트웨어 출력에서 출발하여 먼저 항목 기준을 고정하고, 그다음 각 변수 이름·코드·결측값 표기를 한 곳씩 등록해 원표에 되맞추며, 어긋나는 곳을 기록하여 저자가 항목마다 정하게 한다.">
+<meta property="og:url" content="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ko.html">
+<meta property="og:locale" content="ko">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "@id": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ko.html#article", "headline": "투고 전 데이터 사전·변수 코딩·결측값 약속 점검 카드: 먼저 학술지와 데이터 저장소가 공개한 항목 설명 요건을 고정하고, 데이터 표·데이터 사전·보충 자료·본문에서 같은 변수의 표기를 한 곳씩 대조한다", "description": "데이터 표 맨 윗줄의 열 이름과 본문에서 언급한 변수 이름이 어긋난다. 같은 변수가 데이터 사전에서는 한 이름, 보충 자료에서는 또 다른 약어로 적혀 있다. 수치 열의 소수점 자릿수와 단위 열이 들쭉날쭉하다. 범주 변수의 값 코드와 이름표가 맞지 않고 참조군이 적혀 있지 않다. 결측값이 어떤 곳은 빈칸, 어떤 곳은 자리표시 코드, 어떤 곳은 진짜 영으로 계산에 섞인다. 원래 변수에서 계산한 파생 변수에 공식과 기준값이 없다. 데이터 사전의 판 번호와 개정 날짜가 저장소·보충 자료·본문 세 곳에서 제각각이다. 이 카드는 학술지 투고 규정과 데이터 저장소가 공개한 항목 설명 요건, 저자가 항목마다 확인한 데이터 사전과 변수 대조표, 데이터 파일 머리글과 통계 소프트웨어 출력에서 출발하여 먼저 항목 기준을 고정하고, 그다음 각 변수 이름·코드·결측값 표기를 한 곳씩 등록해 원표에 되맞추며, 어긋나는 곳을 기록하여 저자가 항목마다 정하게 한다.", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "inLanguage": "ko", "author": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "publisher": {"@type": "Organization", "name": "HumanPen", "url": "https://humanpen.net/"}, "mainEntityOfPage": "https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ko.html"}</script>
+<style>
+:root{--fg:#14181f;--mut:#5b6472;--line:#e3e7ee;--bg:#fff;--accent:#0b5fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+ "PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Malgun Gothic",sans-serif}
+.wrap{max-width:800px;margin:0 auto;padding:28px 20px 72px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;
+ border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:32px;font-size:14px;flex-wrap:wrap}
+.top a{color:var(--fg);text-decoration:none;font-weight:600}
+.top .nav a{color:var(--mut);font-weight:400;margin-left:14px}
+h1{font-size:30px;line-height:1.3;letter-spacing:-.01em;margin:0 0 18px}
+h2{font-size:21px;margin:38px 0 12px;padding-top:6px}
+h3{font-size:17px;margin:26px 0 8px}
+p{margin:0 0 16px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:18px 0 24px;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f6f8fb;font-weight:600}
+code{background:#f3f5f9;padding:1px 5px;border-radius:4px;font-size:13.5px}
+a{color:var(--accent)}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+.cta{margin:36px 0;padding:20px 22px;border:1px solid var(--line);border-radius:10px;background:#fafbfd}
+.cta a{font-weight:700;text-decoration:none}
+.cards{list-style:none;padding:0;margin:22px 0}
+.cards li{padding:14px 0;border-bottom:1px solid var(--line)}
+.cards a{font-weight:600;text-decoration:none;font-size:17px}
+.cards span{display:block;color:var(--mut);font-size:14.5px;margin-top:4px}
+.langs{margin-top:30px;font-size:14px;color:var(--mut);line-height:2}
+.langs a{margin-right:12px;white-space:nowrap}
+.foot{margin-top:40px;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="https://humanpen.net/">HumanPen</a>
+<div class="nav"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/languages.html">Languages</a><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/task-guides-index.html">Task guides</a><a href="https://humanpen.net/developers">Developer API</a></div></div>
+<main>
+<h1>투고 전 데이터 사전·변수 코딩·결측값 약속 점검 카드: 먼저 학술지와 데이터 저장소가 공개한 항목 설명 요건을 고정하고, 데이터 표·데이터 사전·보충 자료·본문에서 같은 변수의 표기를 한 곳씩 대조한다</h1>
+<h2>먼저 항목 기준을 고정하고, 데이터 표·데이터 사전·보충 자료·본문의 같은 변수를 한 곳씩 대조한다</h2>
+<p>출발점은 학술지 투고 규정에 실린 데이터와 항목 설명 공개 요건, 데이터 저장소가 공개한 항목 규격, 저자가 항목마다 확인한 데이터 사전과 변수 대조표, 데이터 파일 머리글과 통계 소프트웨어 출력이며, 「그때 표에 이렇게 적혀 있었던 것 같다」는 기억이 아니다. 변수 이름, 자료형과 소수점 자릿수, 단위를 따로 세울지, 범주 변수를 어떻게 코딩하고 어느 범주를 참조군으로 삼을지, 결측값을 빈칸으로 둘지 자리표시 코드로 적을지, 파생 변수를 어떤 원 변수에서 어떤 공식으로 계산할지, 사전의 판 번호와 개정 날짜를 어디에 적을지는 오직 공개 규정·데이터 사전·데이터 파일 머리글만 근거로 삼는다. 원래 변수 이름을 남길지 짧은 약어로 바꿀지, 어떤 코딩 체계를 쓸지, 결측값에 어떤 약속을 적용할지, 파생 변수를 누가 확인할지는 저자가 정한다. 이 카드는 데이터 파일·데이터 사전·보충 자료·본문 사이에서 같은 변수의 표기가 어긋나는 곳만 나란히 적을 뿐, 통계 방법과 모형이 적절한지는 평가하지 않고, 심사자가 이의를 제기할지도 판단하지 않으며, 채택 여부를 예측하지 않고, 검사 통과나 채용을 보장하지 않습니다. 저자를 대신해 통계 분석을 다시 돌리지도 않으며, 이 카드는 비교 테스트를 하지 않습니다.</p>
+<h2>세 단계로 데이터 사전·변수 코딩·결측값 약속 점검을 한 곳씩 다시 돌릴 수 있는 대장으로 만든다</h2>
+<ul><li>기준과 바탕을 고정한다. 목표 학술지 투고 규정과 데이터 저장소가 공개한 항목 설명 요건에서 데이터와 항목 설명으로 내야 할 자료, 변수 이름과 이름표 표기, 자료형과 소수점 자릿수, 단위 열 약속, 범주 변수 코딩과 참조군 표시, 결측값 정의와 보고 방식, 파생 변수에 공식을 붙일지, 사전 판 번호와 개정 날짜를 첨부할지를 항목마다 베껴 적고 페이지를 읽은 날짜를 덧붙인다. 아울러 저자가 항목마다 확인한 데이터 사전, 변수 대조표, 원래 데이터 파일 머리글을 보관해 모든 대조의 유일한 바탕으로 삼는다.</li><li>변수 표기를 한 곳씩 등록한다. 데이터 파일 머리글, 데이터 사전의 각 줄, 보충 데이터 표, 분석 스크립트 출력, 본문의 방법·결과·표주, 보충 자료 목록을 읽으며 변수 이름, 변수 이름표, 자료형과 소수점 자릿수, 단위 열, 범주 값과 이름표, 참조군, 결측값 표기, 파생 변수 공식, 사전 판을 한 곳씩 등록한다. 등록할 내용은 나타난 위치, 원문 표기, 사전과 맞는지, 같은 변수가 이 원고의 다른 곳에서 어떻게 적혔는지다. 옛 판 사전, 오래된 데이터 파일, 채택하지 않은 코드는 단서로만 두고 대장에는 넣지 않는다.</li><li>바탕에 하나씩 되맞추고 어긋난 곳을 기록한다. 대장의 각 항목을 데이터 사전·데이터 파일 머리글·공개 항목 요건에 되돌려 열 이름과 사전이 글자 하나까지 같은지, 자료형과 소수점 자릿수가 고른지, 단위 열이 따로 있고 본문과 맞는지, 범주 값과 이름표가 일대일인지, 참조군이 적혀 있는지, 결측값과 자리표시 코드에 정의가 있고 계산에 섞이지 않았는지, 파생 변수에 공식과 기준값이 있는지, 사전 판 번호와 개정 날짜가 갖추어졌는지 확인한다. 여섯 점검 위치별로 어긋난 곳을 기록하고 무엇이 어떻게 다른지, 어느 기록을 근거로 삼는지, 누가 고치기로 정하는지 적는다. 무엇을 고치고 어느 코딩 체계를 남길지는 저자가 정하며, 고친 뒤 한 곳씩 다시 확인해 기록을 남긴다.</li></ul>
+<h2>여섯 점검 위치: 어긋난 곳을 찾는 법과 흔한 오해</h2>
+<table><thead><tr><th>점검 위치</th><th>어긋난 곳을 찾는 법과 흔한 오해</th><th>되돌아갈 자료</th></tr></thead><tbody>
+<tr><td>변수 이름과 변수 이름표: 열 이름·약어·정식 이름</td><td>흔한 오해는 「열 이름과 본문 호칭이 대략 같으면 된다」는 것이다. 같은 변수가 데이터 파일 머리글, 데이터 사전, 보충 표, 본문에서 각각 다른 이름으로 적히고 약어 대조가 없으며 대소문자와 구분 기호도 섞여 읽는 이가 표의 열과 본문의 숫자를 이어 붙이지 못한다. 변수마다 이름과 이름표가 하나로 정해졌는지, 약어의 정식 이름이 사전에 있는지, 사전과 데이터 표 머리글이 글자 하나까지 같은지, 본문의 변수 이름을 사전에서 찾을 수 있는지 한 곳씩 확인한다.</td><td>학술지와 데이터 저장소의 항목 설명 요건, 저자가 확인한 데이터 사전과 변수 대조표</td></tr>
+<tr><td>자료형·폭·소수점 자릿수: 수치·문자·날짜</td><td>흔한 오해는 「수치 열이 숫자로 보이면 충분하다」는 것이다. 같은 열에 정수와 소수가 섞이고 소수점 자릿수가 고르지 않으며 단위가 변수 이름표 안에만 적혀 따로 선이 서지 않고 날짜 표기도 제각각이다. 열마다 자료형, 최대 폭, 소수점 자릿수, 단위 열이 있는지 본문과 맞는지, 날짜와 시각이 같은 형식과 같은 시간대로 기록되는지 한 곳씩 확인한다.</td><td>데이터 사전 항목 설명, 데이터 파일 머리글, 통계 소프트웨어 출력</td></tr>
+<tr><td>범주 변수의 값 코드와 참조군</td><td>흔한 오해는 「코드표는 내가 읽을 수 있으면 된다」는 것이다. 같은 범주 변수가 표마다 다른 숫자로 같은 분류를 나타내고 이름표와 코드가 어긋나며 다범주 참조군이 적혀 있지 않고 이분류 방향이 뒤집혀 있다. 범주 변수마다 값의 집합, 값별 이름표, 참조군이 어느 분류인지, 코드 방향이 사전과 본문에서 같은지 한 곳씩 확인한다.</td><td>데이터 사전 값 이름표, 변수 대조표, 통계 출력</td></tr>
+<tr><td>결측값 코드와 결측 이유</td><td>흔한 오해는 「비어 있으면 아무것도 없다」는 것이다. 결측이 빈칸이나 자리표시 코드나 특수 기호로 적혔는데 설명이 없고, 자리표시 코드가 진짜 수치로 계산에 쓰이며, 결측 이유가 중도절단이나 탈락과 섞여 적힌다. 결측 표기가 사전에 정의되어 있는지, 자리표시 코드가 진짜 값과 혼동될 수 있는지, 결측 이유가 따로 적혔는지, 결측 수가 본문 보고와 맞는지 한 곳씩 확인한다.</td><td>데이터 사전 결측값 설명, 데이터 파일 원표, 본문 결측 보고</td></tr>
+<tr><td>파생 변수와 계산 공식</td><td>흔한 오해는 「결과 열만 있으면 계산식은 나중에 봐도 된다」는 것이다. 파생 변수에 어떤 원 변수에서 어떤 공식과 기준값으로 계산했는지, 구간 경계가 어디서 왔는지, 판이 다른 알고리즘을 썼는지가 적혀 있지 않다. 파생 변수마다 원 변수, 공식 또는 판정 규칙, 기준값과 구간 경계, 계산에 쓴 판과 소프트웨어를 확인한다.</td><td>데이터 사전 파생 변수 설명, 분석 스크립트 또는 통계 출력, 점검 기록</td></tr>
+<tr><td>사전 판·개정 기록·보관 위치</td><td>흔한 오해는 「한 번 돌린 사전은 영원히 그 판이다」는 것이다. 사전에 판 번호와 개정 날짜가 없고 변수 이름을 바꾸면서 개정 기록을 남기지 않으며 사전과 데이터 파일이 다른 곳에 놓이고 보충 자료에는 사전 화면 그림만 들어 있다. 사전의 판 번호와 개정 날짜, 마지막 변경이 무엇을 바꿨는지, 사전과 데이터 표를 함께 받을 수 있는지, 본문이 인용한 것이 어느 판인지 한 곳씩 확인한다.</td><td>데이터 저장소 기록 페이지, 보충 자료 파일 목록, 저자가 보관한 사전 원본</td></tr>
+</tbody></table>
+<h2>세 가지 판단의 주인: 학술지와 데이터 저장소의 항목 요건은 공개 규정이, 변수 코딩은 저자가, 통계의 적절성은 심사자와 편집자가 정한다</h2>
+<ul><li>학술지가 데이터와 항목 설명에 요구하는 사항, 데이터 저장소가 데이터 사전과 변수 설명에 정한 공개 규격은 공개 원문과 저장소 기록 페이지만 근거로 삼는다. 명문이 없거나 의심스러우면 미확인으로 기록하고 관례나 다른 학술지의 예로 채우지 않으며, 점검 대장 하나를 편집부가 이미 인정한 증빙으로 취급하지 않는다.</li><li>변수를 원래 이름대로 둘지 짧은 약어로 바꿀지, 범주 변수에 어떤 코드와 참조군을 쓸지, 결측값을 빈칸으로 둘지 자리표시 코드로 적을지, 파생 변수를 누가 확인할지는 저자가 데이터 사전과 데이터 파일 머리글에 근거해 정한다. 이 카드는 각처 표기의 차이만 나란히 적을 뿐, 통계 방법과 모형이 적절한지는 평가하지 않고, 심사자가 이의를 제기할지도 판단하지 않으며, 채택 여부를 예측하지 않고, 검사 통과나 채용을 보장하지 않습니다.</li><li>확정고에서 변수 이름과 코드의 표기는 저자 본인이 확인하고, 편집과 교정은 데이터 사전에 따라 대조할 뿐이다. 맞지 않는 곳은 어긋남으로 기록하고 「이 코드가 맞을 것이다」는 인상으로 넘기지 않으며, 어느 코딩 체계로 바꿀지도 저자를 대신해 정하지 않는다.</li></ul>
+<h2>파일 도구와 데이터 사전·변수 코딩 점검 사이의 경계</h2>
+<ul><li>Start Project는 원자료, 초안, 도표를 제출용 파일로 정리하는 시작점이며 한 번에 올릴 수 있는 용량 상한은 5 GB입니다. 투고 시스템에 연결하지 않으며 어떤 변수가 특정 학술지에서 꼭 어떤 코드로 적혀야 하는지, 어떤 데이터 저장소 항목 설명의 현행 판이 무엇인지는 판단하지 않으며 각 저장소 항목 규격의 현행 원문도 확인하지 않는다</li><li>Translate는 원래 형식으로 전문 번역본을 반환하므로 같은 변수 이름·값 코드·결측값 약속의 대조만 다룬다. 번역고는 저자가 확인한 데이터 사전과 통계 소프트웨어 출력을 대신하지 못하며 각 저장소 항목 규격의 현행 판도 확인하지 않는다.</li><li>Condense는 1 000 단어당 20 크레딧으로 편집 가능한 .docx를 반환합니다. 압축한 버전에는 버전 번호를 적고, 같은 변수의 두 가지 코드를 한 데이터 파일에 섞지 말고, 분량을 줄이려고 단위 열이나 결측값 설명, 데이터 사전 판 번호를 지우지 않는다.</li></ul>
+<h2>파일 수준에서 할 수 있는 일</h2>
+<ul><li>Citation Fix는 1 000 단어당 5 크레딧, 12가지 인용 양식을 지원하고 .docx로 반환합니다. 투고하려는 학술지가 참고문헌 형식 통일을 요구할 때 쓸 수 있으나 변환 뒤에도 저자·연도·제목·DOI를 원문에서 다시 확인해야 합니다. 형식 통일은 출처 확인이 아닙니다.</li><li>Humanize는 홈페이지에 단어 수 제한이 없다고 밝히고 있으나 한 번에 올리는 파일 크기의 제약은 받습니다. 실제로 고친 단어 수만 계산하며 Turnitin이나 iThenticate 표시 보고서를 읽어 들일 수 있습니다. 무료 재처리는 여전히 표시된 문단만 대상으로 합니다. 표현을 다듬을 범위는 저자가 먼저 정하세요.</li><li>학술지 투고 규정과 데이터 저장소가 공개한 데이터·항목 설명 요건, 저자가 항목마다 확인한 데이터 사전과 변수 대조표, 데이터 파일 머리글과 통계 소프트웨어 출력, 한 곳씩 대조한 표 Translate는 1 000 단어당 10 크레딧으로 원래 형식 그대로 반환되어 기록은 저자가 항목마다 확인한 데이터 사전, 데이터 파일 머리글, 통계 소프트웨어 출력을 근거로 한다.</li></ul>
+<h2>무료 크레딧, 보관 기간, 대조 기록의 경계</h2>
+<p>가입하면 100 무료 크레딧을 받습니다(수량이 제한되어 있습니다). 크레딧은 만료되지 않으며 실패한 작업은 청구되지 않습니다. 여기서는 크레딧이 존재한다는 사실만 적고 청구 방식은 설명하지 않습니다. 파일 도구는 작업 파일을 7일 동안 보관한 뒤 삭제하지만 작업 기록은 남습니다. 변수 이름·값 코드·결측값 대조표, 데이터 사전, 점검 기록은 따로 보관한다 진행 근거를 작업 파일 하나에만 두지 마세요. Start Project의 한 번 업로드 상한은 5 GB입니다. 시작 전에 계획을 확인하고 이번에 필요한 파일만 올리세요. Humanize는 홈페이지에 단어 수 제한이 없다고 밝히고 있으나 한 번에 올리는 파일 크기의 제약은 받습니다. 이 카드가 인용한 HumanPen 제품 사실은 2026년 12월 29일 공개 페이지에 기반합니다.공식 문장은 다음과 같습니다: de-AI-tone technology keeps the data real and the arguments tight while dropping stock phrases.투고 전 데이터 사전·변수 코딩·결측값 약속 점검은 먼저 공개 요건과 원고 기준을 고정하고, 그다음 데이터 표·데이터 사전·보충 자료·본문의 같은 변수 표기를 한 곳씩 대조한다. 이 카드는 비교 테스트를 하지 않으며 검출 통과나 채택을 보장하지 않습니다.변수에 어떤 이름을 쓸지, 범주 값을 어떻게 코딩할지, 참조군을 어느 분류로 할지, 결측값을 어떻게 적을지는 저자가 확인한 데이터 사전과 데이터 파일 머리글만 근거로 삼고 기억으로 보태지 않으며, 어떤 코드를 바꿀지도 저자를 대신해 정하지 않는다. 투고 전 데이터 사전·변수 코딩·결측값 약속 점검은 먼저 공개 요건에 맞춰 기준을 고정하고, 그다음 데이터 표·데이터 사전·보충 자료·본문의 같은 변수를 한 곳씩 되맞춰 어긋남을 기록하며, 고칠지는 저자가 기록을 남겨 정한다</p>
+<h2>제출 전 네 가지 마무리 점검</h2>
+<ul><li>학술지와 데이터 저장소가 데이터 사전·변수 설명·결측값에 대해 정한 공개 요건을 항목마다 대장에 베껴 적고 페이지를 읽은 날짜를 덧붙였다. 빠진 항목에는 미확인이라고 적었다. 저자가 확인한 데이터 사전과 변수 대조표도 보관했다.</li><li>데이터 파일, 데이터 사전, 보충 표, 본문 어디에서든 변수 이름, 자료형과 소수점 자릿수, 범주 코드와 참조군, 결측값 표기, 파생 변수 공식, 사전 판을 한 곳씩 등록하고 나타난 위치와 원문 표기도 출처로 적었다.</li><li>각 항목을 데이터 사전과 데이터 파일 머리글에 되맞추고 어긋남을 여섯 점검 위치별로 기록하여 무엇이 어떻게 다른지, 어느 기록을 근거로 삼는지, 누가 취사를 정하는지 적었다. 고친 뒤 한 곳씩 다시 확인했다.</li><li>제출 전에 저자가 열 이름과 사전의 글자 하나까지 일치, 단위 열과 소수점 자릿수 통일, 참조군 명시, 결측값과 자리표시 코드의 정의 및 계산 불혼입, 파생 변수의 공식과 기준값, 사전 판 번호와 개정 날짜 유무 여섯 항목을 확인했다.</li></ul>
+<h3>관련 페이지와 방법</h3>
+<p><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ko.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-ko.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-ko.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/media-supplement-r203-ko.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-ko.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/search-strategy-r201-ko.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-ko.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-ko.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/tense-voice-r195-ko.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/tense-voice-r195-ko.html</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/orcid-id-r193-ko.html">https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/orcid-id-r193-ko.html</a></p>
+<p>All pages read 29 December 2026; no synthetic benchmark was run.</p>
+<div class="cta"><p style="margin:0"><a href="https://humanpen.net/ko/projects?utm_source=data-dictionary-r207-ko">humanpen.net/projects &rarr;</a></p></div>
+<div class="langs"><a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hans/">简体中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/zh-hant/">繁體中文</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ja/">日本語</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ko/" aria-current="page">한국어</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/es/">Español</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/fr/">Français</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/de/">Deutsch</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pt/">Português</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/it/">Italiano</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/pl/">Polski</a> <a href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/ru/">Русский</a></div>
+<div class="foot">Published by HumanPen. Product statements reflect HumanPen's own public pages as read on 29 December 2026; competitors are at category level only, and no comparative benchmark was run.</div>
+</main>
+</div>
+</body>
+</html>

@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-29T02:29:56Z</updated>
+  <updated>2026-12-29T03:13:09Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前資料字典、變數編碼與缺失值約定核對卡：先固定期刊與資料倉庫公開的欄位說明要求，再把資料表、資料字典、補充材料與正文裡的同一個變數逐處對回去</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hant.html</id>
+    <updated>2026-12-29T03:13:09Z</updated>
+    <summary>資料表第一橫列的欄名和正文裡提到的變數名對不上；同一個變數在資料字典裡叫一個名字、在補充材料裡又換了個縮寫；數值欄的小數位於單位欄時有時無；類別變數的取值編碼與標籤表對不上、參照組沒有註明；缺失值一會兒是空格、一會兒是佔位碼、一會兒又被當成真實的零；由原始變數推算出來的衍生變數沒有寫公式與閾值；資料字典的版本號與修訂日期在倉庫、補充材料和正文三處各寫各的。本卡從期刊投稿須知與資料倉庫公開的欄位說明要求、作者逐項確認的資料字典與變數對照表、資料檔表頭與統計軟體輸出出發，先把欄位口徑固定下來，再把每一處變數名、編碼、缺失值寫法逐處登記、對回原表，把對不上的地方登記下來由作者逐項決定。</summary>
+  </entry>
+  <entry>
+    <title>投稿前数据字典、变量编码与缺失值约定核对卡：先固定期刊与数据仓库公开的字段说明要求，再把数据表、数据字典、补充材料与正文里的同一变量逐处对回去</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-zh-hans.html</id>
+    <updated>2026-12-29T03:13:09Z</updated>
+    <summary>数据表第一行的列名和正文里提到的变量名对不上；同一个变量在数据字典里叫一个名字、在补充材料里又换了个缩写；数值列的小数位和单位列时有时无；分类变量的取值编码与标签表对不上、参照组没有注明；缺失值一会儿是空格、一会儿是占位码、一会儿又被当成真实的零；由原始变量推算出来的衍生变量没有写公式与阈值；数据字典的版本号与修订日期在仓库、补充材料和正文三处各写各的。本卡从期刊投稿须知与数据仓库公开的字段说明要求、作者逐项确认的数据字典与变量对照表、数据文件表头与统计软件输出出发，先把字段口径固定下来，再把每一处变量名、编码、缺失值写法逐处登记、对回原表，把对不上的地方登记下来由作者逐项决定。</summary>
+  </entry>
+  <entry>
+    <title>Карточка проверки перед подачей: словарь данных, кодирование переменных и соглашения о пропущенных значениях — сначала закрепите открытые требования журнала и хранилища данных к описанию полей, затем сверьте одну и ту же переменную по месту в таблице данных, словаре данных, дополнительных материалах и тексте</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ru.html</id>
+    <updated>2026-12-29T03:13:09Z</updated>
+    <summary>Имя столбца в первой строке таблицы данных не совпадает с названием переменной в тексте; одна и та же переменная в словаре данных названа одним именем, а в дополнительных материалах — другим сокращением; в числовых столбцах то есть, то нет числа знаков после запятой и отдельного столбца единиц; коды значений категориальной переменной не сходятся с таблицей меток, а группа сравнения не указана; пропущенное значение то пустая ячейка, то код-заполнитель, то его принимают за настоящий ноль; у производной переменной, рассчитанной из исходных, не указаны формула и порог; номер версии и дата пересмотра словаря данных в хранилище, дополнительных материалах и тексте написаны по-разному. Карточка исходит из открытых требований журнала к данным и описанию полей, открытых правил хранилища данных к описанию полей, подтверждённого автором словаря данных и таблицы соответствия переменных, шапки файла данных и вывода статистической программы: сначала фиксируется договорённость о полях, затем каждое написание имени переменной, кода и пропущенного значения регистрируется по месту и сверяется с исходной таблицей, а расхождения записываются и автор решает по каждому пункту отдельно.</summary>
+  </entry>
+  <entry>
+    <title>Karta kontroli przed zgłoszeniem: słownik danych, kodowanie zmiennych i konwencje dotyczące braków danych — najpierw utrwal wymagania czasopisma i repozytorium danych dotyczące opisu pól, potem zderz tę samą zmienną miejsce po miejscu w arkuszu danych, słowniku danych, materiałach dodatkowych i tekście</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-pl.html</id>
+    <updated>2026-12-29T03:13:09Z</updated>
+    <summary>Nazwa kolumny w pierwszym wierszu arkusza danych nie zgadza się z nazwą zmiennej w tekście; ta sama zmienna w słowniku danych ma jedną nazwę, a w materiałach dodatkowych inne skrócone oznaczenie; w kolumnach liczbowych raz jest, raz nie ma liczby miejsc po przecinku i osobnej kolumny jednostek; kody wartości zmiennej kategorycznej nie zgadzają się z tabelą etykiet, a grupa odniesienia nie jest podana; brakująca wartość raz jest pustą komórką, raz kodem zastępczym, a raz bywa brana za prawdziwe zero; zmienna pochodna wyliczona ze zmiennych źródłowych nie ma podanego wzoru ani progu; numer wersji i data nowelizacji słownika danych w repozytorium, materiałach dodatkowych i tekście są zapisane różnie. Karta wychodzi od otwartych wymagań czasopisma dotyczących danych i opisu pól, od otwartych zasad repozytorium danych dotyczących opisu pól, od potwierdzonego przez autora słownika danych i tabeli zgodności zmiennych, od nagłówka pliku danych i wydruku programu statystycznego: najpierw utrwala się uzgodnienia co do pól, potem rejestruje miejsce po miejscu każde zapisanie nazwy zmiennej, kodu i braku danych, zderza je z arkuszem źródłowym, a rozbieżności zapisuje i autor rozstrzyga każdą osobno.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 데이터 사전·변수 코딩·결측값 약속 점검 카드: 먼저 학술지와 데이터 저장소가 공개한 항목 설명 요건을 고정하고, 데이터 표·데이터 사전·보충 자료·본문에서 같은 변수의 표기를 한 곳씩 대조한다</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ko.html</id>
+    <updated>2026-12-29T03:13:09Z</updated>
+    <summary>데이터 표 맨 윗줄의 열 이름과 본문에서 언급한 변수 이름이 어긋난다. 같은 변수가 데이터 사전에서는 한 이름, 보충 자료에서는 또 다른 약어로 적혀 있다. 수치 열의 소수점 자릿수와 단위 열이 들쭉날쭉하다. 범주 변수의 값 코드와 이름표가 맞지 않고 참조군이 적혀 있지 않다. 결측값이 어떤 곳은 빈칸, 어떤 곳은 자리표시 코드, 어떤 곳은 진짜 영으로 계산에 섞인다. 원래 변수에서 계산한 파생 변수에 공식과 기준값이 없다. 데이터 사전의 판 번호와 개정 날짜가 저장소·보충 자료·본문 세 곳에서 제각각이다. 이 카드는 학술지 투고 규정과 데이터 저장소가 공개한 항목 설명 요건, 저자가 항목마다 확인한 데이터 사전과 변수 대조표, 데이터 파일 머리글과 통계 소프트웨어 출력에서 출발하여 먼저 항목 기준을 고정하고, 그다음 각 변수 이름·코드·결측값 표기를 한 곳씩 등록해 원표에 되맞추며, 어긋나는 곳을 기록하여 저자가 항목마다 정하게 한다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前のデータ辞書・変数コーディング・欠測値の取決め確認カード：まず期刊とデータリポジトリが公開する項目説明の要件を固定し、データ表・データ辞書・補充材料・本文で同じ変数の書き方を一箇所ずつ突き合わせる</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-dictionary-r207-ja.html</id>
+    <updated>2026-12-29T03:13:09Z</updated>
+    <summary>データ表の一番上の列名と本文で触れている変数名が食い違う。同じ変数がデータ辞書ではある名前、補充材料では別の略号になっている。数値列の小数点以下の桁と単位の列が場当たりに現れる。カテゴリ変数の値コードとラベル表が合わず、参照群が書かれていない。欠測値が空欄だったり番号札だったり、本物のゼロとして計算に混ざったりする。元の変数から計算した派生変数に式も閾値も書かれていない。データ辞書の版番号と改訂日が倉庫・補充材料・本文の三か所でばらばらである。本カードは期刊の投稿規定とデータリポジトリが公開する項目説明の要件、著者が一つずつ確認したデータ辞書と変数対応表、データファイルの見出し行と統計ソフトの出力を出発点に、まず項目の口径を固定し、そのうえで変数名・コード・欠測値の書き方を一箇所ずつ登録して元の表に突き合わせ、食い違う箇所を記録して著者が項目ごとに決める。</summary>
+  </entry>
   <entry>
     <title>投稿前物種學名、基因與蛋白質命名體例核對卡：先固定期刊與命名委員會公開的體例條款，再逐處把正文、圖表、補充材料與資料庫記錄裡同一名稱的寫法對回原文</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/nomenclature-r205-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-zh-hant.html</id>
     <updated>2026-12-28T23:17:36Z</updated>
     <summary>方法節裡寫的統計軟體、分析腳本、問卷資料集與公開程式碼倉庫，究竟哪些應當作為可引用成果進入參考文獻表，哪些只需寫進資料可用性聲明；引用的版本號是分析時實際使用的那一版，還是隨手抄來的「最新版」；倉庫位址指向的是當時的快照還是仍在變動的預設分支；同一套軟體的責任者該寫開發者團隊還是專案名；授權條款與引用寫法之間是什麼關係；同一物件在方法節、補充材料與聲明裡的名稱、版本與責任者是否一致。本卡從期刊投稿須知與資料倉庫、程式碼託管平台公開的推薦引用說明、各物件的記錄頁和作者逐項確認的清單出發，先固定引用規則與版本口徑，再把全文每一處提及逐一登記、對回記錄頁，把對不上的地方登記下來由作者逐項決定。</summary>
-  </entry>
-  <entry>
-    <title>投稿前软件、数据集与代码仓库引用核对卡：先固定期刊与仓库公开的引用规则和版本口径，再逐条把方法节、声明与参考文献表里提到的对象对回记录页</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-zh-hans.html</id>
-    <updated>2026-12-28T23:17:36Z</updated>
-    <summary>方法节里写的统计软件、分析脚本、问卷数据集与公开代码仓库，究竟哪些应当作为可引用对象进入参考文献表，哪些只需写进数据可用性声明；引用的版本号是分析时实际使用的那一版，还是随手抄来的「最新版」；仓库地址指向的是当时的快照还是仍在变动的默认分支；同一套软件的责任者该写开发者团队还是项目名；许可证条款与引用写法之间是什么关系；同一对象在方法节、补充材料与声明里的名称、版本与责任者是否一致。本卡从期刊投稿须知与数据仓库、代码托管平台公开的推荐引用说明、各对象的记录页和作者逐项确认的清单出发，先固定引用规则与版本口径，再把全文每一处提及逐一登记、对回记录页，把对不上的地方登记下来由作者逐项决定。</summary>
-  </entry>
-  <entry>
-    <title>Карточка проверки цитирования программного обеспечения, наборов данных и репозиториев кода перед подачей: сначала закрепить опубликованные правила журнала и репозитория о цитировании и учёте версий, затем постатейно сверить упоминания в разделе методов, заявлениях и списке литературы со страницами записей</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-ru.html</id>
-    <updated>2026-12-28T23:17:36Z</updated>
-    <summary>Программное обеспечение для статистики, аналитические скрипты, наборы данных опроса и открытые репозитории кода, названные в разделе методов: какие из них следует включать в список литературы как самостоятельные цитируемые результаты, а какие достаточно описать в заявлении о доступности данных; номер версии, указанный в тексте, — это та версия, с которой шёл анализ, или переписанная «последняя версия»; адрес репозитория ведёт на снимок того времени или на ветвь по умолчанию, которая продолжает меняться; ответственным за программное обеспечение указать команду разработчиков или название проекта; как соотносятся условия лицензии и форма ссылки; совпадают ли название, версия и ответственный за один и тот же объект в разделе методов, дополнительных материалах и заявлениях. Карточка исходит из опубликованных пунктов инструкции для авторов о цитировании программ, данных и кода, рекомендаций репозиториев и площадок хранения кода по оформлению ссылки, страниц записей каждого объекта и подтверждённого автором постатейного перечня; сначала закрепляются правила цитирования и учёт версий, затем каждое упоминание в тексте регистрируется и сверяется со страницей записи, а расхождения записываются, и решение по каждому пункту принимает автор.</summary>
-  </entry>
-  <entry>
-    <title>Karta sprawdzenia cytowania oprogramowania, zbiorów danych i repozytoriów kodu przed zgłoszeniem: najpierw ustal opublikowane zasady czasopisma i repozytorium dotyczące cytowania i wersji, potem punkt po punkcie zestaw wzmianki w sekcji metod, oświadczeniach i spisie literatury ze stronami rekordów</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-pl.html</id>
-    <updated>2026-12-28T23:17:36Z</updated>
-    <summary>Oprogramowanie statystyczne, skrypty analityczne, zbiory danych z ankiet i publiczne repozytoria kodu wymienione w sekcji metod: które z nich należy opisać w spisie literatury jako samoistne, cytowalne osiągnięcie, a które wystarczy opisać w oświadczeniu o dostępności danych; numer wersji podany w tekście to ta wersja, na której szła analiza, czy przepisana „najnowsza wersja”; adres repozytorium wskazuje migawkę z tamtego czasu czy gałąź domyślną, która wciąż się zmienia; jako osobę odpowiedzialną za oprogramowanie podać zespół deweloperów czy nazwę projektu; jak mają się do siebie warunki licencji i forma odsyłacza; czy nazwa, wersja i osoba odpowiedzialna za ten sam obiekt są zgodne w sekcji metod, materiałach dodatkowych i oświadczeniach. Karta wychodzi od opublikowanych punktów instrukcji dla autorów o cytowaniu oprogramowania, danych i kodu, od zaleceń repozytoriów danych i platform przechowywania kodu co do formy odsyłacza, od stron rekordów poszczególnych obiektów oraz od potwierdzonego przez autora punktowego wykazu obiektów; najpierw ustala zasady cytowania i sposób liczenia wersji, potem rejestruje każde wzmiankowanie w tekście i zestawia je ze stroną rekordu, a rozbieżności zapisuje, zostawiając decyzję o każdym punkcie autorowi.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 소프트웨어·데이터셋·코드 저장소 인용 점검 카드: 먼저 투고 규정과 저장소가 공개한 인용 규칙 및 판 기준을 굳히고, 방법 절·선언·참고문헌 목록에 적힌 대상을 기록 페이지와 하나씩 대조한다</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-ko.html</id>
-    <updated>2026-12-28T23:17:36Z</updated>
-    <summary>방법 절에 적은 통계 소프트웨어, 분석 스크립트, 설문 데이터셋, 공개 코드 저장소 가운데 어떤 것을 인용 가능한 성과로 참고문헌 목록에 올려야 하고 어떤 것을 데이터 가용성 선언에만 쓰면 되는가. 인용한 판 번호가 분석에 실제로 쓴 판인지, 그저 옮겨 적은 최신 판인지. 저장소 주소가 그 시점의 스냅샷을 가리키는지, 계속 바뀌는 기본 갈래를 가리키는지. 소프트웨어 책임자를 개발 팀으로 쓸지 프로젝트 이름으로 쓸지. 라이선스 조항과 인용 표기는 어떤 관계인지. 같은 대상이 방법 절, 보충 자료, 선언에서 이름·판·책임자가 서로 맞는지. 이 카드는 투고 규정과 데이터 저장소 및 코드 호스팅이 공개한 추천 인용 설명, 각 대상의 기록 페이지, 저자가 하나씩 확인한 대상 목록에서 출발하여 먼저 인용 규칙과 판 기준을 굳힌 뒤, 원고 전체의 언급을 하나씩 등록해 기록 페이지와 대조하고, 맞지 않는 곳을 기록하여 취사선택은 저자가 정한다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前のソフトウェア・データセット・コードリポジトリ引用チェックカード：まず投稿規定とリポジトリの公開ルールおよび版の基準を固め、方法節・声明・参考文献表に挙がる対象を一件ずつ記録ページに照合する</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/software-data-citation-r199-ja.html</id>
-    <updated>2026-12-28T23:17:36Z</updated>
-    <summary>方法節に書いた統計ソフトウェア、分析スクリプト、質問紙のデータセット、公開コードリポジトリのうち、どれを引用可能な成果として参考文献表に載せるべきで、どれをデータ可用性声明に書くだけでよいのか。引用した版番号は分析で実際に使った版か、それとも何となく書き写した「最新版」か。リポジトリの住所はその時点のスナップショットを指しているのか、それとも今も変わり続ける既定のブランチを指しているのか。ソフトウェアの責任者は開発チームと書くのかプロジェクト名と書くのか。ライセンス条項と引用の書き方はどう関わるのか。同じ対象について方法節、補足資料、声明の名称・版・責任者がそろっているか。本カードは、投稿規定とデータリポジトリやコードホスティングが公開する推奨引用の説明、各対象の記録ページ、著者が一件ずつ確認した対象リストから出発し、まず引用ルールと版の基準を固め、本文のすべての言及を一件ずつ記録して記録ページに照合し、合わない箇所を記録して取捨は著者が決める。</summary>
-  </entry>
-  <entry>
-    <title>投稿前自我引用與自引佔比核對卡：先固定期刊對自引的公開規定與本刊口徑，再逐條把文內自引對回作者自己的先前著作</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/self-citation-r197-zh-hant.html</id>
-    <updated>2026-12-28T22:12:48Z</updated>
-    <summary>文中引用自己或本團隊的先前論文，哪幾條是論證必需、哪幾條只是順手帶上；自引在參考文獻表裡佔了多少、是否集中在引言與討論；同團隊不同署名的著作有沒有被漏算成他引；同一項先前工作引的是會議摘要、預印本還是正式期刊論文；句子裡寫自己先前的工作是否寫得太滿。本卡從期刊公開的自我引用規定與投稿須知、參考文獻表著錄記錄與作者逐條確認的自引清單出發，先定清自引口徑與佔比算法，再把文內每一處自引對回作者自己的先前著作與引用理由，把對不上的地方登記下來由作者逐項決定取捨。</summary>
   </entry>
 </feed>
