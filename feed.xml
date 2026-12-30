@@ -5,8 +5,50 @@
   <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml" rel="self"/>
   <link href="https://humanpen.net/"/>
   <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/feed.xml</id>
-  <updated>2026-12-30T03:23:11Z</updated>
+  <updated>2026-12-30T05:18:24Z</updated>
   <author><name>HumanPen</name><uri>https://humanpen.net/</uri></author>
+  <entry>
+    <title>投稿前第三方研究數據集使用條款與引用核對卡</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-zh-hant.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-zh-hant.html</id>
+    <updated>2026-12-30T05:18:24Z</updated>
+    <summary>同一份公開數據集在論文、補充材料與代碼倉裡可能有三種不同的名稱、版本與許可狀態：論文裡引了那篇文章不等於用了那個版本，網頁上能下載也不等於可以再分發。本卡先固定倉庫條目頁、許可條款與數據使用協議，再把稿件裡用到的每一個數據集、版本、衍生文件與引用逐處對回條款記錄並登記缺口。</summary>
+  </entry>
+  <entry>
+    <title>投稿前第三方研究数据集使用条款与引用核对卡</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-zh-hans.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-zh-hans.html</id>
+    <updated>2026-12-30T05:18:24Z</updated>
+    <summary>同一份公开数据集在论文、补充材料与代码仓里可能有三种不同的名称、版本与许可状态：论文里引了那篇文章不等于用了那个版本，网页上能下载也不等于可以再分发。本卡先固定仓库条目页、许可条款与数据使用协议，再把稿件里用到的每一个数据集、版本、衍生文件与引用逐处对回条款记录并登记缺口。</summary>
+  </entry>
+  <entry>
+    <title>Контрольная карточка перед подачей: условия использования и цитирования сторонних исследовательских наборов данных</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-ru.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-ru.html</id>
+    <updated>2026-12-30T05:18:24Z</updated>
+    <summary>Один и тот же открытый набор данных в статье, дополнительных материалах и хранилище кода может иметь разные названия, версии и статусы лицензии: ссылка на статью ещё не означает, что использована та же версия, а возможность скачать файл с сайта не даёт права распространять его дальше. Карточка сначала фиксирует страницу записи в хранилище, лицензионные условия и соглашение об использовании данных, а затем сверяет каждый набор данных, версию, производный файл и ссылку из рукописи с записями об условиях и регистрирует пробелы.</summary>
+  </entry>
+  <entry>
+    <title>Karta kontrolna przed zgłoszeniem: warunki korzystania i cytowania zewnętrznych danych badawczych</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-pl.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-pl.html</id>
+    <updated>2026-12-30T05:18:24Z</updated>
+    <summary>Ten sam zestaw danych może występować w artykule, materiale dodatkowym i repozytorium pod trzema różnymi nazwami, wersjami i statusami licencji: powołanie się na artykuł nie oznacza użycia tej wersji, a pobranie ze strony nie oznacza zgody na rozpowszechnianie. Karta najpierw utrwala wpis w repozytorium, warunki licencji i umowę o korzystanie z danych, potem porównuje każdy zestaw danych, wersję, plik pochodny i odwołanie zapisane w maszynopiście z rejestrem warunków oraz odnotowuje luki.</summary>
+  </entry>
+  <entry>
+    <title>투고 전 제삼자 연구 데이터셋 이용 약관과 인용 대조 카드</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-ko.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-ko.html</id>
+    <updated>2026-12-30T05:18:24Z</updated>
+    <summary>같은 공개 데이터셋도 논문, 보충 자료, 코드 저장소에서 이름과 판본, 허락 상태가 다를 수 있습니다. 논문 인용이나 웹 내려받기가 그 판본의 이용과 재배포를 허용하는 것은 아닙니다. 이 카드는 저장소 항목 페이지와 약관을 고정한 뒤 원고의 데이터셋, 판본, 파생 파일, 인용을 약관 기록과 맞대어 빠진 부분을 적습니다.</summary>
+  </entry>
+  <entry>
+    <title>投稿前の第三者が提供する研究データセットの利用条件・引用確認カード</title>
+    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-ja.html"/>
+    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/dataset-terms-r252-ja.html</id>
+    <updated>2026-12-30T05:18:24Z</updated>
+    <summary>同じ公開データセットでも、論文、補足資料、コード倉庫の中では名前も版も許諾の状態も三通りに分かれることがあります。論文であの論文を引いたことは、その版を使ったことを意味しません。本カードは、まず倉庫の項目ページ、許諾条項、データ利用契約を固定し、原稿で使ったデータセット、版、派生ファイル、引用を一箇所ずつ条項の記録に照合して欠落を登録します。</summary>
+  </entry>
   <entry>
     <title>投稿前問卷、量表與調查工具使用許可核對卡</title>
     <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/questionnaire-permission-r250-zh-hant.html"/>
@@ -139,47 +181,5 @@
     <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/keywords-indexing-r244-zh-hant.html</id>
     <updated>2026-12-29T23:20:27Z</updated>
     <summary>關鍵詞不是摘要的縮略版，也不是越熱越好。投稿前需要分清：哪些詞是期刊要求作者填寫的關鍵詞，哪些詞是數據庫編輯另行標引的主題詞，哪些詞只出現在正文裏卻在檢索時用不上。本卡從目標期刊當前公開的作者指南與關鍵詞規則、數據庫的主題詞表與索引規則、稿件標題與摘要、已擬的關鍵詞清單出發，把每個詞的來源、寫法、層級、順序與去重逐條對回並登記缺口。填哪些詞、按什麼順序填，由作者按期刊公開規則決定；是否被數據庫標引，由數據庫按其規則處理。</summary>
-  </entry>
-  <entry>
-    <title>投稿前关键词、主题词与索引词选择核对卡</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/keywords-indexing-r244-zh-hans.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/keywords-indexing-r244-zh-hans.html</id>
-    <updated>2026-12-29T23:20:27Z</updated>
-    <summary>关键词不是摘要的缩略版，也不是越热越好。投稿前需要分清：哪些词是期刊要求作者填写的关键词，哪些词是数据库编辑另行标引的主题词，哪些词只出现在正文里却在检索时用不上。本卡从目标期刊当前公开的作者指南与关键词规则、数据库的主题词表与索引规则、稿件标题与摘要、已拟的关键词清单出发，把每个词的来源、写法、层级、顺序与去重逐条对回并登记缺口。填哪些词、按什么顺序填，由作者按期刊公开规则决定；是否被数据库标引，由数据库按其规则处理。</summary>
-  </entry>
-  <entry>
-    <title>Карта проверки ключевых слов, предметных рубрик и поисковых терминов перед подачей</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/keywords-indexing-r244-ru.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/keywords-indexing-r244-ru.html</id>
-    <updated>2026-12-29T23:20:27Z</updated>
-    <summary>Ключевые слова — не сокращённая аннотация и не перечень самых заметных слов. Перед подачей нужно разделить: какие слова журнал требует указать автору, какие предметные рубрики отдельно присваивает редактор базы данных, а какие слова встречаются только в тексте и в поиске не работают. Карта исходит из действующих открытых правил журнала для авторов и требований к ключевым словам, списка предметных рубрик и правил индексирования базы данных, названия и аннотации рукописи, уже составленного списка ключевых слов — и сопоставляет происхождение, написание, уровень, порядок и дубли каждого слова, фиксируя расхождения. Какие слова и в каком порядке указывать, автор решает по открытым правилам журнала; присваивает ли база индексирование — решает база по своим правилам.</summary>
-  </entry>
-  <entry>
-    <title>Karta kontroli słów kluczowych, haseł przedmiotowych i terminów indeksowych przed zgłoszeniem</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/keywords-indexing-r244-pl.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/keywords-indexing-r244-pl.html</id>
-    <updated>2026-12-29T23:20:27Z</updated>
-    <summary>Słowa kluczowe to nie skrócona wersja streszczenia ani lista najrzucających się w oczy wyrazów. Przed zgłoszeniem trzeba rozdzielić: które wyrazy czasopismo każe podać autorowi, które hasła przedmiotowe redaktor bazy nadaje osobno, a które wyrazy występują tylko w tekście i w wyszukiwaniu nic nie dają. Karta wychodzi od obowiązujących jawnych zasad czasopisma dla autorów i wymagań dotyczących słów kluczowych, listy haseł przedmiotowych i zasad indeksowania bazy, tytułu i streszczenia maszynopisu oraz już ułożonej listy słów kluczowych i zestawia pochodzenie, pisownię, poziom, kolejność i duble każdego wyrazu, notując rozbieżności. Które wyrazy i w jakiej kolejności podać, autor rozstrzyga według jawnych zasad czasopisma; czy baza nada indeksowanie, rozstrzyga baza według swoich zasad.</summary>
-  </entry>
-  <entry>
-    <title>투고 전 키워드, 주제어, 색인어 선택 점검 카드</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/keywords-indexing-r244-ko.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/keywords-indexing-r244-ko.html</id>
-    <updated>2026-12-29T23:20:27Z</updated>
-    <summary>키워드는 초록을 줄인 말도 아니고, 눈에 띄는 단어를 늘어놓으면 되는 것도 아닙니다. 투고 전에는 학술지가 저자에게 적도록 요구하는 키워드, 데이터베이스 편집자가 따로 붙이는 주제어, 본문에만 나오고 검색에는 쓰이지 않는 말을 나누어 확인해야 합니다. 이 카드는 대상 학술지의 현행 투고 규정과 키워드 규칙, 데이터베이스의 주제어 목록과 색인 설명, 원고의 제목과 초록, 이미 적어 둔 키워드 목록에서 출발하여 각 단어의 출처, 표기, 층위, 순서, 중복을 하나씩 대조하고 차이를 기록합니다. 어떤 단어를 어떤 순서로 적을지는 저자가 학술지의 공개 규칙에 따라 정하고, 색인이 붙는지는 데이터베이스가 그 규칙에 따라 처리합니다.</summary>
-  </entry>
-  <entry>
-    <title>投稿前のキーワード、主題語、索引語の選択チェックカード</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/keywords-indexing-r244-ja.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/keywords-indexing-r244-ja.html</id>
-    <updated>2026-12-29T23:20:27Z</updated>
-    <summary>キーワードは抄録の縮小版でも、目立つ語を並べればよいものでもありません。投稿前には、学術誌が著者に記入を求めるキーワード、データベースの編集者が別に付与する主題語、本文にしか出てこず検索で使われない語を分けて確認します。本カードは、対象学術誌の現行の投稿規定とキーワード規則、データベースの主題語表と索引の説明、稿件のタイトルと抄録、作成済みのキーワード一覧を出発点に、各語の出所、表記、階層、順序、重複を一項目ずつ照合して差異を記録します。どの語をどの順で記入するかは著者が学術誌の公開規則に従って決め、索引が付くかどうかはデータベースがその規則に従って処理します。</summary>
-  </entry>
-  <entry>
-    <title>投稿前數據可用性聲明、禁運期與分階段開放覈對卡</title>
-    <link href="https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r242-zh-hant.html"/>
-    <id>https://lwjuolpenncjbs.github.io/humanpen-pages-seat/notes/data-availability-r242-zh-hant.html</id>
-    <updated>2026-12-29T21:25:10Z</updated>
-    <summary>論文提到數據可用性，不等於數據已經可以下載。投稿前需要分清：哪些材料隨稿提供，哪些材料在禁運期後開放，哪些材料只在說明用途並滿足審批條件後由作者提供，以及哪些材料因隱私、同意或合同限制不能公開。本卡從目標期刊當前公開的數據可用性政策、數據引用與倉儲要求、禁運期規則和已留存的數據說明出發，把每一類材料的存放位置、開放時點、訪問條件與責任人與政策逐條對照，登記缺口。開放範圍、禁運期長度與訪問決定由作者、機構、倫理或數據管理方按適用規則作出，期刊按其公開政策判斷。</summary>
   </entry>
 </feed>
